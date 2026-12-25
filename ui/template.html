@@ -48,11 +48,17 @@ for(const name of [...Object.keys(db.feed.status.sources),'Awesome Muse Skills']
 const icons=['<path d="M3 5h7l2 3h9v12H3z"/><path d="M3 9h18"/>','<path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/>'];
 function toast(msg){clearTimeout(toastTimer);$('toast').textContent=msg;$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,2900)}
 function refresh(){
- const f=db.feed,s=f.status,n=Math.max(0,f.cursor-last);
- const byUrl=new Map(f.events.map(r=>[r.url,r.seq]));
+ const f=db.feed,s=f.status;
+ const eventKey=i=>i.kind==='project'?'p:'+i.repo:'s:'+i.repo+':'+i.name;
+ const eventSeq=new Map(f.events.map(r=>[eventKey(r),r.seq]));
+ const n=[...eventSeq.values()].filter(seq=>seq>last).length+Math.max(0,f.first_seq-last-1);
+ for(const i of db.added){
+  for(const m of i.mirrors||[])if(favorites.delete(m.id))favorites.add(i.id);
+ }
+ set('saved',[...favorites]);
  all=[...db.projects.map(i=>({...i,name:i.repo,kind:'project'})),...db.added,...db.seed];
- fresh=all.filter(i=>i.added).sort((a,b)=>b.added.localeCompare(a.added)||(byUrl.get(b.url)||0)-(byUrl.get(a.url)||0));
- for(const r of fresh)r.seq=byUrl.get(r.url)||0;
+ fresh=all.filter(i=>i.added).sort((a,b)=>b.added.localeCompare(a.added)||(eventSeq.get(eventKey(b))||0)-(eventSeq.get(eventKey(a))||0));
+ for(const r of fresh)r.seq=eventSeq.get(eventKey(r))||0;
  $('badge').textContent=n;$('total').textContent=f.total_skills;
  $('notice').hidden=!n;
  $('noticeText').textContent='自上次已读后又有 '+n+' 条更新'+(last+1<f.first_seq?'，部分超出近期窗口，请查看完整目录。':'。');
@@ -95,7 +101,7 @@ $('subscribe').onclick=$('muse').onclick=()=>{box('加到我的 Muse','选择接
 $('close').onclick=()=>$('dialog').close();$('options').onchange=prompt;$('copy').onclick=()=>copy($('text').value);$('feed').onclick=()=>copy(db.raw+'/data/feed.atom');
 $('license').onclick=()=>box('目录许可','初始目录来自 Awesome Muse Skills。新增条目只保留索引和链接，请查看各项目的许可证。',db.license,false);
 async function remote(path){
- const r=await fetch(db.raw+'/data/'+path+'.json',{cache:'no-store',signal:AbortSignal.timeout(15000)});
+ const r=await fetch(db.raw+'/data/'+path+'.json?window='+Math.floor(Date.now()/300000),{cache:'no-store',signal:AbortSignal.timeout(15000)});
  if(!r.ok)throw Error('HTTP '+r.status);return r.json()
 }
 async function sync(){
