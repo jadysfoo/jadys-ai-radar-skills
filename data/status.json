@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-25T02:41:14Z",
+  "sources": {
+    "GitHub Trending": {
+      "state": "ok",
+      "items": 18,
+      "repos": 18,
+      "partial": 0
+    },
+    "GitHub Search": {
+      "state": "ok",
+      "items": 80,
+      "repos": 75,
+      "partial": 0
+    },
+    "Hacker News": {
+      "state": "ok",
+      "items": 63,
+      "repos": 11,
+      "partial": 0
+    },
+    "Product Hunt": {
+      "state": "partial",
+      "items": 50,
+      "repos": 0,
+      "partial": 7
+    },
+    "Skills.sh": {
+      "state": "ok",
+      "items": 188,
+      "repos": 26,
+      "partial": 0
+    },
+    "X": {
+      "state": "no_key",
+      "items": 0,
+      "repos": 0
+    }
+  },
+  "examined": 12,
+  "errors": {
+    "google-gemini/demolab": "HTTP 403",
+    "jom-san/skill-reflex": "HTTP 403",
+    "abdshaat/catervas": "HTTP 403",
+    "vercel-labs/agent-browser": "HTTP 403",
+    "google/skills": "HTTP 403",
+    "tchrlton/agentic-gamedev-toolkit": "HTTP 403",
+    "jayadityavetsa/patchproof": "HTTP 403",
+    "heygen-com/hyperframes": "HTTP 403"
+  },
+  "skipped": 3,
+  "filtered": 0,
+  "pending": 127,
+  "new": 10
+}

@@ -1,0 +1,19 @@
+[
+ ["development","软件开发","编程 工程 后端 部署","python|typescript|javascript|rust|coding|code review|debugging|software development|codebase|architecture decision|docker|kubernetes|cli tool|refactor|programming|backend|unit test|api design|编程|开发工具|编写代码"],
+ ["ai-research","AI 研究","智能体 大模型 知识库","agent skills|ai agent|agentic|language model|llm|rag|embeddings|machine learning|prompt engineering|model evaluation|gpt|artificial intelligence|mcp|agent workflows|智能体|模型评估|大模型|知识库"],
+ ["scientific","科学研究","论文 统计 科研","scientific|research paper|academic|peer review|literature review|statistics|journal|astronomy|physics|mathematics|科研|学术|论文"],
+ ["productivity","生产力工具","笔记 任务 效率","productivity|time management|second brain|note taking|notion|obsidian|task management|notes|productivity tools|知识管理|效率|笔记"],
+ ["business-marketing","商业与营销","市场 SEO 销售 运营 X 推文","marketing|social media|search console|market research|seo|growth|analytics|conversion|copywriting|twitter|tweets|x posts|content strategy|business plan|sales|branding|competitor|创业|营销|市场|销售|社交媒体|推文"],
+ ["security","安全管理","权限 防御 合规","security|compliance|privacy|risk management|defensive|access control|identity management|安全|合规|权限"],
+ ["enterprise-communication","企业沟通","邮件 会议 团队","meeting|email|team communication|slack|teams|newsletter|messaging|communication|会议|邮件|沟通"],
+ ["creative-design","创意设计","视觉 排版 UI 品牌 灵感","design|illustration|figma|graphic|typography|layout|ui ux|motion graphics|visual identity|storyboard|logo|设计|排版|图标|分镜"],
+ ["web-development","网站开发","网页 前端 交互 体验","website|front end|frontend|react|nextjs|next js|css|web development|web app|html|landing page|web performance|web design|vue|网页|网站|前端"],
+ ["career","职业发展","简历 面试 求职","resume|interview|hiring|career|job search|recruiting|简历|招聘|面试|求职"],
+ ["workflow-automation","工作流自动化","监控 自动化 定时任务","automation|automate|workflow|github actions|n8n|webhook|zapier|schedule|automated|ci cd|自动化|工作流|定时任务"],
+ ["document-processing","文档处理","表格 翻译 办公","document|pdf|xlsx|excel|word|csv|spreadsheet|ocr|pptx|docx|powerpoint|markdown|translation|slides|文档|表格|文字识别|翻译"],
+ ["everyday-assistant","日常私人助理","行程 规划 生活","assistant|travel|reminder|itinerary|personal assistant|calendar|meal|daily briefing|planning trips|生活|旅行|日程|助理"],
+ ["database","数据库","数据存储 查询 建模","database|postgresql|postgres|mysql|mongodb|sql|sqlite|redis|supabase|orm|数据库|数据建模"],
+ ["web-data","网络数据","抓取 浏览器 网页提取","web scraping|scraper|scrape|crawling|crawler|browser|web data|web search|data extraction|playwright|puppeteer|浏览器|网页提取|采集"],
+ ["media","媒体处理","声音 音频 图片 媒体","image|photo|audio|ffmpeg|image generation|podcast|media|voice|图像|图片|音频|配音"],
+ ["video","视频制作","剪辑 动画 录屏 封面 字幕","video|subtitles|video editing|animation|filmmaking|motion design|remotion|vlog|screen recording|thumbnail|videos|视频|动画|字幕|影片|封面"]
+]
