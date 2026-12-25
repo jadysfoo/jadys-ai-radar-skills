@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T03:03:56Z",
+  "checked": "2026-12-25T03:11:57Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,7 +10,7 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 78,
+      "repos": 76,
       "partial": 0
     },
     "Hacker News": {
@@ -39,10 +39,13 @@
   },
   "examined": 64,
   "errors": {
+    "shadcn/ui": "HTTP 301",
+    "sentry/dev": "HTTP 404",
+    "imeelinew/kit-setting-ui": "HTTP 301",
     "hbbio/play0": "ValueError"
   },
-  "skipped": 100,
-  "filtered": 8,
-  "pending": 136,
-  "new": 174
+  "skipped": 79,
+  "filtered": 5,
+  "pending": 126,
+  "new": 166
 }
