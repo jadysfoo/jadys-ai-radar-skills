@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-25T07:33:52Z",
+  "checked": "2026-12-25T10:42:49Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 18,
-      "repos": 18,
+      "items": 15,
+      "repos": 15,
       "partial": 0
     },
     "GitHub Search": {
@@ -15,7 +15,7 @@
     },
     "Hacker News": {
       "state": "ok",
-      "items": 61,
+      "items": 63,
       "repos": 19,
       "partial": 0
     },
@@ -39,16 +39,16 @@
   },
   "examined": 64,
   "errors": {
-    "thinnguyendev/material3-web-design-skill": "HTTP 404",
     "hbbio/play0": "ValueError",
     "shadcn/ui": "HTTP 301",
     "sentry/dev": "HTTP 404",
     "imeelinew/kit-setting-ui": "HTTP 301",
     "pinheirolabs/tappix-ai": "ValueError",
-    "jaiminbrahmbhatt/muse-custom-connectors": "ValueError"
+    "jaiminbrahmbhatt/muse-custom-connectors": "ValueError",
+    "sickn33/agentic-awesome-skills": "tree truncated"
   },
-  "skipped": 54,
-  "filtered": 22,
-  "pending": 91,
-  "new": 90
+  "skipped": 83,
+  "filtered": 14,
+  "pending": 112,
+  "new": 127
 }
