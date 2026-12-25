@@ -12,7 +12,33 @@ def eligible_new(created,now):
     return timedelta(0)<=now-dt<=timedelta(hours=72)
 def merge(db,results,now):
     projects={p['repo']:p for p in db['projects']}
-    skills={s['id']:s for s in db['added']}
+    # A skill can be distributed to many agent directories in the same repo.
+    # Keep a stable primary path and all mirrors, with one notification per name.
+    skills={}
+    def record(row):
+        key=(row['repo'].lower(),row['name'])
+        primary=skills.get(key)
+        entry={k:v for k,v in row.items() if k!='mirrors'}
+        if primary is None:
+            skills[key]=entry
+            return True
+        primary['sources']=sorted(set(primary['sources']+row['sources']))
+        if primary['id']==row['id']:
+            entry.update(added=primary['added'],sources=primary['sources'])
+            primary.update(entry)
+        else:
+            copies=primary.setdefault('mirrors',[])
+            for i,c in enumerate(copies):
+                if c['id']==entry['id']:
+                    entry.update(added=c['added'],sources=sorted(set(c['sources']+row['sources'])))
+                    copies[i]=entry
+                    break
+            else:
+                copies.append(entry)
+        return False
+    for existing in db['added']:
+        record(existing)
+        for copy in existing.get('mirrors',[]): record(copy)
     events=db['events']
     before=db['cursor']
     def emit(kind,record):
@@ -30,12 +56,8 @@ def merge(db,results,now):
             else:
                 projects[repo]['sources']=sorted(set(projects[repo]['sources']+r['sources']))
         for s in r['skills']:
-            if s['id'] in skills:
-                s.update(added=skills[s['id']]['added'],sources=sorted(set(s['sources']+skills[s['id']]['sources'])))
-            else:
-                s.update(added=timestamp(now))
-                emit('skill',s)
-            skills[s['id']]=s
+            entry=dict(s,added=timestamp(now))
+            if record(entry): emit('skill',entry)
     db['projects']=list(projects.values())
     db['added']=list(skills.values())
     db['events']=events[-600:]
