@@ -2,11 +2,11 @@
 
 按 17 个中文分类浏览技能，查看最近创建的开源项目，在自己的 Muse 里接收新增提醒。初始索引含 837 条技能，后续收录单独记录。无需为每个订阅者复制整个 GitHub 仓库。
 
-**[复制 Muse 订阅指令](MUSE.md)** · [最新动态 JSON](data/feed.json) · [Atom](data/feed.atom) · [来源状态](data/status.json) · [扫描记录](https://github.com/jadysfoo/jadys-ai-radar-skills/actions/workflows/radar.yml)
+**[打开在线雷达并选择订阅](https://jadysfoo.github.io/jadys-ai-radar-skills/)** · [Muse 订阅指令](MUSE.md) · [最新动态 JSON](data/feed.json) · [Atom](data/feed.atom) · [来源状态](data/status.json) · [扫描记录](https://github.com/jadysfoo/jadys-ai-radar-skills/actions/workflows/radar.yml)
 
 ## 订阅者怎么用
 
-1. 在 [MUSE.md](MUSE.md) 打开 Raw，复制全文发给自己的 [Muse](https://muse.ai/)。也可以下载 [index.html](https://raw.githubusercontent.com/jadysfoo/jadys-ai-radar-skills/main/index.html)，在浏览器打开，点「加到 Muse」选择类型和分类并复制指令。文件可离线查看上次快照。
+1. 打开[在线雷达](https://jadysfoo.github.io/jadys-ai-radar-skills/)，点「＋ 加到 Muse」，选择「新项目」「新技能」和感兴趣的分类，复制指令发给自己的 [Muse](https://muse.ai/)。想订阅全部内容，也可以直接复制[完整指令](https://raw.githubusercontent.com/jadysfoo/jadys-ai-radar-skills/main/MUSE.md)。
 2. 请 Muse 创建自己的私人 Space，并核对定时任务名称「Jadys AI Radar · 新增提醒」和下次执行时间。在个人 Muse 的 Upcoming 中确认，只有完成创建的任务才能在离开页面后继续检查。
 3. 首次建立基线。以后通知新开源项目和新收录的技能。可要求 Muse 只追踪某个分类，或取消个人提醒。不要把个人收藏、任务状态或密钥写入公开仓库。
 
@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/jadysfoo/jadys-ai-radar-skills/main/data/feed.
 
 ## 维护者部署
 
-Windows 首次发布可在解压后的干净目录双击 publish-windows.cmd。需预装 Git 与 GitHub CLI，登录 jadysfoo。脚本只新建公开仓库，不覆盖现有仓库。请在发布前检查将公开的文件。
+日常使用直接打开在线雷达。需要离线查看时，保存 [index.html](https://raw.githubusercontent.com/jadysfoo/jadys-ai-radar-skills/main/index.html) 到本机再打开。publish-windows.cmd 只用于维护者初次建库，订阅者无需运行。
 
 此版本绑定 **jadysfoo/jadys-ai-radar-skills**。主分支需允许 Actions 以机器人身份提交数据。工作流只在该仓库运行，不对第三方 Fork 进行写入。无需长期 GitHub 密钥。GitHub Actions 为单次作业提供临时令牌。
 
