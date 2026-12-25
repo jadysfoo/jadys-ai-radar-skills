@@ -24,6 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: main
           persist-credentials: false
       - name: Test
         run: python3 -m unittest discover -s tests -v
@@ -47,4 +48,11 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Refresh verified radar index and subscriptions"
           git config --local credential.helper '!gh auth git-credential'
+          # Keep concurrent README edits without overriding changes to code or data.
+          git fetch --no-tags origin main
+          if ! git diff --quiet HEAD^ FETCH_HEAD -- . ':(exclude)README.md' ':(exclude)docs/**'; then
+            echo 'Inputs changed during collection. Retry from the current main branch.'
+            exit 1
+          fi
+          git rebase FETCH_HEAD
           git push origin HEAD:main
