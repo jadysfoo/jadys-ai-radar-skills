@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-25T10:42:49Z",
+  "checked": "2026-12-25T15:04:25Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 15,
-      "repos": 15,
+      "items": 14,
+      "repos": 14,
       "partial": 0
     },
     "GitHub Search": {
@@ -16,7 +16,7 @@
     "Hacker News": {
       "state": "ok",
       "items": 63,
-      "repos": 19,
+      "repos": 26,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,6 +39,8 @@
   },
   "examined": 64,
   "errors": {
+    "hkdrm/pluriado": "HTTP 404",
+    "booklibkiettranagent92/kt-agentic-skill": "HTTP 404",
     "hbbio/play0": "ValueError",
     "shadcn/ui": "HTTP 301",
     "sentry/dev": "HTTP 404",
@@ -47,8 +49,8 @@
     "jaiminbrahmbhatt/muse-custom-connectors": "ValueError",
     "sickn33/agentic-awesome-skills": "tree truncated"
   },
-  "skipped": 83,
-  "filtered": 14,
-  "pending": 112,
-  "new": 127
+  "skipped": 80,
+  "filtered": 13,
+  "pending": 142,
+  "new": 119
 }
