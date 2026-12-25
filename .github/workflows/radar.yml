@@ -1,0 +1,50 @@
+name: Jadys AI Radar
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/radar.yml'
+      - 'radar/**'
+      - 'ui/**'
+      - 'skills/jadys-ai-radar/**'
+      - 'data/categories.json'
+concurrency:
+  group: jadys-radar-main
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  monitor:
+    if: github.ref == 'refs/heads/main' && github.repository == 'jadysfoo/jadys-ai-radar-skills'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test
+        run: python3 -m unittest discover -s tests -v
+      - name: Collect and verify public metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: python3 -m radar.monitor --repos 64 --files 8
+      - name: Build and check
+        run: |
+          python3 -m radar.build
+          python3 -m unittest discover -s tests
+          python3 -m radar.summary >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish only data and generated files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/queue.json data/catalog.json data/status.json data/feed.json data/feed.atom index.html MUSE.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh verified radar index and subscriptions"
+          git config --local credential.helper '!gh auth git-credential'
+          git push origin HEAD:main
