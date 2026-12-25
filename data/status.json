@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25T03:11:57Z",
+  "checked": "2026-12-25T07:25:49Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 76,
+      "repos": 78,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 63,
-      "repos": 10,
+      "items": 61,
+      "repos": 19,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,13 +39,14 @@
   },
   "examined": 64,
   "errors": {
+    "pinheirolabs/tappix-ai": "ValueError",
+    "hbbio/play0": "ValueError",
     "shadcn/ui": "HTTP 301",
     "sentry/dev": "HTTP 404",
-    "imeelinew/kit-setting-ui": "HTTP 301",
-    "hbbio/play0": "ValueError"
+    "imeelinew/kit-setting-ui": "HTTP 301"
   },
-  "skipped": 79,
-  "filtered": 5,
-  "pending": 126,
-  "new": 166
+  "skipped": 51,
+  "filtered": 22,
+  "pending": 145,
+  "new": 113
 }
