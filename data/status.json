@@ -1,22 +1,22 @@
 {
-  "checked": "2026-12-26T01:16:10Z",
+  "checked": "2026-12-26T10:11:35Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 15,
-      "repos": 15,
+      "items": 14,
+      "repos": 14,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 78,
+      "repos": 77,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 64,
-      "repos": 22,
+      "items": 63,
+      "repos": 32,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,24 +39,13 @@
   },
   "examined": 64,
   "errors": {
-    "tayyab-ilyas/trailerkit": "ValueError",
-    "always7895/framecraft": "HTTP 301",
-    "wauplin/hf-blender": "HTTP 301",
-    "bencraft-io/rugshield-agent": "HTTP 301",
-    "hbbio/play0": "ValueError",
-    "shadcn/ui": "HTTP 301",
-    "sentry/dev": "HTTP 404",
-    "imeelinew/kit-setting-ui": "HTTP 301",
-    "pinheirolabs/tappix-ai": "ValueError",
-    "jaiminbrahmbhatt/muse-custom-connectors": "ValueError",
-    "sickn33/agentic-awesome-skills": "tree truncated",
-    "hkdrm/pluriado": "HTTP 404",
-    "booklibkiettranagent92/kt-agentic-skill": "HTTP 404",
-    "myusufalghifari10/reproducible-research": "HTTP 404",
-    "liuquan766/xiaonan-mail": "HTTP 404"
+    "j1zc/gittik": "HTTP 404",
+    "sorenammd/film-studio-kit": "HTTP 301",
+    "haider1998/skillrefit": "ValueError",
+    "nishu0/mytaste_skills": "HTTP 404"
   },
-  "skipped": 69,
-  "filtered": 12,
-  "pending": 201,
-  "new": 87
+  "skipped": 22,
+  "filtered": 14,
+  "pending": 251,
+  "new": 62
 }
