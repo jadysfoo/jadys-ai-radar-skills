@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-26T17:42:52Z",
+  "checked": "2026-12-26T21:57:19Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 78,
+      "repos": 80,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
       "items": 66,
-      "repos": 25,
+      "repos": 28,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,11 +39,28 @@
   },
   "examined": 64,
   "errors": {
-    "micla39/ravn-translate": "HTTP 404",
-    "siratama1234/ai100apps": "ValueError"
+    "turnazeynep081/heleket-skills": "HTTP 503",
+    "idantas/design-engineering-skills": "HTTP 503",
+    "cathedralos/omega": "HTTP 503",
+    "fitchmultz/pi-agent-skills": "HTTP 503",
+    "msetsma/.dotfiles-agents": "HTTP 503",
+    "bu7mmmids/agentforge": "HTTP 503",
+    "promptpartner/agentsmith": "HTTP 503",
+    "alves404/domprism": "HTTP 503",
+    "niksavis/basicly": "HTTP 503",
+    "remmapai/remmap-dns-audit": "HTTP 503",
+    "slizzy020k-prog/decepticon-fusion": "HTTP 503",
+    "hassan4seo/claude-skills": "HTTP 404",
+    "akivaron/dit": "HTTP 503",
+    "xingrui7878-crypto/lokospace-ai-desktop": "HTTP 404",
+    "danielwh2/native-kit": "HTTP 301",
+    "xiaoming728/mstack": "HTTP 503",
+    "leonxlnx/taste-skill": "HTTP 503",
+    "emilkowalski/skills": "HTTP 503",
+    "lwolf4713/clouddeck": "HTTP 301"
   },
-  "skipped": 75,
-  "filtered": 19,
-  "pending": 313,
-  "new": 30
+  "skipped": 54,
+  "filtered": 13,
+  "pending": 364,
+  "new": 34
 }

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 1398,
-  "first_seq": 799,
-  "checked": "2026-12-26T17:42:52Z",
+  "cursor": 1432,
+  "first_seq": 833,
+  "checked": "2026-12-26T21:57:19Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,312 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 799,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "competitive-patent-analysis",
-      "repo": "yuhenan-patsnap/plugin-publishing-template",
-      "category": "web-development",
-      "url": "https://github.com/yuhenan-patsnap/plugin-publishing-template/blob/634f3d30e128c670dc84140d4a7ce39d385825bc/plugins/patsnap-ip/skills/competitive-patent-analysis/SKILL.md"
-    },
-    {
-      "seq": 800,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "ip-eou-investigation",
-      "repo": "yuhenan-patsnap/plugin-publishing-template",
-      "category": "web-development",
-      "url": "https://github.com/yuhenan-patsnap/plugin-publishing-template/blob/634f3d30e128c670dc84140d4a7ce39d385825bc/plugins/patsnap-ip/skills/ip-eou-investigation/SKILL.md"
-    },
-    {
-      "seq": 801,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "ip-novelty-search",
-      "repo": "yuhenan-patsnap/plugin-publishing-template",
-      "category": "web-development",
-      "url": "https://github.com/yuhenan-patsnap/plugin-publishing-template/blob/634f3d30e128c670dc84140d4a7ce39d385825bc/plugins/patsnap-ip/skills/ip-novelty-search/SKILL.md"
-    },
-    {
-      "seq": 802,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "ip-portfolio-analysis",
-      "repo": "yuhenan-patsnap/plugin-publishing-template",
-      "category": "web-development",
-      "url": "https://github.com/yuhenan-patsnap/plugin-publishing-template/blob/634f3d30e128c670dc84140d4a7ce39d385825bc/plugins/patsnap-ip/skills/ip-portfolio-analysis/SKILL.md"
-    },
-    {
-      "seq": 803,
-      "kind": "project",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "uceyl1n/music-mashup-studio",
-      "repo": "uceyl1n/music-mashup-studio",
-      "category": "ai-research",
-      "url": "https://github.com/uceyl1n/music-mashup-studio"
-    },
-    {
-      "seq": 804,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "music-mashup-studio",
-      "repo": "uceyl1n/music-mashup-studio",
-      "category": "workflow-automation",
-      "url": "https://github.com/uceyl1n/music-mashup-studio/blob/806c90163ee49fcbae9153c70f8affe3855723e6/skills/music-mashup-studio/SKILL.md"
-    },
-    {
-      "seq": 805,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "date-twinread",
-      "repo": "wsx5031060310guy/date-twinread",
-      "category": "development",
-      "url": "https://github.com/wsx5031060310guy/date-twinread/blob/6af0095314b75d983b356a3b46fa5d030f9b2920/skills/date-twinread/SKILL.md"
-    },
-    {
-      "seq": 806,
-      "kind": "project",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "ws0x/cerebro-skill",
-      "repo": "ws0x/cerebro-skill",
-      "category": "ai-research",
-      "url": "https://github.com/ws0x/cerebro-skill"
-    },
-    {
-      "seq": 807,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "cerebro",
-      "repo": "ws0x/cerebro-skill",
-      "category": "security",
-      "url": "https://github.com/ws0x/cerebro-skill/blob/dd99698b1eee280ddd09863dddd747d3cc6503f9/skills/cerebro/SKILL.md"
-    },
-    {
-      "seq": 808,
-      "kind": "project",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "15249287611/seedance-video-skill",
-      "repo": "15249287611/seedance-video-skill",
-      "category": "video",
-      "url": "https://github.com/15249287611/seedance-video-skill"
-    },
-    {
-      "seq": 809,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "seedance-video",
-      "repo": "15249287611/seedance-video-skill",
-      "category": "video",
-      "url": "https://github.com/15249287611/seedance-video-skill/blob/c6003fc62b295d4c24f874277775f91a78948ac8/skills/seedance-video/SKILL.md"
-    },
-    {
-      "seq": 810,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "coverage-gaps",
-      "repo": "nuncaeslupus/claude-arsenal",
-      "category": "development",
-      "url": "https://github.com/nuncaeslupus/claude-arsenal/blob/eb113312e26e2fe48b06c5e6c658367cbe790ad0/plugins/core/skills/coverage-gaps/SKILL.md"
-    },
-    {
-      "seq": 811,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "design",
-      "repo": "nuncaeslupus/claude-arsenal",
-      "category": "creative-design",
-      "url": "https://github.com/nuncaeslupus/claude-arsenal/blob/eb113312e26e2fe48b06c5e6c658367cbe790ad0/plugins/core/skills/design/SKILL.md"
-    },
-    {
-      "seq": 812,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "extension-release",
-      "repo": "nuncaeslupus/claude-arsenal",
-      "category": "web-data",
-      "url": "https://github.com/nuncaeslupus/claude-arsenal/blob/eb113312e26e2fe48b06c5e6c658367cbe790ad0/plugins/core/skills/extension-release/SKILL.md"
-    },
-    {
-      "seq": 813,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "excalidraw-mcp",
-      "repo": "anton-abyzov/vskill",
-      "category": "ai-research",
-      "url": "https://github.com/anton-abyzov/vskill/blob/5c3d4d7f2aa523d6077ce8e8757fc443a59b391b/skills/excalidraw-mcp/SKILL.md"
-    },
-    {
-      "seq": 814,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "handoff",
-      "repo": "anton-abyzov/vskill",
-      "category": "document-processing",
-      "url": "https://github.com/anton-abyzov/vskill/blob/5c3d4d7f2aa523d6077ce8e8757fc443a59b391b/skills/handoff/SKILL.md"
-    },
-    {
-      "seq": 815,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "html-report",
-      "repo": "anton-abyzov/vskill",
-      "category": "web-development",
-      "url": "https://github.com/anton-abyzov/vskill/blob/5c3d4d7f2aa523d6077ce8e8757fc443a59b391b/skills/html-report/SKILL.md"
-    },
-    {
-      "seq": 816,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "hyperframes-best-practices",
-      "repo": "anton-abyzov/vskill",
-      "category": "media",
-      "url": "https://github.com/anton-abyzov/vskill/blob/5c3d4d7f2aa523d6077ce8e8757fc443a59b391b/skills/hyperframes-best-practices/SKILL.md"
-    },
-    {
-      "seq": 817,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "motion-graphics-promo",
-      "repo": "anton-abyzov/vskill",
-      "category": "creative-design",
-      "url": "https://github.com/anton-abyzov/vskill/blob/5c3d4d7f2aa523d6077ce8e8757fc443a59b391b/skills/motion-graphics-promo/SKILL.md"
-    },
-    {
-      "seq": 818,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "cold-email",
-      "repo": "abdshaat/catervas",
-      "category": "enterprise-communication",
-      "url": "https://github.com/abdshaat/catervas/blob/3687d6b291842a975a4c7a9827340e5119138f79/packages/daemon/assets/skill-catalog/skills/cold-email/SKILL.md"
-    },
-    {
-      "seq": 819,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "competitive-brief",
-      "repo": "abdshaat/catervas",
-      "category": "business-marketing",
-      "url": "https://github.com/abdshaat/catervas/blob/3687d6b291842a975a4c7a9827340e5119138f79/packages/daemon/assets/skill-catalog/skills/competitive-brief/SKILL.md"
-    },
-    {
-      "seq": 820,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "competitor-analysis",
-      "repo": "abdshaat/catervas",
-      "category": "business-marketing",
-      "url": "https://github.com/abdshaat/catervas/blob/3687d6b291842a975a4c7a9827340e5119138f79/packages/daemon/assets/skill-catalog/skills/competitor-analysis/SKILL.md"
-    },
-    {
-      "seq": 821,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "compliance-check",
-      "repo": "abdshaat/catervas",
-      "category": "security",
-      "url": "https://github.com/abdshaat/catervas/blob/3687d6b291842a975a4c7a9827340e5119138f79/packages/daemon/assets/skill-catalog/skills/compliance-check/SKILL.md"
-    },
-    {
-      "seq": 822,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "content-strategy",
-      "repo": "abdshaat/catervas",
-      "category": "business-marketing",
-      "url": "https://github.com/abdshaat/catervas/blob/3687d6b291842a975a4c7a9827340e5119138f79/packages/daemon/assets/skill-catalog/skills/content-strategy/SKILL.md"
-    },
-    {
-      "seq": 823,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "apigee-agent-gateway-governance",
-      "repo": "google/skills",
-      "category": "ai-research",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/apigee-agent-gateway-governance/SKILL.md"
-    },
-    {
-      "seq": 824,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "application-design-center-design-deploy",
-      "repo": "google/skills",
-      "category": "creative-design",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/application-design-center-design-deploy/SKILL.md"
-    },
-    {
-      "seq": 825,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "application-integration-authoring",
-      "repo": "google/skills",
-      "category": "workflow-automation",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/application-integration-authoring/SKILL.md"
-    },
-    {
-      "seq": 826,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "application-integration-basics",
-      "repo": "google/skills",
-      "category": "development",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/application-integration-basics/SKILL.md"
-    },
-    {
-      "seq": 827,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "artifact-registry-troubleshooting",
-      "repo": "google/skills",
-      "category": "development",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/artifact-registry-troubleshooting/SKILL.md"
-    },
-    {
-      "seq": 828,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "assured-workloads-basics",
-      "repo": "google/skills",
-      "category": "security",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/assured-workloads-basics/SKILL.md"
-    },
-    {
-      "seq": 829,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "assuredworkloads-environment-assessor",
-      "repo": "google/skills",
-      "category": "security",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/assuredworkloads-environment-assessor/SKILL.md"
-    },
-    {
-      "seq": 830,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "discover-azure-skills",
-      "repo": "microsoft/azure-skills",
-      "category": "ai-research",
-      "url": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/discover-azure-skills/SKILL.md"
-    },
-    {
-      "seq": 831,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "entra-app-registration",
-      "repo": "microsoft/azure-skills",
-      "category": "security",
-      "url": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/entra-app-registration/SKILL.md"
-    },
-    {
-      "seq": 832,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "microsoft-foundry",
-      "repo": "microsoft/azure-skills",
-      "category": "workflow-automation",
-      "url": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md"
-    },
     {
       "seq": 833,
       "kind": "skill",
@@ -5422,10 +5116,316 @@
       "repo": "ducanh-ceccs/agent-skills",
       "category": "productivity",
       "url": "https://github.com/ducanh-ceccs/agent-skills/blob/647ddb12e8f85fc783918ecb9ea20c7c18c256af/skills/keep-project-knowledge/SKILL.md"
+    },
+    {
+      "seq": 1399,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "crypto-airdrop-research",
+      "repo": "turnazeynep081/heleket-skills",
+      "category": "productivity",
+      "url": "https://github.com/turnazeynep081/heleket-skills/blob/652071934d03fa280eb5b2eee131a4848d0958b7/skills/crypto-airdrop-research/SKILL.md"
+    },
+    {
+      "seq": 1400,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "crypto-gateway-vetting",
+      "repo": "turnazeynep081/heleket-skills",
+      "category": "workflow-automation",
+      "url": "https://github.com/turnazeynep081/heleket-skills/blob/652071934d03fa280eb5b2eee131a4848d0958b7/skills/crypto-gateway-vetting/SKILL.md"
+    },
+    {
+      "seq": 1401,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "paolo-auletta/whole",
+      "repo": "paolo-auletta/whole",
+      "category": "ai-research",
+      "url": "https://github.com/paolo-auletta/whole"
+    },
+    {
+      "seq": 1402,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "whole-awake",
+      "repo": "paolo-auletta/whole",
+      "category": "development",
+      "url": "https://github.com/paolo-auletta/whole/blob/4187fd04079c479771aae759ff9f2bf9fe26b032/Skills/whole-awake/SKILL.md"
+    },
+    {
+      "seq": 1403,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "whole-clean",
+      "repo": "paolo-auletta/whole",
+      "category": "development",
+      "url": "https://github.com/paolo-auletta/whole/blob/4187fd04079c479771aae759ff9f2bf9fe26b032/Skills/whole-clean/SKILL.md"
+    },
+    {
+      "seq": 1404,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "whole-network",
+      "repo": "paolo-auletta/whole",
+      "category": "video",
+      "url": "https://github.com/paolo-auletta/whole/blob/4187fd04079c479771aae759ff9f2bf9fe26b032/Skills/whole-network/SKILL.md"
+    },
+    {
+      "seq": 1405,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "convo-design-audit",
+      "repo": "idantas/design-engineering-skills",
+      "category": "creative-design",
+      "url": "https://github.com/idantas/design-engineering-skills/blob/cc784de13b0e2f9f461df12bf13c24b7b61daa86/skills/convo-design-audit/SKILL.md"
+    },
+    {
+      "seq": 1406,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "safe-code-review",
+      "repo": "idantas/design-engineering-skills",
+      "category": "development",
+      "url": "https://github.com/idantas/design-engineering-skills/blob/cc784de13b0e2f9f461df12bf13c24b7b61daa86/skills/safe-code-review/SKILL.md"
+    },
+    {
+      "seq": 1407,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "deadlocks",
+      "repo": "cathedralos/omega",
+      "category": "development",
+      "url": "https://github.com/cathedralos/omega/blob/b6076a578a0542eef94da58d58a699ae3c65dbe8/.agents/skills/deadlocks/SKILL.md"
+    },
+    {
+      "seq": 1408,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "deslop",
+      "repo": "fitchmultz/pi-agent-skills",
+      "category": "development",
+      "url": "https://github.com/fitchmultz/pi-agent-skills/blob/55c285e33a234df8cb91ce1143399e42d47792f3/skills/deslop/SKILL.md"
+    },
+    {
+      "seq": 1409,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "diagram-creation",
+      "repo": "fitchmultz/pi-agent-skills",
+      "category": "web-development",
+      "url": "https://github.com/fitchmultz/pi-agent-skills/blob/55c285e33a234df8cb91ce1143399e42d47792f3/skills/diagram-creation/SKILL.md"
+    },
+    {
+      "seq": 1410,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "dogfood",
+      "repo": "fitchmultz/pi-agent-skills",
+      "category": "development",
+      "url": "https://github.com/fitchmultz/pi-agent-skills/blob/55c285e33a234df8cb91ce1143399e42d47792f3/skills/dogfood/SKILL.md"
+    },
+    {
+      "seq": 1411,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "argus-diagnostics",
+      "repo": "msetsma/.dotfiles-agents",
+      "category": "development",
+      "url": "https://github.com/msetsma/.dotfiles-agents/blob/936b320f9938c0ec6ffcecb34de27bbc0fc11a2f/catalog/skills/argus-diagnostics/SKILL.md"
+    },
+    {
+      "seq": 1412,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "github-glowup",
+      "repo": "msetsma/.dotfiles-agents",
+      "category": "workflow-automation",
+      "url": "https://github.com/msetsma/.dotfiles-agents/blob/936b320f9938c0ec6ffcecb34de27bbc0fc11a2f/catalog/skills/github-glowup/SKILL.md"
+    },
+    {
+      "seq": 1413,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "t3-project-icons",
+      "repo": "msetsma/.dotfiles-agents",
+      "category": "media",
+      "url": "https://github.com/msetsma/.dotfiles-agents/blob/936b320f9938c0ec6ffcecb34de27bbc0fc11a2f/catalog/skills/t3-project-icons/SKILL.md"
+    },
+    {
+      "seq": 1414,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "bu7mmmids/agentforge",
+      "repo": "bu7mmmids/agentforge",
+      "category": "ai-research",
+      "url": "https://github.com/bu7mmmids/agentforge"
+    },
+    {
+      "seq": 1415,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "decision-record",
+      "repo": "bu7mmmids/agentforge",
+      "category": "development",
+      "url": "https://github.com/bu7mmmids/agentforge/blob/869be0b7f2846f4ce8109990f8f9c0419ee1c2a6/registry/decision-record/1.0.0/decision-record/SKILL.md"
+    },
+    {
+      "seq": 1416,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "yfeng1714/skillbisect",
+      "repo": "yfeng1714/skillbisect",
+      "category": "ai-research",
+      "url": "https://github.com/yfeng1714/skillbisect"
+    },
+    {
+      "seq": 1417,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "design-review",
+      "repo": "promptpartner/agentsmith",
+      "category": "creative-design",
+      "url": "https://github.com/promptpartner/agentsmith/blob/3ed1f6109e2b325d5a06c61d8db73e24cf6c979a/examples/ui-component-library/.claude/skills/design-review/SKILL.md"
+    },
+    {
+      "seq": 1418,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "autonomous-run",
+      "repo": "promptpartner/agentsmith",
+      "category": "development",
+      "url": "https://github.com/promptpartner/agentsmith/blob/3ed1f6109e2b325d5a06c61d8db73e24cf6c979a/skills/autonomous-run/SKILL.md"
+    },
+    {
+      "seq": 1419,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "example-skill",
+      "repo": "promptpartner/agentsmith",
+      "category": "workflow-automation",
+      "url": "https://github.com/promptpartner/agentsmith/blob/3ed1f6109e2b325d5a06c61d8db73e24cf6c979a/skills/example-skill/SKILL.md"
+    },
+    {
+      "seq": 1420,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "domprism",
+      "repo": "alves404/domprism",
+      "category": "workflow-automation",
+      "url": "https://github.com/alves404/domprism/blob/d6c6a5da4ccc50bf60aeee7f3bc4752da995e2f1/.agents/skills/domprism/SKILL.md"
+    },
+    {
+      "seq": 1421,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "cli-tools",
+      "repo": "niksavis/basicly",
+      "category": "document-processing",
+      "url": "https://github.com/niksavis/basicly/blob/a8d657029d57a3faa79dd8413a6610b6fe281b6d/.agents/skills/cli-tools/SKILL.md"
+    },
+    {
+      "seq": 1422,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "skills-sync",
+      "repo": "ryanreh99/skills-sync",
+      "category": "ai-research",
+      "url": "https://github.com/ryanreh99/skills-sync/blob/c52ae6911052a755ad3832e4503d67c37c0382f7/skills/skills-sync/SKILL.md"
+    },
+    {
+      "seq": 1423,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "zhy54/l10n-review",
+      "repo": "zhy54/l10n-review",
+      "category": "ai-research",
+      "url": "https://github.com/zhy54/l10n-review"
+    },
+    {
+      "seq": 1424,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "l10n-review",
+      "repo": "zhy54/l10n-review",
+      "category": "document-processing",
+      "url": "https://github.com/zhy54/l10n-review/blob/785cd07627a641b315791f66860eb8de2032b614/plugins/l10n-review/skills/l10n-review/SKILL.md"
+    },
+    {
+      "seq": 1425,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "lusor-ai/phone-cli",
+      "repo": "lusor-ai/phone-cli",
+      "category": "ai-research",
+      "url": "https://github.com/lusor-ai/phone-cli"
+    },
+    {
+      "seq": 1426,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "phone",
+      "repo": "lusor-ai/phone-cli",
+      "category": "web-data",
+      "url": "https://github.com/lusor-ai/phone-cli/blob/ae05c4b94cbcbeac0eaf1382fba919cc992cb7f8/skills/phone/SKILL.md"
+    },
+    {
+      "seq": 1427,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "remmapai/remmap-bgp-audit",
+      "repo": "remmapai/remmap-bgp-audit",
+      "category": "security",
+      "url": "https://github.com/remmapai/remmap-bgp-audit"
+    },
+    {
+      "seq": 1428,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "remmapai/remmap-dns-audit",
+      "repo": "remmapai/remmap-dns-audit",
+      "category": "security",
+      "url": "https://github.com/remmapai/remmap-dns-audit"
+    },
+    {
+      "seq": 1429,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "romiluz13/did-it-lie",
+      "repo": "romiluz13/did-it-lie",
+      "category": "development",
+      "url": "https://github.com/romiluz13/did-it-lie"
+    },
+    {
+      "seq": 1430,
+      "kind": "skill",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "did-it-lie",
+      "repo": "romiluz13/did-it-lie",
+      "category": "development",
+      "url": "https://github.com/romiluz13/did-it-lie/blob/9ad6a0e0169685f8ec7e9d64c06e0783a546e656/skills/did-it-lie/SKILL.md"
+    },
+    {
+      "seq": 1431,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "ms1ny-hue/approval-bound-change-gateway",
+      "repo": "ms1ny-hue/approval-bound-change-gateway",
+      "category": "workflow-automation",
+      "url": "https://github.com/ms1ny-hue/approval-bound-change-gateway"
+    },
+    {
+      "seq": 1432,
+      "kind": "project",
+      "date": "2026-12-26T21:57:19Z",
+      "name": "akivaron/dit",
+      "repo": "akivaron/dit",
+      "category": "development",
+      "url": "https://github.com/akivaron/dit"
     }
   ],
   "status": {
-    "checked": "2026-12-26T17:42:52Z",
+    "checked": "2026-12-26T21:57:19Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
@@ -5436,13 +5436,13 @@
       "GitHub Search": {
         "state": "ok",
         "items": 80,
-        "repos": 78,
+        "repos": 80,
         "partial": 0
       },
       "Hacker News": {
         "state": "ok",
         "items": 66,
-        "repos": 25,
+        "repos": 28,
         "partial": 0
       },
       "Product Hunt": {
@@ -5465,14 +5465,31 @@
     },
     "examined": 64,
     "errors": {
-      "micla39/ravn-translate": "HTTP 404",
-      "siratama1234/ai100apps": "ValueError"
+      "turnazeynep081/heleket-skills": "HTTP 503",
+      "idantas/design-engineering-skills": "HTTP 503",
+      "cathedralos/omega": "HTTP 503",
+      "fitchmultz/pi-agent-skills": "HTTP 503",
+      "msetsma/.dotfiles-agents": "HTTP 503",
+      "bu7mmmids/agentforge": "HTTP 503",
+      "promptpartner/agentsmith": "HTTP 503",
+      "alves404/domprism": "HTTP 503",
+      "niksavis/basicly": "HTTP 503",
+      "remmapai/remmap-dns-audit": "HTTP 503",
+      "slizzy020k-prog/decepticon-fusion": "HTTP 503",
+      "hassan4seo/claude-skills": "HTTP 404",
+      "akivaron/dit": "HTTP 503",
+      "xingrui7878-crypto/lokospace-ai-desktop": "HTTP 404",
+      "danielwh2/native-kit": "HTTP 301",
+      "xiaoming728/mstack": "HTTP 503",
+      "leonxlnx/taste-skill": "HTTP 503",
+      "emilkowalski/skills": "HTTP 503",
+      "lwolf4713/clouddeck": "HTTP 301"
     },
-    "skipped": 75,
-    "filtered": 19,
-    "pending": 313,
-    "new": 30
+    "skipped": 54,
+    "filtered": 13,
+    "pending": 364,
+    "new": 34
   },
-  "total_projects": 128,
-  "total_skills": 2029
+  "total_projects": 138,
+  "total_skills": 2053
 }
