@@ -1,22 +1,22 @@
 {
-  "checked": "2026-12-26T10:11:35Z",
+  "checked": "2026-12-26T17:42:52Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 14,
-      "repos": 14,
+      "items": 15,
+      "repos": 15,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 77,
+      "repos": 78,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 63,
-      "repos": 32,
+      "items": 66,
+      "repos": 25,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,13 +39,11 @@
   },
   "examined": 64,
   "errors": {
-    "j1zc/gittik": "HTTP 404",
-    "sorenammd/film-studio-kit": "HTTP 301",
-    "haider1998/skillrefit": "ValueError",
-    "nishu0/mytaste_skills": "HTTP 404"
+    "micla39/ravn-translate": "HTTP 404",
+    "siratama1234/ai100apps": "ValueError"
   },
-  "skipped": 22,
-  "filtered": 14,
-  "pending": 251,
-  "new": 62
+  "skipped": 75,
+  "filtered": 19,
+  "pending": 313,
+  "new": 30
 }
