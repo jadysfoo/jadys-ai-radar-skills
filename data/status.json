@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-27T13:28:41Z",
+  "checked": "2026-12-27T17:03:14Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 12,
-      "repos": 12,
+      "items": 11,
+      "repos": 11,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 77,
+      "repos": 74,
       "partial": 0
     },
     "Hacker News": {
@@ -39,11 +39,12 @@
   },
   "examined": 64,
   "errors": {
-    "dicekakumei/inochigoi-film": "HTTP 404",
-    "shane7538-boop/pdf-editor-tw": "HTTP 301"
+    "henry-comnexgroup/support-creatives": "HTTP 404",
+    "paten-muse/paten-muse": "HTTP 301",
+    "parvez/macwho": "ValueError"
   },
   "skipped": 29,
-  "filtered": 21,
-  "pending": 462,
-  "new": 52
+  "filtered": 17,
+  "pending": 504,
+  "new": 34
 }
