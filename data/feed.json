@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 1432,
-  "first_seq": 833,
-  "checked": "2026-12-26T21:57:19Z",
+  "cursor": 1445,
+  "first_seq": 846,
+  "checked": "2026-12-27T05:54:11Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,123 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 833,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "deploy-model",
-      "repo": "microsoft/azure-skills",
-      "category": "ai-research",
-      "url": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model/SKILL.md"
-    },
-    {
-      "seq": 834,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "xiaohongshu-douyin-compare",
-      "repo": "jcaiagent7143-ui/linkdigest-mcp",
-      "category": "productivity",
-      "url": "https://github.com/jcaiagent7143-ui/linkdigest-mcp/blob/b3469f8710c5f373ca8e269a2d9af6dc249444b8/skills/xiaohongshu-douyin-compare/SKILL.md"
-    },
-    {
-      "seq": 835,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "xiaohongshu-douyin-last-30-days",
-      "repo": "jcaiagent7143-ui/linkdigest-mcp",
-      "category": "web-development",
-      "url": "https://github.com/jcaiagent7143-ui/linkdigest-mcp/blob/b3469f8710c5f373ca8e269a2d9af6dc249444b8/skills/xiaohongshu-douyin-last-30-days/SKILL.md"
-    },
-    {
-      "seq": 836,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "xiaohongshu-note-summary",
-      "repo": "jcaiagent7143-ui/linkdigest-mcp",
-      "category": "video",
-      "url": "https://github.com/jcaiagent7143-ui/linkdigest-mcp/blob/b3469f8710c5f373ca8e269a2d9af6dc249444b8/skills/xiaohongshu-note-summary/SKILL.md"
-    },
-    {
-      "seq": 837,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "xiaohongshu-note-to-text",
-      "repo": "jcaiagent7143-ui/linkdigest-mcp",
-      "category": "document-processing",
-      "url": "https://github.com/jcaiagent7143-ui/linkdigest-mcp/blob/b3469f8710c5f373ca8e269a2d9af6dc249444b8/skills/xiaohongshu-note-to-text/SKILL.md"
-    },
-    {
-      "seq": 838,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "xiaohongshu-search-to-text",
-      "repo": "jcaiagent7143-ui/linkdigest-mcp",
-      "category": "productivity",
-      "url": "https://github.com/jcaiagent7143-ui/linkdigest-mcp/blob/b3469f8710c5f373ca8e269a2d9af6dc249444b8/skills/xiaohongshu-search-to-text/SKILL.md"
-    },
-    {
-      "seq": 839,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "prospecting",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "business-marketing",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/prospecting/SKILL.md"
-    },
-    {
-      "seq": 840,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "public-relations",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "media",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/public-relations/SKILL.md"
-    },
-    {
-      "seq": 841,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "referrals",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "document-processing",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/referrals/SKILL.md"
-    },
-    {
-      "seq": 842,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "reverse-engineer-marketing",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "business-marketing",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/reverse-engineer-marketing/SKILL.md"
-    },
-    {
-      "seq": 843,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "revops",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "business-marketing",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/revops/SKILL.md"
-    },
-    {
-      "seq": 844,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "sales-enablement",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "business-marketing",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/sales-enablement/SKILL.md"
-    },
-    {
-      "seq": 845,
-      "kind": "skill",
-      "date": "2026-12-25T10:42:49Z",
-      "name": "schema",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "business-marketing",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/schema/SKILL.md"
-    },
     {
       "seq": 846,
       "kind": "skill",
@@ -5422,10 +5305,127 @@
       "repo": "akivaron/dit",
       "category": "development",
       "url": "https://github.com/akivaron/dit"
+    },
+    {
+      "seq": 1433,
+      "kind": "project",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "nephtys000/federal-bid-watch",
+      "repo": "nephtys000/federal-bid-watch",
+      "category": "ai-research",
+      "url": "https://github.com/nephtys000/federal-bid-watch"
+    },
+    {
+      "seq": 1434,
+      "kind": "project",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "farrashaykar/anywheremcp",
+      "repo": "farrashaykar/anywheremcp",
+      "category": "development",
+      "url": "https://github.com/farrashaykar/anywheremcp"
+    },
+    {
+      "seq": 1435,
+      "kind": "project",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "samfyren/my-prompts",
+      "repo": "samfyren/my-prompts",
+      "category": "ai-research",
+      "url": "https://github.com/samfyren/my-prompts"
+    },
+    {
+      "seq": 1436,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "doubao-shortdrama-casting-lock",
+      "repo": "samfyren/my-prompts",
+      "category": "video",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/doubao-shortdrama-casting-lock/SKILL.md"
+    },
+    {
+      "seq": 1437,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "novel-studio",
+      "repo": "samfyren/my-prompts",
+      "category": "document-processing",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/novel-studio/SKILL.md"
+    },
+    {
+      "seq": 1438,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "portrait-param-prompt",
+      "repo": "samfyren/my-prompts",
+      "category": "media",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/portrait-param-prompt/SKILL.md"
+    },
+    {
+      "seq": 1439,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "portrait-to-prompt-v24",
+      "repo": "samfyren/my-prompts",
+      "category": "media",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/portrait-to-prompt-v24/SKILL.md"
+    },
+    {
+      "seq": 1440,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "portrait-to-prompt",
+      "repo": "samfyren/my-prompts",
+      "category": "media",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/portrait-to-prompt/SKILL.md"
+    },
+    {
+      "seq": 1441,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "script-to-video-prompts-4-4",
+      "repo": "samfyren/my-prompts",
+      "category": "video",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/script-to-video-prompts-4-4/SKILL.md"
+    },
+    {
+      "seq": 1442,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "emisso-discovery",
+      "repo": "emisso-ai/cli",
+      "category": "security",
+      "url": "https://github.com/emisso-ai/cli/blob/01be4960248ee630a574a97dbe83f066733a706c/skills/emisso-discovery/SKILL.md"
+    },
+    {
+      "seq": 1443,
+      "kind": "project",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "context-dot-dev/blood-browser",
+      "repo": "context-dot-dev/blood-browser",
+      "category": "web-data",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "seq": 1444,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "retro",
+      "repo": "swarm-ax/agent-orchestration",
+      "category": "development",
+      "url": "https://github.com/swarm-ax/agent-orchestration/blob/a5da233347aa648b8c174932c4f1e0696d5a27c5/.agents/skills/retro/SKILL.md"
+    },
+    {
+      "seq": 1445,
+      "kind": "skill",
+      "date": "2026-12-27T05:54:11Z",
+      "name": "agent-orchestration",
+      "repo": "swarm-ax/agent-orchestration",
+      "category": "development",
+      "url": "https://github.com/swarm-ax/agent-orchestration/blob/a5da233347aa648b8c174932c4f1e0696d5a27c5/skills/agent-orchestration/SKILL.md"
     }
   ],
   "status": {
-    "checked": "2026-12-26T21:57:19Z",
+    "checked": "2026-12-27T05:54:11Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
@@ -5436,13 +5436,13 @@
       "GitHub Search": {
         "state": "ok",
         "items": 80,
-        "repos": 80,
+        "repos": 78,
         "partial": 0
       },
       "Hacker News": {
         "state": "ok",
-        "items": 66,
-        "repos": 28,
+        "items": 64,
+        "repos": 24,
         "partial": 0
       },
       "Product Hunt": {
@@ -5465,31 +5465,15 @@
     },
     "examined": 64,
     "errors": {
-      "turnazeynep081/heleket-skills": "HTTP 503",
-      "idantas/design-engineering-skills": "HTTP 503",
-      "cathedralos/omega": "HTTP 503",
-      "fitchmultz/pi-agent-skills": "HTTP 503",
-      "msetsma/.dotfiles-agents": "HTTP 503",
-      "bu7mmmids/agentforge": "HTTP 503",
-      "promptpartner/agentsmith": "HTTP 503",
-      "alves404/domprism": "HTTP 503",
-      "niksavis/basicly": "HTTP 503",
-      "remmapai/remmap-dns-audit": "HTTP 503",
-      "slizzy020k-prog/decepticon-fusion": "HTTP 503",
-      "hassan4seo/claude-skills": "HTTP 404",
-      "akivaron/dit": "HTTP 503",
-      "xingrui7878-crypto/lokospace-ai-desktop": "HTTP 404",
-      "danielwh2/native-kit": "HTTP 301",
-      "xiaoming728/mstack": "HTTP 503",
-      "leonxlnx/taste-skill": "HTTP 503",
-      "emilkowalski/skills": "HTTP 503",
-      "lwolf4713/clouddeck": "HTTP 301"
+      "mustelguild/musteltail": "ValueError",
+      "sanka-dev425/museflow-ai": "HTTP 404",
+      "khalidhasan11/orbital-agent": "HTTP 301"
     },
-    "skipped": 54,
-    "filtered": 13,
-    "pending": 364,
-    "new": 34
+    "skipped": 25,
+    "filtered": 32,
+    "pending": 414,
+    "new": 13
   },
-  "total_projects": 138,
-  "total_skills": 2053
+  "total_projects": 142,
+  "total_skills": 2062
 }
