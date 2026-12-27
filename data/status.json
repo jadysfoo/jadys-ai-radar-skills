@@ -1,22 +1,22 @@
 {
-  "checked": "2026-12-27T05:54:11Z",
+  "checked": "2026-12-27T13:28:41Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 15,
-      "repos": 15,
+      "items": 12,
+      "repos": 12,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 78,
+      "repos": 77,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 64,
-      "repos": 24,
+      "items": 65,
+      "repos": 23,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,12 +39,11 @@
   },
   "examined": 64,
   "errors": {
-    "mustelguild/musteltail": "ValueError",
-    "sanka-dev425/museflow-ai": "HTTP 404",
-    "khalidhasan11/orbital-agent": "HTTP 301"
+    "dicekakumei/inochigoi-film": "HTTP 404",
+    "shane7538-boop/pdf-editor-tw": "HTTP 301"
   },
-  "skipped": 25,
-  "filtered": 32,
-  "pending": 414,
-  "new": 13
+  "skipped": 29,
+  "filtered": 21,
+  "pending": 462,
+  "new": 52
 }
