@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 1531,
-  "first_seq": 932,
-  "checked": "2026-12-27T17:03:14Z",
+  "cursor": 1566,
+  "first_seq": 967,
+  "checked": "2026-12-27T19:50:55Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,321 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 932,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "copy-editing",
-      "repo": "abdshaat/catervas",
-      "category": "business-marketing",
-      "url": "https://github.com/abdshaat/catervas/blob/3687d6b291842a975a4c7a9827340e5119138f79/packages/daemon/assets/skill-catalog/skills/copy-editing/SKILL.md"
-    },
-    {
-      "seq": 933,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "copywriting",
-      "repo": "abdshaat/catervas",
-      "category": "business-marketing",
-      "url": "https://github.com/abdshaat/catervas/blob/3687d6b291842a975a4c7a9827340e5119138f79/packages/daemon/assets/skill-catalog/skills/copywriting/SKILL.md"
-    },
-    {
-      "seq": 934,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "core-web-vitals",
-      "repo": "abdshaat/catervas",
-      "category": "creative-design",
-      "url": "https://github.com/abdshaat/catervas/blob/3687d6b291842a975a4c7a9827340e5119138f79/packages/daemon/assets/skill-catalog/skills/core-web-vitals/SKILL.md"
-    },
-    {
-      "seq": 935,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "assuredworkloads-frameworks-navigator",
-      "repo": "google/skills",
-      "category": "security",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/assuredworkloads-frameworks-navigator/SKILL.md"
-    },
-    {
-      "seq": 936,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "assuredworkloads-violation-assessor",
-      "repo": "google/skills",
-      "category": "security",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/assuredworkloads-violation-assessor/SKILL.md"
-    },
-    {
-      "seq": 937,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "assuredworkloads-violation-remediation",
-      "repo": "google/skills",
-      "category": "security",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/assuredworkloads-violation-remediation/SKILL.md"
-    },
-    {
-      "seq": 938,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "bigquery-ai-ml",
-      "repo": "google/skills",
-      "category": "ai-research",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/bigquery-ai-ml/SKILL.md"
-    },
-    {
-      "seq": 939,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "bigquery-basics",
-      "repo": "google/skills",
-      "category": "database",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/bigquery-basics/SKILL.md"
-    },
-    {
-      "seq": 940,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "bigquery-bigframes",
-      "repo": "google/skills",
-      "category": "ai-research",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/bigquery-bigframes/SKILL.md"
-    },
-    {
-      "seq": 941,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "bigquery-migration-data-exporter",
-      "repo": "google/skills",
-      "category": "database",
-      "url": "https://github.com/google/skills/blob/89b3b354b947a4a19d5f729591f52c4542526eb4/skills/cloud/bigquery-migration-data-exporter/SKILL.md"
-    },
-    {
-      "seq": 942,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "foundry-iq",
-      "repo": "microsoft/azure-skills",
-      "category": "document-processing",
-      "url": "https://github.com/microsoft/azure-skills/blob/0d4ddd407ee765b60b432b58b725ee0a7094e19e/.github/plugins/foundry-iq-skills/skills/foundry-iq/SKILL.md"
-    },
-    {
-      "seq": 943,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "site-architecture",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "web-development",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/site-architecture/SKILL.md"
-    },
-    {
-      "seq": 944,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "sms",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "security",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/sms/SKILL.md"
-    },
-    {
-      "seq": 945,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "social",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "business-marketing",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/social/SKILL.md"
-    },
-    {
-      "seq": 946,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "video",
-      "repo": "coreyhaines31/marketingskills",
-      "category": "video",
-      "url": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/video/SKILL.md"
-    },
-    {
-      "seq": 947,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "mcp-server-patterns",
-      "repo": "pukipli/everything-claude-code",
-      "category": "ai-research",
-      "url": "https://github.com/pukipli/everything-claude-code/blob/7591dfa0ffe923f060bb3a2b2fb2199b6f8e0b6a/.agents/skills/mcp-server-patterns/SKILL.md"
-    },
-    {
-      "seq": 948,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "mle-workflow",
-      "repo": "pukipli/everything-claude-code",
-      "category": "workflow-automation",
-      "url": "https://github.com/pukipli/everything-claude-code/blob/7591dfa0ffe923f060bb3a2b2fb2199b6f8e0b6a/.agents/skills/mle-workflow/SKILL.md"
-    },
-    {
-      "seq": 949,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "module-governance",
-      "repo": "pukipli/everything-claude-code",
-      "category": "creative-design",
-      "url": "https://github.com/pukipli/everything-claude-code/blob/7591dfa0ffe923f060bb3a2b2fb2199b6f8e0b6a/.agents/skills/module-governance/SKILL.md"
-    },
-    {
-      "seq": 950,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "nextjs-turbopack",
-      "repo": "pukipli/everything-claude-code",
-      "category": "web-development",
-      "url": "https://github.com/pukipli/everything-claude-code/blob/7591dfa0ffe923f060bb3a2b2fb2199b6f8e0b6a/.agents/skills/nextjs-turbopack/SKILL.md"
-    },
-    {
-      "seq": 951,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "plan-canvas",
-      "repo": "pukipli/everything-claude-code",
-      "category": "web-development",
-      "url": "https://github.com/pukipli/everything-claude-code/blob/7591dfa0ffe923f060bb3a2b2fb2199b6f8e0b6a/.agents/skills/plan-canvas/SKILL.md"
-    },
-    {
-      "seq": 952,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "security-review",
-      "repo": "pukipli/everything-claude-code",
-      "category": "security",
-      "url": "https://github.com/pukipli/everything-claude-code/blob/7591dfa0ffe923f060bb3a2b2fb2199b6f8e0b6a/.agents/skills/security-review/SKILL.md"
-    },
-    {
-      "seq": 953,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "kktdd",
-      "repo": "knifelfstudio/knifelfskill",
-      "category": "development",
-      "url": "https://github.com/knifelfstudio/knifelfskill/blob/f3919084eea255284376bfb8caa79cb085824e7f/skills/kktdd/SKILL.md"
-    },
-    {
-      "seq": 954,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "re-verify-findings",
-      "repo": "youcisla/youcisla-swarm",
-      "category": "web-data",
-      "url": "https://github.com/youcisla/youcisla-swarm/blob/723d22021b5930e67a1b96c845abcdff7cb46e1c/skills/core/re-verify-findings/SKILL.md"
-    },
-    {
-      "seq": 955,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "read-before-build",
-      "repo": "youcisla/youcisla-swarm",
-      "category": "document-processing",
-      "url": "https://github.com/youcisla/youcisla-swarm/blob/723d22021b5930e67a1b96c845abcdff7cb46e1c/skills/core/read-before-build/SKILL.md"
-    },
-    {
-      "seq": 956,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "review-a-change",
-      "repo": "youcisla/youcisla-swarm",
-      "category": "development",
-      "url": "https://github.com/youcisla/youcisla-swarm/blob/723d22021b5930e67a1b96c845abcdff7cb46e1c/skills/core/review-a-change/SKILL.md"
-    },
-    {
-      "seq": 957,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "safe-refactor",
-      "repo": "youcisla/youcisla-swarm",
-      "category": "development",
-      "url": "https://github.com/youcisla/youcisla-swarm/blob/723d22021b5930e67a1b96c845abcdff7cb46e1c/skills/core/safe-refactor/SKILL.md"
-    },
-    {
-      "seq": 958,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "html-ppt-obsidian-claude-gradient",
-      "repo": "nexu-io/open-design",
-      "category": "web-development",
-      "url": "https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt-obsidian-claude-gradient/SKILL.md"
-    },
-    {
-      "seq": 959,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "html-ppt-pitch-deck",
-      "repo": "nexu-io/open-design",
-      "category": "web-development",
-      "url": "https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt-pitch-deck/SKILL.md"
-    },
-    {
-      "seq": 960,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "html-ppt-product-launch",
-      "repo": "nexu-io/open-design",
-      "category": "web-development",
-      "url": "https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt-product-launch/SKILL.md"
-    },
-    {
-      "seq": 961,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "html-ppt-taste-brutalist",
-      "repo": "nexu-io/open-design",
-      "category": "web-development",
-      "url": "https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt-taste-brutalist/SKILL.md"
-    },
-    {
-      "seq": 962,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "html-ppt-taste-editorial",
-      "repo": "nexu-io/open-design",
-      "category": "web-development",
-      "url": "https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt-taste-editorial/SKILL.md"
-    },
-    {
-      "seq": 963,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "html-ppt-tech-sharing",
-      "repo": "nexu-io/open-design",
-      "category": "web-development",
-      "url": "https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt-tech-sharing/SKILL.md"
-    },
-    {
-      "seq": 964,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "html-ppt-testing-safety-alert",
-      "repo": "nexu-io/open-design",
-      "category": "web-development",
-      "url": "https://github.com/nexu-io/open-design/blob/43b970b4769fb848cb8e551e2b03a8d587cf3cfb/design-templates/html-ppt-testing-safety-alert/SKILL.md"
-    },
-    {
-      "seq": 965,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "srx-ipsec-hub-spoke",
-      "repo": "mechubsec/fwskillsshare",
-      "category": "creative-design",
-      "url": "https://github.com/mechubsec/fwskillsshare/blob/957695b248bbdf2413a16b018623cbad4a70d3f8/skills/srx-ipsec-hub-spoke/SKILL.md"
-    },
-    {
-      "seq": 966,
-      "kind": "skill",
-      "date": "2026-12-25T15:04:25Z",
-      "name": "srx-license-signature-maintenance",
-      "repo": "mechubsec/fwskillsshare",
-      "category": "creative-design",
-      "url": "https://github.com/mechubsec/fwskillsshare/blob/957695b248bbdf2413a16b018623cbad4a70d3f8/skills/srx-license-signature-maintenance/SKILL.md"
-    },
     {
       "seq": 967,
       "kind": "skill",
@@ -5422,27 +5107,342 @@
       "repo": "noahdgrant/nightshift",
       "category": "creative-design",
       "url": "https://github.com/noahdgrant/nightshift/blob/eb70b2e78a31bf85bef8385b4a7bb9b504c9ef5d/skills/ns-design-service/SKILL.md"
+    },
+    {
+      "seq": 1532,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "rust-skills",
+      "repo": "matinzd/paron",
+      "category": "development",
+      "url": "https://github.com/matinzd/paron/blob/2e129ee951057f65b2fc542660cbf43c48fa3116/.claude/skills/rust-skills/SKILL.md"
+    },
+    {
+      "seq": 1533,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "frizzoot/scuro",
+      "repo": "frizzoot/scuro",
+      "category": "security",
+      "url": "https://github.com/frizzoot/scuro"
+    },
+    {
+      "seq": 1534,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "roshang1t/craftline-ui",
+      "repo": "roshang1t/craftline-ui",
+      "category": "web-development",
+      "url": "https://github.com/roshang1t/craftline-ui"
+    },
+    {
+      "seq": 1535,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "craftline-ui",
+      "repo": "roshang1t/craftline-ui",
+      "category": "web-development",
+      "url": "https://github.com/roshang1t/craftline-ui/blob/da9d6446743cc23539cbbf22f485cd83d1005ba7/skills/craftline-ui/SKILL.md"
+    },
+    {
+      "seq": 1536,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "frizzoot/scuro-desktop",
+      "repo": "frizzoot/scuro-desktop",
+      "category": "security",
+      "url": "https://github.com/frizzoot/scuro-desktop"
+    },
+    {
+      "seq": 1537,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "filora-studio",
+      "repo": "archangeventure-creator/filora-ai",
+      "category": "video",
+      "url": "https://github.com/archangeventure-creator/filora-ai/blob/836eb0ec5f0ed4aa56e7a6087c8db96b29b7e13a/skill/filora-studio/SKILL.md"
+    },
+    {
+      "seq": 1538,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "pixelgolem/antigravity-setup",
+      "repo": "pixelgolem/antigravity-setup",
+      "category": "ai-research",
+      "url": "https://github.com/pixelgolem/antigravity-setup"
+    },
+    {
+      "seq": 1539,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "antigravity-setup",
+      "repo": "pixelgolem/antigravity-setup",
+      "category": "ai-research",
+      "url": "https://github.com/pixelgolem/antigravity-setup/blob/40d8ce789e8e85301028f66a50844d560dd131b6/skills/antigravity-setup/SKILL.md"
+    },
+    {
+      "seq": 1540,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "audit-erc-drc-and-safety",
+      "repo": "w1ne/labwired-core",
+      "category": "creative-design",
+      "url": "https://github.com/w1ne/labwired-core/blob/7a60845771ae0d5f8de07884f7751db595499929/plugins/labwired/skills/audit-erc-drc-and-safety/SKILL.md"
+    },
+    {
+      "seq": 1541,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "build-and-verify-hardware",
+      "repo": "w1ne/labwired-core",
+      "category": "ai-research",
+      "url": "https://github.com/w1ne/labwired-core/blob/7a60845771ae0d5f8de07884f7751db595499929/plugins/labwired/skills/build-and-verify-hardware/SKILL.md"
+    },
+    {
+      "seq": 1542,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "debug-firmware-in-sim",
+      "repo": "w1ne/labwired-core",
+      "category": "development",
+      "url": "https://github.com/w1ne/labwired-core/blob/7a60845771ae0d5f8de07884f7751db595499929/plugins/labwired/skills/debug-firmware-in-sim/SKILL.md"
+    },
+    {
+      "seq": 1543,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "electronics-lab",
+      "repo": "w1ne/labwired-core",
+      "category": "creative-design",
+      "url": "https://github.com/w1ne/labwired-core/blob/7a60845771ae0d5f8de07884f7751db595499929/plugins/labwired/skills/electronics-lab/SKILL.md"
+    },
+    {
+      "seq": 1544,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "export-kicad-and-bom",
+      "repo": "w1ne/labwired-core",
+      "category": "ai-research",
+      "url": "https://github.com/w1ne/labwired-core/blob/7a60845771ae0d5f8de07884f7751db595499929/plugins/labwired/skills/export-kicad-and-bom/SKILL.md"
+    },
+    {
+      "seq": 1545,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "labwired",
+      "repo": "w1ne/labwired-core",
+      "category": "creative-design",
+      "url": "https://github.com/w1ne/labwired-core/blob/7a60845771ae0d5f8de07884f7751db595499929/plugins/labwired/skills/labwired/SKILL.md"
+    },
+    {
+      "seq": 1546,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "verify-ci-regression",
+      "repo": "w1ne/labwired-core",
+      "category": "workflow-automation",
+      "url": "https://github.com/w1ne/labwired-core/blob/7a60845771ae0d5f8de07884f7751db595499929/plugins/labwired/skills/verify-ci-regression/SKILL.md"
+    },
+    {
+      "seq": 1547,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "ai-xiaodao/miscreated-modding-skill",
+      "repo": "ai-xiaodao/miscreated-modding-skill",
+      "category": "ai-research",
+      "url": "https://github.com/ai-xiaodao/miscreated-modding-skill"
+    },
+    {
+      "seq": 1548,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "akapril/tailnative",
+      "repo": "akapril/tailnative",
+      "category": "web-development",
+      "url": "https://github.com/akapril/tailnative"
+    },
+    {
+      "seq": 1549,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "phuchung68/event-ai-skills",
+      "repo": "phuchung68/event-ai-skills",
+      "category": "ai-research",
+      "url": "https://github.com/phuchung68/event-ai-skills"
+    },
+    {
+      "seq": 1550,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "esol-add-payment",
+      "repo": "elgiborsolution/claude-skills",
+      "category": "scientific",
+      "url": "https://github.com/elgiborsolution/claude-skills/blob/f40de257249e22567bd99d4b630be808cc705f02/plugins/esol/skills/esol-add-payment/SKILL.md"
+    },
+    {
+      "seq": 1551,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "esol-inventory-flow",
+      "repo": "elgiborsolution/claude-skills",
+      "category": "document-processing",
+      "url": "https://github.com/elgiborsolution/claude-skills/blob/f40de257249e22567bd99d4b630be808cc705f02/plugins/esol/skills/esol-inventory-flow/SKILL.md"
+    },
+    {
+      "seq": 1552,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "esol-new-module",
+      "repo": "elgiborsolution/claude-skills",
+      "category": "enterprise-communication",
+      "url": "https://github.com/elgiborsolution/claude-skills/blob/f40de257249e22567bd99d4b630be808cc705f02/plugins/esol/skills/esol-new-module/SKILL.md"
+    },
+    {
+      "seq": 1553,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "esol-release",
+      "repo": "elgiborsolution/claude-skills",
+      "category": "workflow-automation",
+      "url": "https://github.com/elgiborsolution/claude-skills/blob/f40de257249e22567bd99d4b630be808cc705f02/plugins/esol/skills/esol-release/SKILL.md"
+    },
+    {
+      "seq": 1554,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "esol-review",
+      "repo": "elgiborsolution/claude-skills",
+      "category": "enterprise-communication",
+      "url": "https://github.com/elgiborsolution/claude-skills/blob/f40de257249e22567bd99d4b630be808cc705f02/plugins/esol/skills/esol-review/SKILL.md"
+    },
+    {
+      "seq": 1555,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "esol-start",
+      "repo": "elgiborsolution/claude-skills",
+      "category": "enterprise-communication",
+      "url": "https://github.com/elgiborsolution/claude-skills/blob/f40de257249e22567bd99d4b630be808cc705f02/plugins/esol/skills/esol-start/SKILL.md"
+    },
+    {
+      "seq": 1556,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "lihuacai168/airpods-max-authenticity-check",
+      "repo": "lihuacai168/airpods-max-authenticity-check",
+      "category": "ai-research",
+      "url": "https://github.com/lihuacai168/airpods-max-authenticity-check"
+    },
+    {
+      "seq": 1557,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "endfield-blueprint",
+      "repo": "feei-111/endfield-blueprint",
+      "category": "creative-design",
+      "url": "https://github.com/feei-111/endfield-blueprint/blob/e52d7e52c0baa3c2b601b3e78e915d8fef21a7f6/SKILL.md"
+    },
+    {
+      "seq": 1558,
+      "kind": "project",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "sharmao07/quotaharvest",
+      "repo": "sharmao07/quotaharvest",
+      "category": "development",
+      "url": "https://github.com/sharmao07/quotaharvest"
+    },
+    {
+      "seq": 1559,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "contrast-design-system",
+      "repo": "ayhambasheer-rgb/contrast",
+      "category": "creative-design",
+      "url": "https://github.com/ayhambasheer-rgb/contrast/blob/3ee687b4a5903ed81c3a2951878d3f89185c344c/SKILL.md"
+    },
+    {
+      "seq": 1560,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "rtl",
+      "repo": "ayhambasheer-rgb/contrast",
+      "category": "creative-design",
+      "url": "https://github.com/ayhambasheer-rgb/contrast/blob/3ee687b4a5903ed81c3a2951878d3f89185c344c/plugin/skills/rtl/SKILL.md"
+    },
+    {
+      "seq": 1561,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "setup",
+      "repo": "ayhambasheer-rgb/contrast",
+      "category": "creative-design",
+      "url": "https://github.com/ayhambasheer-rgb/contrast/blob/3ee687b4a5903ed81c3a2951878d3f89185c344c/plugin/skills/setup/SKILL.md"
+    },
+    {
+      "seq": 1562,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "safe-refactor",
+      "repo": "gnesh97/quiver",
+      "category": "development",
+      "url": "https://github.com/gnesh97/quiver/blob/b0b58d5e949a47a3824d77f42d1c6c235be89a96/config/skills/safe-refactor/SKILL.md"
+    },
+    {
+      "seq": 1563,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "security-pass",
+      "repo": "gnesh97/quiver",
+      "category": "security",
+      "url": "https://github.com/gnesh97/quiver/blob/b0b58d5e949a47a3824d77f42d1c6c235be89a96/config/skills/security-pass/SKILL.md"
+    },
+    {
+      "seq": 1564,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "test-first",
+      "repo": "gnesh97/quiver",
+      "category": "workflow-automation",
+      "url": "https://github.com/gnesh97/quiver/blob/b0b58d5e949a47a3824d77f42d1c6c235be89a96/config/skills/test-first/SKILL.md"
+    },
+    {
+      "seq": 1565,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "git-workflow",
+      "repo": "shiv-source/golang-skills",
+      "category": "workflow-automation",
+      "url": "https://github.com/shiv-source/golang-skills/blob/de3e02f10d17135e42b6859670a0123046c674ba/.agents/skills/git-workflow/SKILL.md"
+    },
+    {
+      "seq": 1566,
+      "kind": "skill",
+      "date": "2026-12-27T19:50:55Z",
+      "name": "receiving-code-review",
+      "repo": "shiv-source/golang-skills",
+      "category": "development",
+      "url": "https://github.com/shiv-source/golang-skills/blob/de3e02f10d17135e42b6859670a0123046c674ba/.agents/skills/receiving-code-review/SKILL.md"
     }
   ],
   "status": {
-    "checked": "2026-12-27T17:03:14Z",
+    "checked": "2026-12-27T19:50:55Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
-        "items": 11,
-        "repos": 11,
+        "items": 13,
+        "repos": 13,
         "partial": 0
       },
       "GitHub Search": {
         "state": "ok",
         "items": 80,
-        "repos": 74,
+        "repos": 78,
         "partial": 0
       },
       "Hacker News": {
         "state": "ok",
-        "items": 65,
-        "repos": 23,
+        "items": 67,
+        "repos": 21,
         "partial": 0
       },
       "Product Hunt": {
@@ -5465,15 +5465,14 @@
     },
     "examined": 64,
     "errors": {
-      "henry-comnexgroup/support-creatives": "HTTP 404",
-      "paten-muse/paten-muse": "HTTP 301",
-      "parvez/macwho": "ValueError"
+      "dimslaev/skill-index": "HTTP 301",
+      "hackoilll000/kineta-deterministic-ai-native-motion-engine-": "HTTP 301"
     },
-    "skipped": 29,
-    "filtered": 17,
-    "pending": 504,
-    "new": 34
+    "skipped": 31,
+    "filtered": 12,
+    "pending": 533,
+    "new": 35
   },
-  "total_projects": 154,
-  "total_skills": 2136
+  "total_projects": 163,
+  "total_skills": 2162
 }

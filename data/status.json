@@ -1,22 +1,22 @@
 {
-  "checked": "2026-12-27T17:03:14Z",
+  "checked": "2026-12-27T19:50:55Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 11,
-      "repos": 11,
+      "items": 13,
+      "repos": 13,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 74,
+      "repos": 78,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 65,
-      "repos": 23,
+      "items": 67,
+      "repos": 21,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,12 +39,11 @@
   },
   "examined": 64,
   "errors": {
-    "henry-comnexgroup/support-creatives": "HTTP 404",
-    "paten-muse/paten-muse": "HTTP 301",
-    "parvez/macwho": "ValueError"
+    "dimslaev/skill-index": "HTTP 301",
+    "hackoilll000/kineta-deterministic-ai-native-motion-engine-": "HTTP 301"
   },
-  "skipped": 29,
-  "filtered": 17,
-  "pending": 504,
-  "new": 34
+  "skipped": 31,
+  "filtered": 12,
+  "pending": 533,
+  "new": 35
 }
