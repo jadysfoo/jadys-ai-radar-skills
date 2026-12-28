@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T23:07:27Z",
+  "checked": "2026-12-28T01:16:15Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 76,
+      "repos": 79,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 66,
-      "repos": 19,
+      "items": 65,
+      "repos": 20,
       "partial": 0
     },
     "Product Hunt": {
@@ -38,14 +38,9 @@
     }
   },
   "examined": 64,
-  "errors": {
-    "iteratornothuman/iteratornothuman": "HTTP 404",
-    "bharath7427/career-ops-agent": "HTTP 404",
-    "zieerahman74-lang/musehub": "HTTP 404",
-    "lwolf4713/lunatrack": "HTTP 404"
-  },
-  "skipped": 18,
-  "filtered": 27,
-  "pending": 565,
-  "new": 13
+  "errors": {},
+  "skipped": 29,
+  "filtered": 18,
+  "pending": 586,
+  "new": 22
 }
