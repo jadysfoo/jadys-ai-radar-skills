@@ -1,22 +1,22 @@
 {
-  "checked": "2026-12-28T11:42:55Z",
+  "checked": "2026-12-28T20:58:55Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 10,
-      "repos": 10,
+      "items": 11,
+      "repos": 11,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 77,
+      "repos": 78,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 63,
-      "repos": 26,
+      "items": 66,
+      "repos": 23,
       "partial": 0
     },
     "Product Hunt": {
@@ -38,9 +38,11 @@
     }
   },
   "examined": 64,
-  "errors": {},
-  "skipped": 44,
-  "filtered": 8,
-  "pending": 665,
-  "new": 39
+  "errors": {
+    "shiroqwq/shiroqwq": "HTTP 301"
+  },
+  "skipped": 28,
+  "filtered": 34,
+  "pending": 711,
+  "new": 25
 }
