@@ -1,10 +1,10 @@
 {
-  "checked": "2026-12-28T08:36:32Z",
+  "checked": "2026-12-28T11:42:55Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 13,
-      "repos": 13,
+      "items": 10,
+      "repos": 10,
       "partial": 0
     },
     "GitHub Search": {
@@ -15,7 +15,7 @@
     },
     "Hacker News": {
       "state": "ok",
-      "items": 64,
+      "items": 63,
       "repos": 26,
       "partial": 0
     },
@@ -38,14 +38,9 @@
     }
   },
   "examined": 64,
-  "errors": {
-    "andreadesossi/claude-skills": "HTTP 301",
-    "mavec-ai/dinoe": "HTTP 404",
-    "tjcfyf/tmp-muse-native-05975": "HTTP 404",
-    "d0r07hy/dorothy-cve-hunt": "HTTP 404"
-  },
-  "skipped": 19,
-  "filtered": 28,
-  "pending": 630,
-  "new": 30
+  "errors": {},
+  "skipped": 44,
+  "filtered": 8,
+  "pending": 665,
+  "new": 39
 }
