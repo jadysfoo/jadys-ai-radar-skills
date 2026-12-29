@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T22:35:13Z",
+  "checked": "2026-12-29T04:19:44Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -15,8 +15,8 @@
     },
     "Hacker News": {
       "state": "ok",
-      "items": 66,
-      "repos": 29,
+      "items": 68,
+      "repos": 23,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,25 +39,17 @@
   },
   "examined": 64,
   "errors": {
-    "supercorp-ai/supercov": "HTTP 503",
-    "boristsr/buncha.ai": "HTTP 503",
-    "bhanupsc-thakur/ai-film-director": "HTTP 503",
-    "bartergoru-boop/trendsee-skills": "HTTP 301",
-    "loopling-ai/script-to-film": "HTTP 503",
-    "nexu-io/opentv": "HTTP 503",
-    "sdf65779879/my_skills": "HTTP 404",
-    "a2872666297-collab/ai-audit": "HTTP 301",
-    "hbbio/play0": "ValueError",
-    "shadcn/ui": "HTTP 301",
-    "sentry/dev": "HTTP 404",
-    "imeelinew/kit-setting-ui": "HTTP 301",
-    "pinheirolabs/tappix-ai": "ValueError",
-    "jaiminbrahmbhatt/muse-custom-connectors": "ValueError",
-    "nexu-io/open-design": "HTTP 503",
-    "sickn33/agentic-awesome-skills": "tree truncated"
+    "chakri52/rebill-graph": "HTTP 301",
+    "hkdrm/pluriado": "HTTP 404",
+    "booklibkiettranagent92/kt-agentic-skill": "HTTP 404",
+    "myusufalghifari10/reproducible-research": "HTTP 404",
+    "tayyab-ilyas/trailerkit": "ValueError",
+    "always7895/framecraft": "HTTP 301",
+    "wauplin/hf-blender": "HTTP 301",
+    "mantakamahir/gotiq-harness": "HTTP 301"
   },
-  "skipped": 63,
-  "filtered": 13,
-  "pending": 730,
-  "new": 55
+  "skipped": 51,
+  "filtered": 19,
+  "pending": 768,
+  "new": 48
 }
