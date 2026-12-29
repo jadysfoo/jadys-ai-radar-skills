@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T07:17:20Z",
+  "checked": "2026-12-29T12:56:02Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 76,
+      "repos": 75,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 69,
-      "repos": 16,
+      "items": 68,
+      "repos": 30,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,11 +39,16 @@
   },
   "examined": 64,
   "errors": {
-    "bencraft-io/rugshield-agent": "HTTP 301",
-    "liuquan766/xiaonan-mail": "HTTP 404"
+    "clickhouse/clickhouse": "tree truncated",
+    "quietintelligencellc/interview-me": "HTTP 301",
+    "guts-yang/ai-vibe-motion-lys": "HTTP 404",
+    "cinderflaer/fireblood": "HTTP 301",
+    "emoubarak/browser-agents": "HTTP 301",
+    "j1zc/gittik": "HTTP 404",
+    "sorenammd/film-studio-kit": "HTTP 301"
   },
-  "skipped": 38,
-  "filtered": 15,
-  "pending": 794,
-  "new": 31
+  "skipped": 52,
+  "filtered": 14,
+  "pending": 843,
+  "new": 58
 }
