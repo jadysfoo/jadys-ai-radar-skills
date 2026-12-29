@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T12:56:02Z",
+  "checked": "2026-12-29T17:21:19Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 75,
+      "repos": 77,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 68,
-      "repos": 30,
+      "items": 71,
+      "repos": 34,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,16 +39,22 @@
   },
   "examined": 64,
   "errors": {
-    "clickhouse/clickhouse": "tree truncated",
-    "quietintelligencellc/interview-me": "HTTP 301",
-    "guts-yang/ai-vibe-motion-lys": "HTTP 404",
-    "cinderflaer/fireblood": "HTTP 301",
-    "emoubarak/browser-agents": "HTTP 301",
-    "j1zc/gittik": "HTTP 404",
-    "sorenammd/film-studio-kit": "HTTP 301"
+    "iteratornothuman/sileo-source-refresh": "HTTP 404",
+    "iteratornothuman/iter-shell": "HTTP 404",
+    "canxiusi/muse-digest": "HTTP 404",
+    "mertgedik35/awesome-agent-skills": "HTTP 301",
+    "canxiusi/muse-timemachine": "HTTP 404",
+    "canxiusi/muse-guard": "HTTP 404",
+    "canxiusi/muse-radar": "HTTP 404",
+    "deveshpunjabi/broomship": "ValueError",
+    "huangicewe/submitbench-skill": "HTTP 404",
+    "haider1998/skillrefit": "ValueError",
+    "nishu0/mytaste_skills": "HTTP 404",
+    "emoubarak/skill-router": "HTTP 301",
+    "emoubarak/saddlery": "HTTP 301"
   },
-  "skipped": 52,
-  "filtered": 14,
-  "pending": 843,
-  "new": 58
+  "skipped": 33,
+  "filtered": 9,
+  "pending": 892,
+  "new": 17
 }

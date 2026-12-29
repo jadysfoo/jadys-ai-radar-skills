@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 1887,
-  "first_seq": 1288,
-  "checked": "2026-12-29T12:56:02Z",
+  "cursor": 1904,
+  "first_seq": 1305,
+  "checked": "2026-12-29T17:21:19Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,159 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 1288,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "find-selling-points",
-      "repo": "openonion/connectonion",
-      "category": "web-development",
-      "url": "https://github.com/openonion/connectonion/blob/00e525428cd148ba334e3fe996fb5883b824c087/connectonion/useful_skills/find-selling-points/SKILL.md"
-    },
-    {
-      "seq": 1289,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "handoff",
-      "repo": "openonion/connectonion",
-      "category": "enterprise-communication",
-      "url": "https://github.com/openonion/connectonion/blob/00e525428cd148ba334e3fe996fb5883b824c087/connectonion/useful_skills/handoff/SKILL.md"
-    },
-    {
-      "seq": 1290,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "session-compaction-and-restore",
-      "repo": "mvschwarz/openrig",
-      "category": "career",
-      "url": "https://github.com/mvschwarz/openrig/blob/5b66536f1a20812a5f5a50a4258b0ec35e72009f/packages/daemon/assets/plugins/openrig-core/skills/session-compaction-and-restore/SKILL.md"
-    },
-    {
-      "seq": 1291,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "working-with-an-openrig-team",
-      "repo": "mvschwarz/openrig",
-      "category": "development",
-      "url": "https://github.com/mvschwarz/openrig/blob/5b66536f1a20812a5f5a50a4258b0ec35e72009f/packages/daemon/assets/plugins/openrig/skills/working-with-an-openrig-team/SKILL.md"
-    },
-    {
-      "seq": 1292,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "design-md",
-      "repo": "imagewize/windfinder",
-      "category": "creative-design",
-      "url": "https://github.com/imagewize/windfinder/blob/1e5284b49f1d07a3cee9d05a381a13a96db982a4/skills/design-md/SKILL.md"
-    },
-    {
-      "seq": 1293,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "design-system-library",
-      "repo": "imagewize/windfinder",
-      "category": "creative-design",
-      "url": "https://github.com/imagewize/windfinder/blob/1e5284b49f1d07a3cee9d05a381a13a96db982a4/skills/design-system-library/SKILL.md"
-    },
-    {
-      "seq": 1294,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "elayne-pattern-generator",
-      "repo": "imagewize/windfinder",
-      "category": "web-development",
-      "url": "https://github.com/imagewize/windfinder/blob/1e5284b49f1d07a3cee9d05a381a13a96db982a4/skills/elayne-pattern-generator/SKILL.md"
-    },
-    {
-      "seq": 1295,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "frontend-design",
-      "repo": "imagewize/windfinder",
-      "category": "web-development",
-      "url": "https://github.com/imagewize/windfinder/blob/1e5284b49f1d07a3cee9d05a381a13a96db982a4/skills/frontend-design/SKILL.md"
-    },
-    {
-      "seq": 1296,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "frontend-ui-engineering",
-      "repo": "imagewize/windfinder",
-      "category": "web-development",
-      "url": "https://github.com/imagewize/windfinder/blob/1e5284b49f1d07a3cee9d05a381a13a96db982a4/skills/frontend-ui-engineering/SKILL.md"
-    },
-    {
-      "seq": 1297,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "git-workflow",
-      "repo": "imagewize/windfinder",
-      "category": "workflow-automation",
-      "url": "https://github.com/imagewize/windfinder/blob/1e5284b49f1d07a3cee9d05a381a13a96db982a4/skills/git-workflow/SKILL.md"
-    },
-    {
-      "seq": 1298,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "html-page-review",
-      "repo": "imagewize/windfinder",
-      "category": "web-development",
-      "url": "https://github.com/imagewize/windfinder/blob/1e5284b49f1d07a3cee9d05a381a13a96db982a4/skills/html-page-review/SKILL.md"
-    },
-    {
-      "seq": 1299,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "id-document-expiry",
-      "repo": "ocfunder/china-life-skills",
-      "category": "document-processing",
-      "url": "https://github.com/ocfunder/china-life-skills/blob/9b98a86ede7fbfc6b2b91dab0eb5a7cc889fd1a3/skills/id-document-expiry/SKILL.md"
-    },
-    {
-      "seq": 1300,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "agent-security-hardening",
-      "repo": "kshyapk66-collab/one-eye-god",
-      "category": "security",
-      "url": "https://github.com/kshyapk66-collab/one-eye-god/blob/24c7fbd67041a1c49a75e06819a30285b03f1854/skills/agent-security-hardening/SKILL.md"
-    },
-    {
-      "seq": 1301,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "agentic-engineering",
-      "repo": "kshyapk66-collab/one-eye-god",
-      "category": "ai-research",
-      "url": "https://github.com/kshyapk66-collab/one-eye-god/blob/24c7fbd67041a1c49a75e06819a30285b03f1854/skills/agentic-engineering/SKILL.md"
-    },
-    {
-      "seq": 1302,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "agentic-os",
-      "repo": "kshyapk66-collab/one-eye-god",
-      "category": "ai-research",
-      "url": "https://github.com/kshyapk66-collab/one-eye-god/blob/24c7fbd67041a1c49a75e06819a30285b03f1854/skills/agentic-os/SKILL.md"
-    },
-    {
-      "seq": 1303,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "ai-avatar-video",
-      "repo": "kshyapk66-collab/one-eye-god",
-      "category": "video",
-      "url": "https://github.com/kshyapk66-collab/one-eye-god/blob/24c7fbd67041a1c49a75e06819a30285b03f1854/skills/ai-avatar-video/SKILL.md"
-    },
-    {
-      "seq": 1304,
-      "kind": "skill",
-      "date": "2026-12-26T01:16:10Z",
-      "name": "ai-image-generation",
-      "repo": "kshyapk66-collab/one-eye-god",
-      "category": "media",
-      "url": "https://github.com/kshyapk66-collab/one-eye-god/blob/24c7fbd67041a1c49a75e06819a30285b03f1854/skills/ai-image-generation/SKILL.md"
-    },
     {
       "seq": 1305,
       "kind": "skill",
@@ -5422,10 +5269,163 @@
       "repo": "marcmarti9/agentit",
       "category": "workflow-automation",
       "url": "https://github.com/marcmarti9/agentit/blob/6c56ad5b032513a1c5656c63420a18b774316d4e/skills/ci-cd-and-automation/SKILL.md"
+    },
+    {
+      "seq": 1888,
+      "kind": "project",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "oloid666/ai-passport-muse-voice",
+      "repo": "oloid666/ai-passport-muse-voice",
+      "category": "media",
+      "url": "https://github.com/oloid666/ai-passport-muse-voice"
+    },
+    {
+      "seq": 1889,
+      "kind": "project",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "shantoaitools/muse-manager",
+      "repo": "shantoaitools/muse-manager",
+      "category": "workflow-automation",
+      "url": "https://github.com/shantoaitools/muse-manager"
+    },
+    {
+      "seq": 1890,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "compose-migration-preflight",
+      "repo": "motsell/compose-check",
+      "category": "development",
+      "url": "https://github.com/motsell/compose-check/blob/f19d2a8e622d5428414446b1c6b8fef467d60377/.github/plugins/compose-migration-preflight/skills/compose-migration-preflight/SKILL.md"
+    },
+    {
+      "seq": 1891,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "html-view",
+      "repo": "fengwk/html-view-skill",
+      "category": "web-development",
+      "url": "https://github.com/fengwk/html-view-skill/blob/88ca7ce96b63513c95313d42db73f7491444364b/skills/html-view/SKILL.md"
+    },
+    {
+      "seq": 1892,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "ship",
+      "repo": "harigov/jatayu",
+      "category": "development",
+      "url": "https://github.com/harigov/jatayu/blob/109a76cc856ea92d76addd3df8ce001d95191a2c/.agents/skills/ship/SKILL.md"
+    },
+    {
+      "seq": 1893,
+      "kind": "project",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "deveshpunjabi/broomship",
+      "repo": "deveshpunjabi/broomship",
+      "category": "ai-research",
+      "url": "https://github.com/deveshpunjabi/broomship"
+    },
+    {
+      "seq": 1894,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "webgl-pro-max",
+      "repo": "deveshpunjabi/webgl-pro-max",
+      "category": "security",
+      "url": "https://github.com/deveshpunjabi/webgl-pro-max/blob/5f6b4e1a61bd887d0936a46a4d7751fd67439ded/.agents/skills/webgl-pro-max/SKILL.md"
+    },
+    {
+      "seq": 1895,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "pdf-redaction-audit",
+      "repo": "sophon-llc/sophon-mcp",
+      "category": "document-processing",
+      "url": "https://github.com/sophon-llc/sophon-mcp/blob/626cfa972d71514f3024647af6574ebf29310498/skills/pdf-redaction-audit/SKILL.md"
+    },
+    {
+      "seq": 1896,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "paper-use",
+      "repo": "jpc4729/setup",
+      "category": "creative-design",
+      "url": "https://github.com/jpc4729/setup/blob/7b3ceae7b0e9e662867c68d1fca3a06d9aa4e379/skills/my-skills/paper-use/SKILL.md"
+    },
+    {
+      "seq": 1897,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "ui-refs",
+      "repo": "jpc4729/setup",
+      "category": "creative-design",
+      "url": "https://github.com/jpc4729/setup/blob/7b3ceae7b0e9e662867c68d1fca3a06d9aa4e379/skills/my-skills/ui-refs/SKILL.md"
+    },
+    {
+      "seq": 1898,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "banner-design",
+      "repo": "madebykaito/kaito-skills",
+      "category": "creative-design",
+      "url": "https://github.com/madebykaito/kaito-skills/blob/e44c1f930d28460e7d0a39a72faea34d6f0cec3a/banner-design/SKILL.md"
+    },
+    {
+      "seq": 1899,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "better-interface",
+      "repo": "madebykaito/kaito-skills",
+      "category": "creative-design",
+      "url": "https://github.com/madebykaito/kaito-skills/blob/e44c1f930d28460e7d0a39a72faea34d6f0cec3a/better/better-interface/SKILL.md"
+    },
+    {
+      "seq": 1900,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "better-layout",
+      "repo": "madebykaito/kaito-skills",
+      "category": "creative-design",
+      "url": "https://github.com/madebykaito/kaito-skills/blob/e44c1f930d28460e7d0a39a72faea34d6f0cec3a/better/better-layout/SKILL.md"
+    },
+    {
+      "seq": 1901,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "better-motion",
+      "repo": "madebykaito/kaito-skills",
+      "category": "video",
+      "url": "https://github.com/madebykaito/kaito-skills/blob/e44c1f930d28460e7d0a39a72faea34d6f0cec3a/better/better-motion/SKILL.md"
+    },
+    {
+      "seq": 1902,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "better-typography",
+      "repo": "madebykaito/kaito-skills",
+      "category": "creative-design",
+      "url": "https://github.com/madebykaito/kaito-skills/blob/e44c1f930d28460e7d0a39a72faea34d6f0cec3a/better/better-typography/SKILL.md"
+    },
+    {
+      "seq": 1903,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "first-postgres-worker",
+      "repo": "primitivesystemsdev/examples",
+      "category": "database",
+      "url": "https://github.com/primitivesystemsdev/examples/blob/18c02167730862729980bce91d1d9cf2f3a1e180/skills/first-postgres-worker/SKILL.md"
+    },
+    {
+      "seq": 1904,
+      "kind": "skill",
+      "date": "2026-12-29T17:21:19Z",
+      "name": "first-pydantic-ai-worker",
+      "repo": "primitivesystemsdev/examples",
+      "category": "development",
+      "url": "https://github.com/primitivesystemsdev/examples/blob/18c02167730862729980bce91d1d9cf2f3a1e180/skills/first-pydantic-ai-worker/SKILL.md"
     }
   ],
   "status": {
-    "checked": "2026-12-29T12:56:02Z",
+    "checked": "2026-12-29T17:21:19Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
@@ -5436,13 +5436,13 @@
       "GitHub Search": {
         "state": "ok",
         "items": 80,
-        "repos": 75,
+        "repos": 77,
         "partial": 0
       },
       "Hacker News": {
         "state": "ok",
-        "items": 68,
-        "repos": 30,
+        "items": 71,
+        "repos": 34,
         "partial": 0
       },
       "Product Hunt": {
@@ -5465,19 +5465,25 @@
     },
     "examined": 64,
     "errors": {
-      "clickhouse/clickhouse": "tree truncated",
-      "quietintelligencellc/interview-me": "HTTP 301",
-      "guts-yang/ai-vibe-motion-lys": "HTTP 404",
-      "cinderflaer/fireblood": "HTTP 301",
-      "emoubarak/browser-agents": "HTTP 301",
-      "j1zc/gittik": "HTTP 404",
-      "sorenammd/film-studio-kit": "HTTP 301"
+      "iteratornothuman/sileo-source-refresh": "HTTP 404",
+      "iteratornothuman/iter-shell": "HTTP 404",
+      "canxiusi/muse-digest": "HTTP 404",
+      "mertgedik35/awesome-agent-skills": "HTTP 301",
+      "canxiusi/muse-timemachine": "HTTP 404",
+      "canxiusi/muse-guard": "HTTP 404",
+      "canxiusi/muse-radar": "HTTP 404",
+      "deveshpunjabi/broomship": "ValueError",
+      "huangicewe/submitbench-skill": "HTTP 404",
+      "haider1998/skillrefit": "ValueError",
+      "nishu0/mytaste_skills": "HTTP 404",
+      "emoubarak/skill-router": "HTTP 301",
+      "emoubarak/saddlery": "HTTP 301"
     },
-    "skipped": 52,
-    "filtered": 14,
-    "pending": 843,
-    "new": 58
+    "skipped": 33,
+    "filtered": 9,
+    "pending": 892,
+    "new": 17
   },
-  "total_projects": 206,
-  "total_skills": 2440
+  "total_projects": 209,
+  "total_skills": 2454
 }
