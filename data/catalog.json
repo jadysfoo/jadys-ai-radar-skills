@@ -2768,6 +2768,32 @@
       "sources": [
         "GitHub Search"
       ]
+    },
+    {
+      "repo": "mahdikarray/signal-desk",
+      "license": "MIT",
+      "url": "https://github.com/mahdikarray/signal-desk",
+      "created": "2026-12-27T18:48:09Z",
+      "stars": 0,
+      "pushed": "2026-12-28T19:47:11Z",
+      "category": "ai-research",
+      "added": "2026-12-29T23:44:17Z",
+      "sources": [
+        "GitHub Search"
+      ]
+    },
+    {
+      "repo": "hilmimuktitama/pick-llm",
+      "license": "MIT",
+      "url": "https://github.com/hilmimuktitama/pick-llm",
+      "created": "2026-12-27T18:27:58Z",
+      "stars": 0,
+      "pushed": "2026-12-29T10:19:25Z",
+      "category": "ai-research",
+      "added": "2026-12-29T23:44:17Z",
+      "sources": [
+        "GitHub Search"
+      ]
     }
   ],
   "added": [
@@ -5299,6 +5325,7 @@
       "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.agent/skills/impeccable/SKILL.md",
       "license": "Apache-2.0",
       "sources": [
+        "GitHub Trending",
         "Skills.sh"
       ],
       "description": "",
@@ -5408,9 +5435,10 @@
           "path": ".hermes/skills/impeccable/SKILL.md",
           "category": "creative-design",
           "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable/blob/dfc1d237aa85aace4f0a0b5d3dfd14a41626803a/.hermes/skills/impeccable/SKILL.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.hermes/skills/impeccable/SKILL.md",
           "license": "Apache-2.0",
           "sources": [
+            "GitHub Trending",
             "Skills.sh"
           ],
           "description": "",
@@ -5422,9 +5450,10 @@
           "path": ".kiro/skills/impeccable/SKILL.md",
           "category": "creative-design",
           "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable/blob/dfc1d237aa85aace4f0a0b5d3dfd14a41626803a/.kiro/skills/impeccable/SKILL.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.kiro/skills/impeccable/SKILL.md",
           "license": "Apache-2.0",
           "sources": [
+            "GitHub Trending",
             "Skills.sh"
           ],
           "description": "",
@@ -5436,9 +5465,10 @@
           "path": ".omp/skills/impeccable/SKILL.md",
           "category": "creative-design",
           "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable/blob/dfc1d237aa85aace4f0a0b5d3dfd14a41626803a/.omp/skills/impeccable/SKILL.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.omp/skills/impeccable/SKILL.md",
           "license": "Apache-2.0",
           "sources": [
+            "GitHub Trending",
             "Skills.sh"
           ],
           "description": "",
@@ -5450,9 +5480,10 @@
           "path": ".opencode/skills/impeccable/SKILL.md",
           "category": "creative-design",
           "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable/blob/dfc1d237aa85aace4f0a0b5d3dfd14a41626803a/.opencode/skills/impeccable/SKILL.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.opencode/skills/impeccable/SKILL.md",
           "license": "Apache-2.0",
           "sources": [
+            "GitHub Trending",
             "Skills.sh"
           ],
           "description": "",
@@ -5464,9 +5495,10 @@
           "path": ".pi/skills/impeccable/SKILL.md",
           "category": "creative-design",
           "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable/blob/dfc1d237aa85aace4f0a0b5d3dfd14a41626803a/.pi/skills/impeccable/SKILL.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.pi/skills/impeccable/SKILL.md",
           "license": "Apache-2.0",
           "sources": [
+            "GitHub Trending",
             "Skills.sh"
           ],
           "description": "",
@@ -5478,9 +5510,10 @@
           "path": ".qoder/skills/impeccable/SKILL.md",
           "category": "creative-design",
           "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable/blob/dfc1d237aa85aace4f0a0b5d3dfd14a41626803a/.qoder/skills/impeccable/SKILL.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.qoder/skills/impeccable/SKILL.md",
           "license": "Apache-2.0",
           "sources": [
+            "GitHub Trending",
             "Skills.sh"
           ],
           "description": "",
@@ -5492,9 +5525,10 @@
           "path": ".rovodev/skills/impeccable/SKILL.md",
           "category": "creative-design",
           "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable/blob/dfc1d237aa85aace4f0a0b5d3dfd14a41626803a/.rovodev/skills/impeccable/SKILL.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.rovodev/skills/impeccable/SKILL.md",
           "license": "Apache-2.0",
           "sources": [
+            "GitHub Trending",
             "Skills.sh"
           ],
           "description": "",
@@ -5506,9 +5540,10 @@
           "path": ".trae-cn/skills/impeccable/SKILL.md",
           "category": "creative-design",
           "name": "impeccable",
-          "url": "https://github.com/pbakaus/impeccable/blob/dfc1d237aa85aace4f0a0b5d3dfd14a41626803a/.trae-cn/skills/impeccable/SKILL.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a/.trae-cn/skills/impeccable/SKILL.md",
           "license": "Apache-2.0",
           "sources": [
+            "GitHub Trending",
             "Skills.sh"
           ],
           "description": "",
@@ -6734,7 +6769,7 @@
       "path": "skills/blooddb/SKILL.md",
       "category": "development",
       "name": "blooddb",
-      "url": "https://github.com/0xkernveil/blooddb/blob/827c4d16acea1ab66d7cdc5da344d00783049cfb/skills/blooddb/SKILL.md",
+      "url": "https://github.com/0xkernveil/blooddb/blob/6f27f610b1ca9d5420d0cc759a09fe753e201a48/skills/blooddb/SKILL.md",
       "license": "MIT",
       "sources": [
         "GitHub Search"
@@ -7301,7 +7336,7 @@
       "path": "skills/impact/SKILL.md",
       "category": "security",
       "name": "impact",
-      "url": "https://github.com/xiaoming728/mstack/blob/87899ed025681f2d2955590c80800bb2fad8ce5c/skills/impact/SKILL.md",
+      "url": "https://github.com/xiaoming728/mstack/blob/184e285993d5559f4998ec64abd3a172df9f772f/skills/impact/SKILL.md",
       "license": "MIT",
       "sources": [
         "GitHub Search"
@@ -7315,7 +7350,7 @@
       "path": "skills/research/SKILL.md",
       "category": "document-processing",
       "name": "research",
-      "url": "https://github.com/xiaoming728/mstack/blob/87899ed025681f2d2955590c80800bb2fad8ce5c/skills/research/SKILL.md",
+      "url": "https://github.com/xiaoming728/mstack/blob/184e285993d5559f4998ec64abd3a172df9f772f/skills/research/SKILL.md",
       "license": "MIT",
       "sources": [
         "GitHub Search"
@@ -7329,7 +7364,7 @@
       "path": "skills/retro/SKILL.md",
       "category": "document-processing",
       "name": "retro",
-      "url": "https://github.com/xiaoming728/mstack/blob/87899ed025681f2d2955590c80800bb2fad8ce5c/skills/retro/SKILL.md",
+      "url": "https://github.com/xiaoming728/mstack/blob/184e285993d5559f4998ec64abd3a172df9f772f/skills/retro/SKILL.md",
       "license": "MIT",
       "sources": [
         "GitHub Search"
@@ -7975,7 +8010,7 @@
       "path": "skills/krita-relay/SKILL.md",
       "category": "media",
       "name": "krita-relay",
-      "url": "https://github.com/enhengx/krita-relay/blob/d4de357a806e93e8c4405932cfca2f866238514b/skills/krita-relay/SKILL.md",
+      "url": "https://github.com/enhengx/krita-relay/blob/4a824ac5e8d851b355facdf95a5093e98e54ebe8/skills/krita-relay/SKILL.md",
       "license": "MIT",
       "sources": [
         "GitHub Search"
@@ -28668,135 +28703,193 @@
       ],
       "description": "",
       "added": "2026-12-29T20:54:47Z"
+    },
+    {
+      "id": "dromologue-ai/prontoview:skills/create-an-agent-skill/SKILL.md",
+      "repo": "dromologue-ai/prontoview",
+      "path": "skills/create-an-agent-skill/SKILL.md",
+      "category": "ai-research",
+      "name": "create-an-agent-skill",
+      "url": "https://github.com/dromologue-ai/prontoview/blob/f109da3ab9e5b675ba09e6535066f4eb624456fb/skills/create-an-agent-skill/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "dromologue-ai/prontoview:skills/prontoview-ontology-wizard/SKILL.md",
+      "repo": "dromologue-ai/prontoview",
+      "path": "skills/prontoview-ontology-wizard/SKILL.md",
+      "category": "ai-research",
+      "name": "prontoview-ontology-wizard",
+      "url": "https://github.com/dromologue-ai/prontoview/blob/f109da3ab9e5b675ba09e6535066f4eb624456fb/skills/prontoview-ontology-wizard/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "dromologue-ai/prontoview:skills/test-an-ontology/SKILL.md",
+      "repo": "dromologue-ai/prontoview",
+      "path": "skills/test-an-ontology/SKILL.md",
+      "category": "ai-research",
+      "name": "test-an-ontology",
+      "url": "https://github.com/dromologue-ai/prontoview/blob/f109da3ab9e5b675ba09e6535066f4eb624456fb/skills/test-an-ontology/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "hilmimuktitama/pick-llm:SKILL.md",
+      "repo": "hilmimuktitama/pick-llm",
+      "path": "SKILL.md",
+      "category": "ai-research",
+      "name": "pick-llm",
+      "url": "https://github.com/hilmimuktitama/pick-llm/blob/53bf22e3a147925fbb7ced330f679000a5a53017/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "yushui2022/moltskin-browser:.agents/skills/frontend-design/SKILL.md",
+      "repo": "yushui2022/moltskin-browser",
+      "path": ".agents/skills/frontend-design/SKILL.md",
+      "category": "creative-design",
+      "name": "frontend-design",
+      "url": "https://github.com/yushui2022/moltskin-browser/blob/b7df0ef30241a962bd3a419ba89bda6a7c5969e4/.agents/skills/frontend-design/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Trending"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "yushui2022/moltskin-browser:.agents/skills/web-design-guidelines/SKILL.md",
+      "repo": "yushui2022/moltskin-browser",
+      "path": ".agents/skills/web-design-guidelines/SKILL.md",
+      "category": "web-development",
+      "name": "web-design-guidelines",
+      "url": "https://github.com/yushui2022/moltskin-browser/blob/b7df0ef30241a962bd3a419ba89bda6a7c5969e4/.agents/skills/web-design-guidelines/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Trending"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "yushui2022/moltskin-browser:moltskin/_skills/moltskin-browser/SKILL.md",
+      "repo": "yushui2022/moltskin-browser",
+      "path": "moltskin/_skills/moltskin-browser/SKILL.md",
+      "category": "web-data",
+      "name": "moltskin-browser",
+      "url": "https://github.com/yushui2022/moltskin-browser/blob/b7df0ef30241a962bd3a419ba89bda6a7c5969e4/moltskin/_skills/moltskin-browser/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Trending"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z",
+      "mirrors": [
+        {
+          "id": "yushui2022/moltskin-browser:skills/moltskin-browser/SKILL.md",
+          "repo": "yushui2022/moltskin-browser",
+          "path": "skills/moltskin-browser/SKILL.md",
+          "category": "web-data",
+          "name": "moltskin-browser",
+          "url": "https://github.com/yushui2022/moltskin-browser/blob/b7df0ef30241a962bd3a419ba89bda6a7c5969e4/skills/moltskin-browser/SKILL.md",
+          "license": "MIT",
+          "sources": [
+            "GitHub Trending"
+          ],
+          "description": "",
+          "added": "2026-12-29T23:44:17Z"
+        }
+      ]
+    },
+    {
+      "id": "danjdewhurst/hcloud-skills:skills/hcloud-security/SKILL.md",
+      "repo": "danjdewhurst/hcloud-skills",
+      "path": "skills/hcloud-security/SKILL.md",
+      "category": "security",
+      "name": "hcloud-security",
+      "url": "https://github.com/danjdewhurst/hcloud-skills/blob/dd05ab9f640d9211c987be40f3a5aa94f0ad36d3/skills/hcloud-security/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "sal-zinho/skillforge:skills/design-without-ai-look/SKILL.md",
+      "repo": "sal-zinho/skillforge",
+      "path": "skills/design-without-ai-look/SKILL.md",
+      "category": "creative-design",
+      "name": "design-without-ai-look",
+      "url": "https://github.com/sal-zinho/skillforge/blob/6806dfc194947bafdb0c92d9b0bac6a8c2ce3144/skills/design-without-ai-look/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "sal-zinho/skillforge:skills/git-workflow-safety/SKILL.md",
+      "repo": "sal-zinho/skillforge",
+      "path": "skills/git-workflow-safety/SKILL.md",
+      "category": "workflow-automation",
+      "name": "git-workflow-safety",
+      "url": "https://github.com/sal-zinho/skillforge/blob/6806dfc194947bafdb0c92d9b0bac6a8c2ce3144/skills/git-workflow-safety/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "sal-zinho/skillforge:skills/human-writing/SKILL.md",
+      "repo": "sal-zinho/skillforge",
+      "path": "skills/human-writing/SKILL.md",
+      "category": "media",
+      "name": "human-writing",
+      "url": "https://github.com/sal-zinho/skillforge/blob/6806dfc194947bafdb0c92d9b0bac6a8c2ce3144/skills/human-writing/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
+    },
+    {
+      "id": "sal-zinho/skillforge:skills/integration-contract/SKILL.md",
+      "repo": "sal-zinho/skillforge",
+      "path": "skills/integration-contract/SKILL.md",
+      "category": "workflow-automation",
+      "name": "integration-contract",
+      "url": "https://github.com/sal-zinho/skillforge/blob/6806dfc194947bafdb0c92d9b0bac6a8c2ce3144/skills/integration-contract/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-29T23:44:17Z"
     }
   ],
   "events": [
-    {
-      "seq": 1346,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "brain-ingest",
-      "repo": "with-native/company-brain",
-      "category": "document-processing",
-      "url": "https://github.com/with-native/company-brain/blob/5f625da57db09dc3d98b78c05b8d05d7d707574d/.claude/skills/brain-ingest/SKILL.md"
-    },
-    {
-      "seq": 1347,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "brain-keeper",
-      "repo": "with-native/company-brain",
-      "category": "enterprise-communication",
-      "url": "https://github.com/with-native/company-brain/blob/5f625da57db09dc3d98b78c05b8d05d7d707574d/.claude/skills/brain-keeper/SKILL.md"
-    },
-    {
-      "seq": 1348,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "brain-query",
-      "repo": "with-native/company-brain",
-      "category": "ai-research",
-      "url": "https://github.com/with-native/company-brain/blob/5f625da57db09dc3d98b78c05b8d05d7d707574d/.claude/skills/brain-query/SKILL.md"
-    },
-    {
-      "seq": 1349,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "brain-setup",
-      "repo": "with-native/company-brain",
-      "category": "workflow-automation",
-      "url": "https://github.com/with-native/company-brain/blob/5f625da57db09dc3d98b78c05b8d05d7d707574d/.claude/skills/brain-setup/SKILL.md"
-    },
-    {
-      "seq": 1350,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "angle",
-      "repo": "xudipta/creator-dig",
-      "category": "video",
-      "url": "https://github.com/xudipta/creator-dig/blob/7c5e25fc6d81eb0ab6bb87a2f3a65e6d7abfb83e/plugins/creator-dig/skills/angle/SKILL.md"
-    },
-    {
-      "seq": 1351,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "attention-check",
-      "repo": "xudipta/creator-dig",
-      "category": "video",
-      "url": "https://github.com/xudipta/creator-dig/blob/7c5e25fc6d81eb0ab6bb87a2f3a65e6d7abfb83e/plugins/creator-dig/skills/attention-check/SKILL.md"
-    },
-    {
-      "seq": 1352,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "delivery",
-      "repo": "xudipta/creator-dig",
-      "category": "video",
-      "url": "https://github.com/xudipta/creator-dig/blob/7c5e25fc6d81eb0ab6bb87a2f3a65e6d7abfb83e/plugins/creator-dig/skills/delivery/SKILL.md"
-    },
-    {
-      "seq": 1353,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "dig",
-      "repo": "xudipta/creator-dig",
-      "category": "video",
-      "url": "https://github.com/xudipta/creator-dig/blob/7c5e25fc6d81eb0ab6bb87a2f3a65e6d7abfb83e/plugins/creator-dig/skills/dig/SKILL.md"
-    },
-    {
-      "seq": 1354,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "script",
-      "repo": "xudipta/creator-dig",
-      "category": "video",
-      "url": "https://github.com/xudipta/creator-dig/blob/7c5e25fc6d81eb0ab6bb87a2f3a65e6d7abfb83e/plugins/creator-dig/skills/script/SKILL.md"
-    },
-    {
-      "seq": 1355,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "brand",
-      "repo": "xudipta/creator-dig",
-      "category": "web-development",
-      "url": "https://github.com/xudipta/creator-dig/blob/7c5e25fc6d81eb0ab6bb87a2f3a65e6d7abfb83e/plugins/creator-studio/skills/brand/SKILL.md"
-    },
-    {
-      "seq": 1356,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "video",
-      "repo": "xudipta/creator-dig",
-      "category": "video",
-      "url": "https://github.com/xudipta/creator-dig/blob/7c5e25fc6d81eb0ab6bb87a2f3a65e6d7abfb83e/plugins/creator-studio/skills/video/SKILL.md"
-    },
-    {
-      "seq": 1357,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "listenmiao",
-      "repo": "scorpio-meow/listenmiao",
-      "category": "video",
-      "url": "https://github.com/scorpio-meow/listenmiao/blob/737dbfa530ac3ac8b09845f135bfcee8dacd5b0c/skills/listenmiao/SKILL.md"
-    },
-    {
-      "seq": 1358,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "build-plan",
-      "repo": "jpc4729/setup",
-      "category": "career",
-      "url": "https://github.com/jpc4729/setup/blob/7b3ceae7b0e9e662867c68d1fca3a06d9aa4e379/skills/my-skills/build-plan/SKILL.md"
-    },
-    {
-      "seq": 1359,
-      "kind": "skill",
-      "date": "2026-12-26T10:11:35Z",
-      "name": "figma-ux",
-      "repo": "jpc4729/setup",
-      "category": "creative-design",
-      "url": "https://github.com/jpc4729/setup/blob/7b3ceae7b0e9e662867c68d1fca3a06d9aa4e379/skills/my-skills/figma-ux/SKILL.md"
-    },
     {
       "seq": 1360,
       "kind": "skill",
@@ -34070,7 +34163,133 @@
       "repo": "ishtiyaq-sys/opencode-fork",
       "category": "creative-design",
       "url": "https://github.com/ishtiyaq-sys/opencode-fork/blob/318dbd970b83aad122723b40173a32a3cd28b9e3/packages/plugins/figma/skills/figma-create-new-file/SKILL.md"
+    },
+    {
+      "seq": 1946,
+      "kind": "project",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "mahdikarray/signal-desk",
+      "repo": "mahdikarray/signal-desk",
+      "category": "ai-research",
+      "url": "https://github.com/mahdikarray/signal-desk"
+    },
+    {
+      "seq": 1947,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "create-an-agent-skill",
+      "repo": "dromologue-ai/prontoview",
+      "category": "ai-research",
+      "url": "https://github.com/dromologue-ai/prontoview/blob/f109da3ab9e5b675ba09e6535066f4eb624456fb/skills/create-an-agent-skill/SKILL.md"
+    },
+    {
+      "seq": 1948,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "prontoview-ontology-wizard",
+      "repo": "dromologue-ai/prontoview",
+      "category": "ai-research",
+      "url": "https://github.com/dromologue-ai/prontoview/blob/f109da3ab9e5b675ba09e6535066f4eb624456fb/skills/prontoview-ontology-wizard/SKILL.md"
+    },
+    {
+      "seq": 1949,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "test-an-ontology",
+      "repo": "dromologue-ai/prontoview",
+      "category": "ai-research",
+      "url": "https://github.com/dromologue-ai/prontoview/blob/f109da3ab9e5b675ba09e6535066f4eb624456fb/skills/test-an-ontology/SKILL.md"
+    },
+    {
+      "seq": 1950,
+      "kind": "project",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "hilmimuktitama/pick-llm",
+      "repo": "hilmimuktitama/pick-llm",
+      "category": "ai-research",
+      "url": "https://github.com/hilmimuktitama/pick-llm"
+    },
+    {
+      "seq": 1951,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "pick-llm",
+      "repo": "hilmimuktitama/pick-llm",
+      "category": "ai-research",
+      "url": "https://github.com/hilmimuktitama/pick-llm/blob/53bf22e3a147925fbb7ced330f679000a5a53017/SKILL.md"
+    },
+    {
+      "seq": 1952,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "frontend-design",
+      "repo": "yushui2022/moltskin-browser",
+      "category": "creative-design",
+      "url": "https://github.com/yushui2022/moltskin-browser/blob/b7df0ef30241a962bd3a419ba89bda6a7c5969e4/.agents/skills/frontend-design/SKILL.md"
+    },
+    {
+      "seq": 1953,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "web-design-guidelines",
+      "repo": "yushui2022/moltskin-browser",
+      "category": "web-development",
+      "url": "https://github.com/yushui2022/moltskin-browser/blob/b7df0ef30241a962bd3a419ba89bda6a7c5969e4/.agents/skills/web-design-guidelines/SKILL.md"
+    },
+    {
+      "seq": 1954,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "moltskin-browser",
+      "repo": "yushui2022/moltskin-browser",
+      "category": "web-data",
+      "url": "https://github.com/yushui2022/moltskin-browser/blob/b7df0ef30241a962bd3a419ba89bda6a7c5969e4/moltskin/_skills/moltskin-browser/SKILL.md"
+    },
+    {
+      "seq": 1955,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "hcloud-security",
+      "repo": "danjdewhurst/hcloud-skills",
+      "category": "security",
+      "url": "https://github.com/danjdewhurst/hcloud-skills/blob/dd05ab9f640d9211c987be40f3a5aa94f0ad36d3/skills/hcloud-security/SKILL.md"
+    },
+    {
+      "seq": 1956,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "design-without-ai-look",
+      "repo": "sal-zinho/skillforge",
+      "category": "creative-design",
+      "url": "https://github.com/sal-zinho/skillforge/blob/6806dfc194947bafdb0c92d9b0bac6a8c2ce3144/skills/design-without-ai-look/SKILL.md"
+    },
+    {
+      "seq": 1957,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "git-workflow-safety",
+      "repo": "sal-zinho/skillforge",
+      "category": "workflow-automation",
+      "url": "https://github.com/sal-zinho/skillforge/blob/6806dfc194947bafdb0c92d9b0bac6a8c2ce3144/skills/git-workflow-safety/SKILL.md"
+    },
+    {
+      "seq": 1958,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "human-writing",
+      "repo": "sal-zinho/skillforge",
+      "category": "media",
+      "url": "https://github.com/sal-zinho/skillforge/blob/6806dfc194947bafdb0c92d9b0bac6a8c2ce3144/skills/human-writing/SKILL.md"
+    },
+    {
+      "seq": 1959,
+      "kind": "skill",
+      "date": "2026-12-29T23:44:17Z",
+      "name": "integration-contract",
+      "repo": "sal-zinho/skillforge",
+      "category": "workflow-automation",
+      "url": "https://github.com/sal-zinho/skillforge/blob/6806dfc194947bafdb0c92d9b0bac6a8c2ce3144/skills/integration-contract/SKILL.md"
     }
   ],
-  "cursor": 1945
+  "cursor": 1959
 }

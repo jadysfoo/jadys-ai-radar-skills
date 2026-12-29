@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29T20:54:47Z",
+  "checked": "2026-12-29T23:44:17Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 75,
+      "repos": 79,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
       "items": 71,
-      "repos": 31,
+      "repos": 26,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,10 +39,15 @@
   },
   "examined": 64,
   "errors": {
-    "digues-me/webxdc-native-mcp": "HTTP 301"
+    "canxiusi/muse-sleep": "HTTP 404",
+    "micla39/ravn-translate": "HTTP 404",
+    "siratama1234/ai100apps": "ValueError",
+    "xingrui7878-crypto/lokospace-ai-desktop": "HTTP 404",
+    "danielwh2/native-kit": "HTTP 301",
+    "charles-grove/grove": "HTTP 301"
   },
-  "skipped": 47,
-  "filtered": 13,
-  "pending": 920,
-  "new": 41
+  "skipped": 45,
+  "filtered": 27,
+  "pending": 939,
+  "new": 14
 }
