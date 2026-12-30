@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 2046,
-  "first_seq": 1447,
-  "checked": "2026-12-30T12:07:56Z",
+  "cursor": 2078,
+  "first_seq": 1479,
+  "checked": "2026-12-30T17:05:09Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,294 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 1447,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "deploy-sd-onprem-proxmox",
-      "repo": "jnprautomate/fw-skills-share",
-      "category": "security",
-      "url": "https://github.com/jnprautomate/fw-skills-share/blob/64be40e385f64e1a3f9c223a842f8f2013ba354d/skills/deploy-sd-onprem-proxmox/SKILL.md"
-    },
-    {
-      "seq": 1448,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "firewall-best-practices-audit",
-      "repo": "jnprautomate/fw-skills-share",
-      "category": "security",
-      "url": "https://github.com/jnprautomate/fw-skills-share/blob/64be40e385f64e1a3f9c223a842f8f2013ba354d/skills/firewall-best-practices-audit/SKILL.md"
-    },
-    {
-      "seq": 1449,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "firewall-config-conversion",
-      "repo": "jnprautomate/fw-skills-share",
-      "category": "business-marketing",
-      "url": "https://github.com/jnprautomate/fw-skills-share/blob/64be40e385f64e1a3f9c223a842f8f2013ba354d/skills/firewall-config-conversion/SKILL.md"
-    },
-    {
-      "seq": 1450,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "firewall-config-diff",
-      "repo": "jnprautomate/fw-skills-share",
-      "category": "business-marketing",
-      "url": "https://github.com/jnprautomate/fw-skills-share/blob/64be40e385f64e1a3f9c223a842f8f2013ba354d/skills/firewall-config-diff/SKILL.md"
-    },
-    {
-      "seq": 1451,
-      "kind": "project",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "lqkken/tailwindcss-hdr",
-      "repo": "lqkken/tailwindcss-hdr",
-      "category": "web-development",
-      "url": "https://github.com/lqkken/tailwindcss-hdr"
-    },
-    {
-      "seq": 1452,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "n27",
-      "repo": "9527si/n27",
-      "category": "development",
-      "url": "https://github.com/9527si/n27/blob/0fd62b378aaaefc5c1c97cd85f0c6d813ae891c5/skills/n27/SKILL.md"
-    },
-    {
-      "seq": 1453,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "dcc-mcp-core",
-      "repo": "dcc-mcp/dcc-mcp-core",
-      "category": "ai-research",
-      "url": "https://github.com/dcc-mcp/dcc-mcp-core/blob/36cf781ba162bccb505bbce80838d9cdfaf8e601/.agents/skills/dcc-mcp-core/SKILL.md"
-    },
-    {
-      "seq": 1454,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "film-animation-blocking",
-      "repo": "dcc-mcp/dcc-mcp-core",
-      "category": "video",
-      "url": "https://github.com/dcc-mcp/dcc-mcp-core/blob/36cf781ba162bccb505bbce80838d9cdfaf8e601/examples/rez-skills/film_animation_blocking/skills/film-animation-blocking/SKILL.md"
-    },
-    {
-      "seq": 1455,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "game-level-layout",
-      "repo": "dcc-mcp/dcc-mcp-core",
-      "category": "creative-design",
-      "url": "https://github.com/dcc-mcp/dcc-mcp-core/blob/36cf781ba162bccb505bbce80838d9cdfaf8e601/examples/rez-skills/game_level_layout/skills/game-level-layout/SKILL.md"
-    },
-    {
-      "seq": 1456,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "fromsight-flow",
-      "repo": "evoranth2026-collab/fromsight-agent",
-      "category": "business-marketing",
-      "url": "https://github.com/evoranth2026-collab/fromsight-agent/blob/321328be26ac42cc151ce7f52cb66b6c7e16a386/skills/fromsight-flow/SKILL.md"
-    },
-    {
-      "seq": 1457,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "fromsight-images",
-      "repo": "evoranth2026-collab/fromsight-agent",
-      "category": "ai-research",
-      "url": "https://github.com/evoranth2026-collab/fromsight-agent/blob/321328be26ac42cc151ce7f52cb66b6c7e16a386/skills/fromsight-images/SKILL.md"
-    },
-    {
-      "seq": 1458,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "fromsight-local-vault",
-      "repo": "evoranth2026-collab/fromsight-agent",
-      "category": "media",
-      "url": "https://github.com/evoranth2026-collab/fromsight-agent/blob/321328be26ac42cc151ce7f52cb66b6c7e16a386/skills/fromsight-local-vault/SKILL.md"
-    },
-    {
-      "seq": 1459,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "curatr",
-      "repo": "aks129/healthclawguardrails",
-      "category": "development",
-      "url": "https://github.com/aks129/healthclawguardrails/blob/005d14a2a74966ebbc418c5b59cb8ba75979f5a3/skills/curatr/SKILL.md"
-    },
-    {
-      "seq": 1460,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "fasten-connect",
-      "repo": "aks129/healthclawguardrails",
-      "category": "workflow-automation",
-      "url": "https://github.com/aks129/healthclawguardrails/blob/005d14a2a74966ebbc418c5b59cb8ba75979f5a3/skills/fasten-connect/SKILL.md"
-    },
-    {
-      "seq": 1461,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "fhir-r6-guardrails",
-      "repo": "aks129/healthclawguardrails",
-      "category": "security",
-      "url": "https://github.com/aks129/healthclawguardrails/blob/005d14a2a74966ebbc418c5b59cb8ba75979f5a3/skills/fhir-r6-guardrails/SKILL.md"
-    },
-    {
-      "seq": 1462,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "fhir-upstream-proxy",
-      "repo": "aks129/healthclawguardrails",
-      "category": "ai-research",
-      "url": "https://github.com/aks129/healthclawguardrails/blob/005d14a2a74966ebbc418c5b59cb8ba75979f5a3/skills/fhir-upstream-proxy/SKILL.md"
-    },
-    {
-      "seq": 1463,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "healthbankone",
-      "repo": "aks129/healthclawguardrails",
-      "category": "ai-research",
-      "url": "https://github.com/aks129/healthclawguardrails/blob/005d14a2a74966ebbc418c5b59cb8ba75979f5a3/skills/healthbankone/SKILL.md"
-    },
-    {
-      "seq": 1464,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "healthex-export-redacted",
-      "repo": "aks129/healthclawguardrails",
-      "category": "development",
-      "url": "https://github.com/aks129/healthclawguardrails/blob/005d14a2a74966ebbc418c5b59cb8ba75979f5a3/skills/healthex-export-redacted/SKILL.md"
-    },
-    {
-      "seq": 1465,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "broadsheet",
-      "repo": "naheed/broadsheet",
-      "category": "productivity",
-      "url": "https://github.com/naheed/broadsheet/blob/7ea15ec27c5a4f857dc9af8b06d319026f5098c7/claude-directory-plugin/skills/broadsheet/SKILL.md"
-    },
-    {
-      "seq": 1466,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "area-edificada",
-      "repo": "raphaelperrut/extraction_ai_agents_qgis_edgv_dsg",
-      "category": "ai-research",
-      "url": "https://github.com/raphaelperrut/extraction_ai_agents_qgis_edgv_dsg/blob/c64afd88115a6289e35b564b1f8e355c7f090070/extractor/area-edificada/SKILL.md"
-    },
-    {
-      "seq": 1467,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "edificacao",
-      "repo": "raphaelperrut/extraction_ai_agents_qgis_edgv_dsg",
-      "category": "ai-research",
-      "url": "https://github.com/raphaelperrut/extraction_ai_agents_qgis_edgv_dsg/blob/c64afd88115a6289e35b564b1f8e355c7f090070/extractor/edificacao/SKILL.md"
-    },
-    {
-      "seq": 1468,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "ferrovia",
-      "repo": "raphaelperrut/extraction_ai_agents_qgis_edgv_dsg",
-      "category": "ai-research",
-      "url": "https://github.com/raphaelperrut/extraction_ai_agents_qgis_edgv_dsg/blob/c64afd88115a6289e35b564b1f8e355c7f090070/extractor/ferrovia/SKILL.md"
-    },
-    {
-      "seq": 1469,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "hidrografia",
-      "repo": "raphaelperrut/extraction_ai_agents_qgis_edgv_dsg",
-      "category": "ai-research",
-      "url": "https://github.com/raphaelperrut/extraction_ai_agents_qgis_edgv_dsg/blob/c64afd88115a6289e35b564b1f8e355c7f090070/extractor/hidrografia/SKILL.md"
-    },
-    {
-      "seq": 1470,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "intersecao",
-      "repo": "raphaelperrut/extraction_ai_agents_qgis_edgv_dsg",
-      "category": "ai-research",
-      "url": "https://github.com/raphaelperrut/extraction_ai_agents_qgis_edgv_dsg/blob/c64afd88115a6289e35b564b1f8e355c7f090070/extractor/intersecao/SKILL.md"
-    },
-    {
-      "seq": 1471,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "limites",
-      "repo": "raphaelperrut/extraction_ai_agents_qgis_edgv_dsg",
-      "category": "ai-research",
-      "url": "https://github.com/raphaelperrut/extraction_ai_agents_qgis_edgv_dsg/blob/c64afd88115a6289e35b564b1f8e355c7f090070/extractor/limites/SKILL.md"
-    },
-    {
-      "seq": 1472,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "planimetria",
-      "repo": "raphaelperrut/extraction_ai_agents_qgis_edgv_dsg",
-      "category": "ai-research",
-      "url": "https://github.com/raphaelperrut/extraction_ai_agents_qgis_edgv_dsg/blob/c64afd88115a6289e35b564b1f8e355c7f090070/extractor/planimetria/SKILL.md"
-    },
-    {
-      "seq": 1473,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "go-router-builder",
-      "repo": "00adnan00/flutter-go-router-skills",
-      "category": "development",
-      "url": "https://github.com/00adnan00/flutter-go-router-skills/blob/1ad7291877d209a2a4b78d0813f52064c8696c29/skills/go-router-builder/SKILL.md"
-    },
-    {
-      "seq": 1474,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "go-router",
-      "repo": "00adnan00/flutter-go-router-skills",
-      "category": "development",
-      "url": "https://github.com/00adnan00/flutter-go-router-skills/blob/1ad7291877d209a2a4b78d0813f52064c8696c29/skills/go-router/SKILL.md"
-    },
-    {
-      "seq": 1475,
-      "kind": "project",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "longhsiaaa/photo-gaze-fix",
-      "repo": "longhsiaaa/photo-gaze-fix",
-      "category": "media",
-      "url": "https://github.com/longhsiaaa/photo-gaze-fix"
-    },
-    {
-      "seq": 1476,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "photo-gaze-fix",
-      "repo": "longhsiaaa/photo-gaze-fix",
-      "category": "media",
-      "url": "https://github.com/longhsiaaa/photo-gaze-fix/blob/3d87ff5d417f09011621c4bf57e7a78f859fdc7d/SKILL.md"
-    },
-    {
-      "seq": 1477,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "yf-design",
-      "repo": "huaian1124/yf-design",
-      "category": "creative-design",
-      "url": "https://github.com/huaian1124/yf-design/blob/4b404bd4251b5f0275704f7d2b74d78e2b226d0f/yf-design/SKILL.md"
-    },
-    {
-      "seq": 1478,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "spendcomb",
-      "repo": "combsmith/spendcomb",
-      "category": "document-processing",
-      "url": "https://github.com/combsmith/spendcomb/blob/a01ccfea5261e0a96f4832620b6e30da7941b8b2/skills/spendcomb/SKILL.md"
-    },
     {
       "seq": 1479,
       "kind": "skill",
@@ -5422,10 +5134,298 @@
       "repo": "lxlabay/voice-loop",
       "category": "media",
       "url": "https://github.com/lxlabay/voice-loop/blob/eeb4e9b0d418efdf9bacb34752572be5ff2f7c3d/skills/voice-loop/SKILL.md"
+    },
+    {
+      "seq": 2047,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "wechat-official-account-ops",
+      "repo": "oaze-aigc/wechat-official-account-ops-skill",
+      "category": "media",
+      "url": "https://github.com/oaze-aigc/wechat-official-account-ops-skill/blob/3b1b3461a7cbd5918e48551e7eb5579078837570/skills/wechat-official-account-ops/SKILL.md"
+    },
+    {
+      "seq": 2048,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "mrscraper-fetch",
+      "repo": "mrscraper-com/mrscraper-antigravity-plugin",
+      "category": "web-data",
+      "url": "https://github.com/mrscraper-com/mrscraper-antigravity-plugin/blob/03d1bdda6874fa366372acacdd30364fe639b66f/plugins/mrscraper/skills/mrscraper-fetch/SKILL.md"
+    },
+    {
+      "seq": 2049,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "mrscraper-web-search",
+      "repo": "mrscraper-com/mrscraper-antigravity-plugin",
+      "category": "web-data",
+      "url": "https://github.com/mrscraper-com/mrscraper-antigravity-plugin/blob/03d1bdda6874fa366372acacdd30364fe639b66f/plugins/mrscraper/skills/mrscraper-web-search/SKILL.md"
+    },
+    {
+      "seq": 2050,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "mrscraper",
+      "repo": "mrscraper-com/mrscraper-antigravity-plugin",
+      "category": "web-data",
+      "url": "https://github.com/mrscraper-com/mrscraper-antigravity-plugin/blob/03d1bdda6874fa366372acacdd30364fe639b66f/plugins/mrscraper/skills/mrscraper/SKILL.md"
+    },
+    {
+      "seq": 2051,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "sandbase",
+      "repo": "sandbaseai/cli",
+      "category": "web-data",
+      "url": "https://github.com/sandbaseai/cli/blob/fa2bda3a2f50a041709405b5e0b4782113f354d5/skills/sandbase/SKILL.md"
+    },
+    {
+      "seq": 2052,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "setup",
+      "repo": "contrastiskey/let-it-vibe",
+      "category": "workflow-automation",
+      "url": "https://github.com/contrastiskey/let-it-vibe/blob/37f2decc2090533b303d04739952f4110000595d/plugins/liv-factory/skills/setup/SKILL.md"
+    },
+    {
+      "seq": 2053,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "claude-code-setup",
+      "repo": "contrastiskey/let-it-vibe",
+      "category": "development",
+      "url": "https://github.com/contrastiskey/let-it-vibe/blob/37f2decc2090533b303d04739952f4110000595d/plugins/liv/skills/claude-code-setup/SKILL.md"
+    },
+    {
+      "seq": 2054,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "create-github-issue",
+      "repo": "contrastiskey/let-it-vibe",
+      "category": "ai-research",
+      "url": "https://github.com/contrastiskey/let-it-vibe/blob/37f2decc2090533b303d04739952f4110000595d/plugins/liv/skills/create-github-issue/SKILL.md"
+    },
+    {
+      "seq": 2055,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "django-patterns",
+      "repo": "contrastiskey/let-it-vibe",
+      "category": "creative-design",
+      "url": "https://github.com/contrastiskey/let-it-vibe/blob/37f2decc2090533b303d04739952f4110000595d/plugins/liv/skills/django-patterns/SKILL.md"
+    },
+    {
+      "seq": 2056,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "smartup-api",
+      "repo": "doniyorabd/smartup-api-skill",
+      "category": "workflow-automation",
+      "url": "https://github.com/doniyorabd/smartup-api-skill/blob/8dee72017e387fbbc8ddde14e453f0805d0c00bd/skills/smartup-api/SKILL.md"
+    },
+    {
+      "seq": 2057,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "knowledge-lock",
+      "repo": "uah-ddd/knowledge-lock",
+      "category": "web-development",
+      "url": "https://github.com/uah-ddd/knowledge-lock/blob/1a0593fcbc8e3623fbf6d08b7c81c21a67cb8857/SKILL.md"
+    },
+    {
+      "seq": 2058,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "career-ops",
+      "repo": "career-ops-hq/career-ops",
+      "category": "career",
+      "url": "https://github.com/career-ops-hq/career-ops/blob/f8eb11bfa3b205962f48b576609a016e74761115/.agents/skills/career-ops/SKILL.md"
+    },
+    {
+      "seq": 2059,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "compress-agent-skills",
+      "repo": "ez-minzel/llm-microskills",
+      "category": "ai-research",
+      "url": "https://github.com/ez-minzel/llm-microskills/blob/0d151c55b6fa2bbc9e9f3465717504356cba027e/skills/compress-agent-skills/SKILL.md"
+    },
+    {
+      "seq": 2060,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "run-external-solvers",
+      "repo": "ez-minzel/llm-microskills",
+      "category": "development",
+      "url": "https://github.com/ez-minzel/llm-microskills/blob/0d151c55b6fa2bbc9e9f3465717504356cba027e/skills/run-external-solvers/SKILL.md"
+    },
+    {
+      "seq": 2061,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "verify-boundary-contracts",
+      "repo": "ez-minzel/llm-microskills",
+      "category": "web-development",
+      "url": "https://github.com/ez-minzel/llm-microskills/blob/0d151c55b6fa2bbc9e9f3465717504356cba027e/skills/verify-boundary-contracts/SKILL.md"
+    },
+    {
+      "seq": 2062,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "write-email-prompts",
+      "repo": "ez-minzel/llm-microskills",
+      "category": "enterprise-communication",
+      "url": "https://github.com/ez-minzel/llm-microskills/blob/0d151c55b6fa2bbc9e9f3465717504356cba027e/skills/write-email-prompts/SKILL.md"
+    },
+    {
+      "seq": 2063,
+      "kind": "project",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "vvangelovski/frontroom",
+      "repo": "vvangelovski/frontroom",
+      "category": "development",
+      "url": "https://github.com/vvangelovski/frontroom"
+    },
+    {
+      "seq": 2064,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "frontroom-deploy",
+      "repo": "vvangelovski/frontroom",
+      "category": "enterprise-communication",
+      "url": "https://github.com/vvangelovski/frontroom/blob/79f5c96919e12f7189f72eb876dc6f2853521515/src/frontroom/.agents/skills/frontroom-deploy/SKILL.md"
+    },
+    {
+      "seq": 2065,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "frontroom",
+      "repo": "vvangelovski/frontroom",
+      "category": "web-development",
+      "url": "https://github.com/vvangelovski/frontroom/blob/79f5c96919e12f7189f72eb876dc6f2853521515/src/frontroom/.agents/skills/frontroom/SKILL.md"
+    },
+    {
+      "seq": 2066,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "agent-eyes",
+      "repo": "danny19862025/agent-eyes",
+      "category": "web-development",
+      "url": "https://github.com/danny19862025/agent-eyes/blob/3b3f958fa8c45f78d996e46d61f9f2e84a8f6265/skills/agent-eyes/SKILL.md"
+    },
+    {
+      "seq": 2067,
+      "kind": "project",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "yanstd888/bloodwall",
+      "repo": "yanstd888/bloodwall",
+      "category": "security",
+      "url": "https://github.com/yanstd888/bloodwall"
+    },
+    {
+      "seq": 2068,
+      "kind": "project",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "vibegui/places-guide",
+      "repo": "vibegui/places-guide",
+      "category": "creative-design",
+      "url": "https://github.com/vibegui/places-guide"
+    },
+    {
+      "seq": 2069,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "csv-reconcile",
+      "repo": "tianshanghong/miuagent",
+      "category": "document-processing",
+      "url": "https://github.com/tianshanghong/miuagent/blob/6de79e56172f28dd91f864ce3910d757056d0004/skills/csv-reconcile/SKILL.md"
+    },
+    {
+      "seq": 2070,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "invoice-pdf-extractor",
+      "repo": "tianshanghong/miuagent",
+      "category": "document-processing",
+      "url": "https://github.com/tianshanghong/miuagent/blob/6de79e56172f28dd91f864ce3910d757056d0004/skills/invoice-pdf-extractor/SKILL.md"
+    },
+    {
+      "seq": 2071,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "debugging-hardware",
+      "repo": "latentspace-labs/supercircuits",
+      "category": "development",
+      "url": "https://github.com/latentspace-labs/supercircuits/blob/589844e3c1a56ac92ce245cb2cef8ff7a5407e12/plugin/skills/debugging-hardware/SKILL.md"
+    },
+    {
+      "seq": 2072,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "design-ledger",
+      "repo": "latentspace-labs/supercircuits",
+      "category": "creative-design",
+      "url": "https://github.com/latentspace-labs/supercircuits/blob/589844e3c1a56ac92ce245cb2cef8ff7a5407e12/plugin/skills/design-ledger/SKILL.md"
+    },
+    {
+      "seq": 2073,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "designing-analog-front-ends",
+      "repo": "latentspace-labs/supercircuits",
+      "category": "development",
+      "url": "https://github.com/latentspace-labs/supercircuits/blob/589844e3c1a56ac92ce245cb2cef8ff7a5407e12/plugin/skills/designing-analog-front-ends/SKILL.md"
+    },
+    {
+      "seq": 2074,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "designing-for-high-voltage-and-emc",
+      "repo": "latentspace-labs/supercircuits",
+      "category": "security",
+      "url": "https://github.com/latentspace-labs/supercircuits/blob/589844e3c1a56ac92ce245cb2cef8ff7a5407e12/plugin/skills/designing-for-high-voltage-and-emc/SKILL.md"
+    },
+    {
+      "seq": 2075,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "story-to-video-prompt",
+      "repo": "samfyren/my-prompts",
+      "category": "video",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/story-to-video-prompt/SKILL.md"
+    },
+    {
+      "seq": 2076,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "universal-scriptroom",
+      "repo": "samfyren/my-prompts",
+      "category": "creative-design",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/universal-scriptroom/SKILL.md"
+    },
+    {
+      "seq": 2077,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "video-craft-director",
+      "repo": "samfyren/my-prompts",
+      "category": "video",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/video-craft-director/SKILL.md"
+    },
+    {
+      "seq": 2078,
+      "kind": "skill",
+      "date": "2026-12-30T17:05:09Z",
+      "name": "zichantu-zhizuo",
+      "repo": "samfyren/my-prompts",
+      "category": "media",
+      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/zichantu-zhizuo/SKILL.md"
     }
   ],
   "status": {
-    "checked": "2026-12-30T12:07:56Z",
+    "checked": "2026-12-30T17:05:09Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
@@ -5436,13 +5436,13 @@
       "GitHub Search": {
         "state": "ok",
         "items": 80,
-        "repos": 80,
+        "repos": 77,
         "partial": 0
       },
       "Hacker News": {
         "state": "ok",
-        "items": 68,
-        "repos": 40,
+        "items": 67,
+        "repos": 22,
         "partial": 0
       },
       "Product Hunt": {
@@ -5465,17 +5465,15 @@
     },
     "examined": 64,
     "errors": {
-      "muslim2026/islamic-skills-package": "HTTP 404",
-      "optidollar/optidollar": "HTTP 404",
-      "amansomething/account-cleanup": "ValueError",
-      "leo-good-staff/mac-ai-quota-widget": "HTTP 301",
-      "mustelguild/musteltail": "ValueError"
+      "uah-ddd/prompt-studio": "HTTP 301",
+      "xijiejie/super-education-agent-expo": "HTTP 404",
+      "sanka-dev425/museflow-ai": "HTTP 404"
     },
-    "skipped": 13,
-    "filtered": 32,
-    "pending": 1040,
-    "new": 15
+    "skipped": 38,
+    "filtered": 24,
+    "pending": 1070,
+    "new": 32
   },
-  "total_projects": 231,
-  "total_skills": 2574
+  "total_projects": 234,
+  "total_skills": 2603
 }
