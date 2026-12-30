@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T17:05:09Z",
+  "checked": "2026-12-30T20:22:35Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -16,7 +16,7 @@
     "Hacker News": {
       "state": "ok",
       "items": 67,
-      "repos": 22,
+      "repos": 28,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,12 +39,11 @@
   },
   "examined": 64,
   "errors": {
-    "uah-ddd/prompt-studio": "HTTP 301",
-    "xijiejie/super-education-agent-expo": "HTTP 404",
-    "sanka-dev425/museflow-ai": "HTTP 404"
+    "thimorrow/boat-pool": "HTTP 301",
+    "shane7538-boop/pdf-editor-tw": "HTTP 301"
   },
-  "skipped": 38,
-  "filtered": 24,
-  "pending": 1070,
-  "new": 32
+  "skipped": 20,
+  "filtered": 19,
+  "pending": 1098,
+  "new": 42
 }
