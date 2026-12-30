@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 2031,
-  "first_seq": 1432,
-  "checked": "2026-12-30T06:41:01Z",
+  "cursor": 2046,
+  "first_seq": 1447,
+  "checked": "2026-12-30T12:07:56Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,141 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 1432,
-      "kind": "project",
-      "date": "2026-12-26T21:57:19Z",
-      "name": "akivaron/dit",
-      "repo": "akivaron/dit",
-      "category": "development",
-      "url": "https://github.com/akivaron/dit"
-    },
-    {
-      "seq": 1433,
-      "kind": "project",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "nephtys000/federal-bid-watch",
-      "repo": "nephtys000/federal-bid-watch",
-      "category": "ai-research",
-      "url": "https://github.com/nephtys000/federal-bid-watch"
-    },
-    {
-      "seq": 1434,
-      "kind": "project",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "farrashaykar/anywheremcp",
-      "repo": "farrashaykar/anywheremcp",
-      "category": "development",
-      "url": "https://github.com/farrashaykar/anywheremcp"
-    },
-    {
-      "seq": 1435,
-      "kind": "project",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "samfyren/my-prompts",
-      "repo": "samfyren/my-prompts",
-      "category": "ai-research",
-      "url": "https://github.com/samfyren/my-prompts"
-    },
-    {
-      "seq": 1436,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "doubao-shortdrama-casting-lock",
-      "repo": "samfyren/my-prompts",
-      "category": "video",
-      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/doubao-shortdrama-casting-lock/SKILL.md"
-    },
-    {
-      "seq": 1437,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "novel-studio",
-      "repo": "samfyren/my-prompts",
-      "category": "document-processing",
-      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/novel-studio/SKILL.md"
-    },
-    {
-      "seq": 1438,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "portrait-param-prompt",
-      "repo": "samfyren/my-prompts",
-      "category": "media",
-      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/portrait-param-prompt/SKILL.md"
-    },
-    {
-      "seq": 1439,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "portrait-to-prompt-v24",
-      "repo": "samfyren/my-prompts",
-      "category": "media",
-      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/portrait-to-prompt-v24/SKILL.md"
-    },
-    {
-      "seq": 1440,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "portrait-to-prompt",
-      "repo": "samfyren/my-prompts",
-      "category": "media",
-      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/portrait-to-prompt/SKILL.md"
-    },
-    {
-      "seq": 1441,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "script-to-video-prompts-4-4",
-      "repo": "samfyren/my-prompts",
-      "category": "video",
-      "url": "https://github.com/samfyren/my-prompts/blob/c35f3472e99a4735c6977aaa44a2db951b42cf66/skills/script-to-video-prompts-4-4/SKILL.md"
-    },
-    {
-      "seq": 1442,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "emisso-discovery",
-      "repo": "emisso-ai/cli",
-      "category": "security",
-      "url": "https://github.com/emisso-ai/cli/blob/01be4960248ee630a574a97dbe83f066733a706c/skills/emisso-discovery/SKILL.md"
-    },
-    {
-      "seq": 1443,
-      "kind": "project",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "context-dot-dev/blood-browser",
-      "repo": "context-dot-dev/blood-browser",
-      "category": "web-data",
-      "url": "https://github.com/context-dot-dev/blood-browser"
-    },
-    {
-      "seq": 1444,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "retro",
-      "repo": "swarm-ax/agent-orchestration",
-      "category": "development",
-      "url": "https://github.com/swarm-ax/agent-orchestration/blob/a5da233347aa648b8c174932c4f1e0696d5a27c5/.agents/skills/retro/SKILL.md"
-    },
-    {
-      "seq": 1445,
-      "kind": "skill",
-      "date": "2026-12-27T05:54:11Z",
-      "name": "agent-orchestration",
-      "repo": "swarm-ax/agent-orchestration",
-      "category": "development",
-      "url": "https://github.com/swarm-ax/agent-orchestration/blob/a5da233347aa648b8c174932c4f1e0696d5a27c5/skills/agent-orchestration/SKILL.md"
-    },
-    {
-      "seq": 1446,
-      "kind": "skill",
-      "date": "2026-12-27T13:28:41Z",
-      "name": "deploy-csrx-proxmox",
-      "repo": "jnprautomate/fw-skills-share",
-      "category": "development",
-      "url": "https://github.com/jnprautomate/fw-skills-share/blob/64be40e385f64e1a3f9c223a842f8f2013ba354d/skills/deploy-csrx-proxmox/SKILL.md"
-    },
     {
       "seq": 1447,
       "kind": "skill",
@@ -5422,27 +5287,162 @@
       "repo": "andibird/job-search-relay",
       "category": "career",
       "url": "https://github.com/andibird/job-search-relay/blob/fcdc5069040ebc832d73afd99ae5781feaeee156/SKILL.md"
+    },
+    {
+      "seq": 2032,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "engentic-curate",
+      "repo": "curedbylethe/engentic",
+      "category": "creative-design",
+      "url": "https://github.com/curedbylethe/engentic/blob/540aa3f98e6f0ffa66ea112b11029d2c9bf76a16/skills/engentic-curate/SKILL.md"
+    },
+    {
+      "seq": 2033,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "engentic-document",
+      "repo": "curedbylethe/engentic",
+      "category": "document-processing",
+      "url": "https://github.com/curedbylethe/engentic/blob/540aa3f98e6f0ffa66ea112b11029d2c9bf76a16/skills/engentic-document/SKILL.md"
+    },
+    {
+      "seq": 2034,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "engentic-implement",
+      "repo": "curedbylethe/engentic",
+      "category": "career",
+      "url": "https://github.com/curedbylethe/engentic/blob/540aa3f98e6f0ffa66ea112b11029d2c9bf76a16/skills/engentic-implement/SKILL.md"
+    },
+    {
+      "seq": 2035,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "engentic-init",
+      "repo": "curedbylethe/engentic",
+      "category": "workflow-automation",
+      "url": "https://github.com/curedbylethe/engentic/blob/540aa3f98e6f0ffa66ea112b11029d2c9bf76a16/skills/engentic-init/SKILL.md"
+    },
+    {
+      "seq": 2036,
+      "kind": "project",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "kevmok/myaku",
+      "repo": "kevmok/myaku",
+      "category": "development",
+      "url": "https://github.com/kevmok/myaku"
+    },
+    {
+      "seq": 2037,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "myaku-game",
+      "repo": "kevmok/myaku",
+      "category": "ai-research",
+      "url": "https://github.com/kevmok/myaku/blob/e04f66d81118b9150bbdbff5b3ff50ebe56865df/skills/myaku-game/SKILL.md"
+    },
+    {
+      "seq": 2038,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "hworks",
+      "repo": "cjs0h/hworks",
+      "category": "development",
+      "url": "https://github.com/cjs0h/hworks/blob/992993651565004e7620e0b86b452c7f96bc7eaf/skills/hworks/SKILL.md"
+    },
+    {
+      "seq": 2039,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "contacts-cleanup",
+      "repo": "pscheyen/psc-skills",
+      "category": "enterprise-communication",
+      "url": "https://github.com/pscheyen/psc-skills/blob/b6d08d757191d7dd645be831a6df47d95182f409/contacts-cleanup/SKILL.md"
+    },
+    {
+      "seq": 2040,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "ui",
+      "repo": "mburakdemirel/lgm",
+      "category": "web-development",
+      "url": "https://github.com/mburakdemirel/lgm/blob/c04b2aff532de817eca88cd90c1127dd388326b3/plugins/lgm/skills/ui/SKILL.md"
+    },
+    {
+      "seq": 2041,
+      "kind": "project",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "x64vbhv/stormbreaker",
+      "repo": "x64vbhv/stormbreaker",
+      "category": "development",
+      "url": "https://github.com/x64vbhv/stormbreaker"
+    },
+    {
+      "seq": 2042,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "stormbreaker",
+      "repo": "x64vbhv/stormbreaker",
+      "category": "ai-research",
+      "url": "https://github.com/x64vbhv/stormbreaker/blob/7b7ff2c0ec439bfb5b75052bed681cf96e9dd279/SKILL.md"
+    },
+    {
+      "seq": 2043,
+      "kind": "project",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "gwuoru-ciee/minha-maquina-de-edicao",
+      "repo": "gwuoru-ciee/minha-maquina-de-edicao",
+      "category": "media",
+      "url": "https://github.com/gwuoru-ciee/minha-maquina-de-edicao"
+    },
+    {
+      "seq": 2044,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "maquina-de-edicao",
+      "repo": "gwuoru-ciee/minha-maquina-de-edicao",
+      "category": "document-processing",
+      "url": "https://github.com/gwuoru-ciee/minha-maquina-de-edicao/blob/380e2b30a51b4d0e7e4b3c85ff634c802305b7f8/.opencode/skills/maquina-de-edicao/SKILL.md"
+    },
+    {
+      "seq": 2045,
+      "kind": "project",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "lxlabay/voice-loop",
+      "repo": "lxlabay/voice-loop",
+      "category": "media",
+      "url": "https://github.com/lxlabay/voice-loop"
+    },
+    {
+      "seq": 2046,
+      "kind": "skill",
+      "date": "2026-12-30T12:07:56Z",
+      "name": "voice-loop",
+      "repo": "lxlabay/voice-loop",
+      "category": "media",
+      "url": "https://github.com/lxlabay/voice-loop/blob/eeb4e9b0d418efdf9bacb34752572be5ff2f7c3d/skills/voice-loop/SKILL.md"
     }
   ],
   "status": {
-    "checked": "2026-12-30T06:41:01Z",
+    "checked": "2026-12-30T12:07:56Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
-        "items": 11,
-        "repos": 11,
+        "items": 16,
+        "repos": 16,
         "partial": 0
       },
       "GitHub Search": {
         "state": "ok",
         "items": 80,
-        "repos": 76,
+        "repos": 80,
         "partial": 0
       },
       "Hacker News": {
         "state": "ok",
         "items": 68,
-        "repos": 26,
+        "repos": 40,
         "partial": 0
       },
       "Product Hunt": {
@@ -5465,18 +5465,17 @@
     },
     "examined": 64,
     "errors": {
-      "juliusagosto396/vila-agosto-retro": "HTTP 404",
-      "iteratornothuman/muse-photo-hook": "HTTP 404",
-      "hassan4seo/claude-skills": "HTTP 404",
-      "mobilebytesensei/open-video-skills": "HTTP 404",
-      "akivaron/dit": "HTTP 301",
-      "khalidhasan11/orbital-agent": "HTTP 301"
+      "muslim2026/islamic-skills-package": "HTTP 404",
+      "optidollar/optidollar": "HTTP 404",
+      "amansomething/account-cleanup": "ValueError",
+      "leo-good-staff/mac-ai-quota-widget": "HTTP 301",
+      "mustelguild/musteltail": "ValueError"
     },
-    "skipped": 49,
-    "filtered": 22,
-    "pending": 989,
-    "new": 37
+    "skipped": 13,
+    "filtered": 32,
+    "pending": 1040,
+    "new": 15
   },
-  "total_projects": 227,
-  "total_skills": 2563
+  "total_projects": 231,
+  "total_skills": 2574
 }

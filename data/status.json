@@ -1,22 +1,22 @@
 {
-  "checked": "2026-12-30T06:41:01Z",
+  "checked": "2026-12-30T12:07:56Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 11,
-      "repos": 11,
+      "items": 16,
+      "repos": 16,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 76,
+      "repos": 80,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
       "items": 68,
-      "repos": 26,
+      "repos": 40,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,15 +39,14 @@
   },
   "examined": 64,
   "errors": {
-    "juliusagosto396/vila-agosto-retro": "HTTP 404",
-    "iteratornothuman/muse-photo-hook": "HTTP 404",
-    "hassan4seo/claude-skills": "HTTP 404",
-    "mobilebytesensei/open-video-skills": "HTTP 404",
-    "akivaron/dit": "HTTP 301",
-    "khalidhasan11/orbital-agent": "HTTP 301"
+    "muslim2026/islamic-skills-package": "HTTP 404",
+    "optidollar/optidollar": "HTTP 404",
+    "amansomething/account-cleanup": "ValueError",
+    "leo-good-staff/mac-ai-quota-widget": "HTTP 301",
+    "mustelguild/musteltail": "ValueError"
   },
-  "skipped": 49,
-  "filtered": 22,
-  "pending": 989,
-  "new": 37
+  "skipped": 13,
+  "filtered": 32,
+  "pending": 1040,
+  "new": 15
 }
