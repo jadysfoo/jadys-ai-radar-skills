@@ -14444,7 +14444,7 @@
       "path": "skills/project-docs/SKILL.md",
       "category": "document-processing",
       "name": "project-docs",
-      "url": "https://github.com/gtosh4/bevy-agent-studio/blob/6de7f05a981df9733a216ba2887a5a6f879f8cb5/skills/project-docs/SKILL.md",
+      "url": "https://github.com/gtosh4/bevy-agent-studio/blob/de1c620c4ddd5efb20dbf3454b734ff4ee3934fb/skills/project-docs/SKILL.md",
       "license": "Apache-2.0",
       "sources": [
         "GitHub Search"
@@ -14472,7 +14472,7 @@
       "path": "SKILL.md",
       "category": "video",
       "name": "sprite-pixelate",
-      "url": "https://github.com/tarrantx/sprite-pixelate/blob/7432243f7e87ee343c29c5166e5edbc99776892f/SKILL.md",
+      "url": "https://github.com/tarrantx/sprite-pixelate/blob/ea8e5dbbd826179c2c1619208d7d1e3c8a12f12b/SKILL.md",
       "license": "MIT",
       "sources": [
         "GitHub Search"
@@ -24572,7 +24572,7 @@
       "path": ".agents/skills/kannimy-crawl-flow/SKILL.md",
       "category": "web-data",
       "name": "kannimy-crawl-flow",
-      "url": "https://github.com/codevcn/kannimy-translator/blob/f0b86bb2c7964100e646c88f18752c0a56ffc053/.agents/skills/kannimy-crawl-flow/SKILL.md",
+      "url": "https://github.com/codevcn/kannimy-translator/blob/58b5fbabb70cfcdef8c96a2254ce347c254f03c7/.agents/skills/kannimy-crawl-flow/SKILL.md",
       "license": "GPL-3.0",
       "sources": [
         "GitHub Search"
@@ -24586,7 +24586,7 @@
       "path": ".agents/skills/kannimy-series-check/SKILL.md",
       "category": "document-processing",
       "name": "kannimy-series-check",
-      "url": "https://github.com/codevcn/kannimy-translator/blob/f0b86bb2c7964100e646c88f18752c0a56ffc053/.agents/skills/kannimy-series-check/SKILL.md",
+      "url": "https://github.com/codevcn/kannimy-translator/blob/58b5fbabb70cfcdef8c96a2254ce347c254f03c7/.agents/skills/kannimy-series-check/SKILL.md",
       "license": "GPL-3.0",
       "sources": [
         "GitHub Search"
@@ -24600,7 +24600,7 @@
       "path": ".agents/skills/kannimy-translate-flow/SKILL.md",
       "category": "document-processing",
       "name": "kannimy-translate-flow",
-      "url": "https://github.com/codevcn/kannimy-translator/blob/f0b86bb2c7964100e646c88f18752c0a56ffc053/.agents/skills/kannimy-translate-flow/SKILL.md",
+      "url": "https://github.com/codevcn/kannimy-translator/blob/58b5fbabb70cfcdef8c96a2254ce347c254f03c7/.agents/skills/kannimy-translate-flow/SKILL.md",
       "license": "GPL-3.0",
       "sources": [
         "GitHub Search"
@@ -24614,7 +24614,7 @@
       "path": ".agents/skills/kannimy-use/SKILL.md",
       "category": "workflow-automation",
       "name": "kannimy-use",
-      "url": "https://github.com/codevcn/kannimy-translator/blob/f0b86bb2c7964100e646c88f18752c0a56ffc053/.agents/skills/kannimy-use/SKILL.md",
+      "url": "https://github.com/codevcn/kannimy-translator/blob/58b5fbabb70cfcdef8c96a2254ce347c254f03c7/.agents/skills/kannimy-use/SKILL.md",
       "license": "GPL-3.0",
       "sources": [
         "GitHub Search"
@@ -24896,7 +24896,7 @@
       "path": "skills/scenario-tests/SKILL.md",
       "category": "workflow-automation",
       "name": "scenario-tests",
-      "url": "https://github.com/gtosh4/bevy-agent-studio/blob/6de7f05a981df9733a216ba2887a5a6f879f8cb5/skills/scenario-tests/SKILL.md",
+      "url": "https://github.com/gtosh4/bevy-agent-studio/blob/de1c620c4ddd5efb20dbf3454b734ff4ee3934fb/skills/scenario-tests/SKILL.md",
       "license": "Apache-2.0",
       "sources": [
         "GitHub Search"
@@ -33771,162 +33771,263 @@
       ],
       "description": "",
       "added": "2026-12-31T20:39:05Z"
+    },
+    {
+      "id": "tag-ontology/tag-ontology-wiki:skills/tow-dictionary/SKILL.md",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "path": "skills/tow-dictionary/SKILL.md",
+      "category": "productivity",
+      "name": "tow-dictionary",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-dictionary/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "tag-ontology/tag-ontology-wiki:skills/tow-frontmatter/SKILL.md",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "path": "skills/tow-frontmatter/SKILL.md",
+      "category": "productivity",
+      "name": "tow-frontmatter",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-frontmatter/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "tag-ontology/tag-ontology-wiki:skills/tow-query/SKILL.md",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "path": "skills/tow-query/SKILL.md",
+      "category": "security",
+      "name": "tow-query",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-query/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "tag-ontology/tag-ontology-wiki:skills/tow-send-vault/SKILL.md",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "path": "skills/tow-send-vault/SKILL.md",
+      "category": "productivity",
+      "name": "tow-send-vault",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-send-vault/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "tag-ontology/tag-ontology-wiki:skills/tow-setup/SKILL.md",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "path": "skills/tow-setup/SKILL.md",
+      "category": "productivity",
+      "name": "tow-setup",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-setup/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "locin-ai/locin-cli:skills/locin-clipping/SKILL.md",
+      "repo": "locin-ai/locin-cli",
+      "path": "skills/locin-clipping/SKILL.md",
+      "category": "web-development",
+      "name": "locin-clipping",
+      "url": "https://github.com/locin-ai/locin-cli/blob/f17e4d326e7cc05515a10465fefef8ef4576d626/skills/locin-clipping/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "locin-ai/locin-cli:skills/locin-localization-audit/SKILL.md",
+      "repo": "locin-ai/locin-cli",
+      "path": "skills/locin-localization-audit/SKILL.md",
+      "category": "development",
+      "name": "locin-localization-audit",
+      "url": "https://github.com/locin-ai/locin-cli/blob/f17e4d326e7cc05515a10465fefef8ef4576d626/skills/locin-localization-audit/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "locin-ai/locin-cli:skills/locin-playwright-i18n/SKILL.md",
+      "repo": "locin-ai/locin-cli",
+      "path": "skills/locin-playwright-i18n/SKILL.md",
+      "category": "web-data",
+      "name": "locin-playwright-i18n",
+      "url": "https://github.com/locin-ai/locin-cli/blob/f17e4d326e7cc05515a10465fefef8ef4576d626/skills/locin-playwright-i18n/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "locin-ai/locin-cli:skills/locin-translation-qa/SKILL.md",
+      "repo": "locin-ai/locin-cli",
+      "path": "skills/locin-translation-qa/SKILL.md",
+      "category": "document-processing",
+      "name": "locin-translation-qa",
+      "url": "https://github.com/locin-ai/locin-cli/blob/f17e4d326e7cc05515a10465fefef8ef4576d626/skills/locin-translation-qa/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "proprietarylegal/pli-volta-builder:skills/pli-volta-builder/SKILL.md",
+      "repo": "proprietarylegal/pli-volta-builder",
+      "path": "skills/pli-volta-builder/SKILL.md",
+      "category": "ai-research",
+      "name": "pli-volta-builder",
+      "url": "https://github.com/proprietarylegal/pli-volta-builder/blob/5dd0cd9ac9535928714004cd413cc104c3da4db2/skills/pli-volta-builder/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "oussamahaddouche/skills:career-coach/SKILL.md",
+      "repo": "oussamahaddouche/skills",
+      "path": "career-coach/SKILL.md",
+      "category": "career",
+      "name": "career-coach",
+      "url": "https://github.com/oussamahaddouche/skills/blob/2b6efac16d2d94390d07944cdfe76fd85a5578a9/career-coach/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "cinderflaer/octopus:skills/fireblood-mcp/SKILL.md",
+      "repo": "cinderflaer/octopus",
+      "path": "skills/fireblood-mcp/SKILL.md",
+      "category": "ai-research",
+      "name": "fireblood-mcp",
+      "url": "https://github.com/cinderflaer/octopus/blob/a2e35f4ecaaa5b56524822eb3ef4ae114e861fa4/skills/fireblood-mcp/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "eboudrant/wax-player:skills/install-on-synology/SKILL.md",
+      "repo": "eboudrant/wax-player",
+      "path": "skills/install-on-synology/SKILL.md",
+      "category": "web-data",
+      "name": "install-on-synology",
+      "url": "https://github.com/eboudrant/wax-player/blob/6b8f954164545c8aadea56553d4e45842886618d/skills/install-on-synology/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "sureshmathav2004/jellivo-the-personal-ai:.agents/skills/jellivo-voice-control/SKILL.md",
+      "repo": "sureshmathav2004/jellivo-the-personal-ai",
+      "path": ".agents/skills/jellivo-voice-control/SKILL.md",
+      "category": "media",
+      "name": "jellivo-voice-control",
+      "url": "https://github.com/sureshmathav2004/jellivo-the-personal-ai/blob/c17d09ed8ba56f47ad7f8683816eed8d50ce6d96/.agents/skills/jellivo-voice-control/SKILL.md",
+      "license": "Apache-2.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z",
+      "mirrors": [
+        {
+          "id": "sureshmathav2004/jellivo-the-personal-ai:.claude/skills/jellivo-voice-control/SKILL.md",
+          "repo": "sureshmathav2004/jellivo-the-personal-ai",
+          "path": ".claude/skills/jellivo-voice-control/SKILL.md",
+          "category": "media",
+          "name": "jellivo-voice-control",
+          "url": "https://github.com/sureshmathav2004/jellivo-the-personal-ai/blob/c17d09ed8ba56f47ad7f8683816eed8d50ce6d96/.claude/skills/jellivo-voice-control/SKILL.md",
+          "license": "Apache-2.0",
+          "sources": [
+            "GitHub Search"
+          ],
+          "description": "",
+          "added": "2026-12-31T23:40:48Z"
+        }
+      ]
+    },
+    {
+      "id": "idaljot/logo-design-studio:skills/logo-design-studio/SKILL.md",
+      "repo": "idaljot/logo-design-studio",
+      "path": "skills/logo-design-studio/SKILL.md",
+      "category": "creative-design",
+      "name": "logo-design-studio",
+      "url": "https://github.com/idaljot/logo-design-studio/blob/fd2945a0b438fc5b6b1f5801ec880e661c7330ed/skills/logo-design-studio/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "technicalboy2023/bitget-p2p-merchant-muse-skill:bitget-p2p-merchant-muse/SKILL.md",
+      "repo": "technicalboy2023/bitget-p2p-merchant-muse-skill",
+      "path": "bitget-p2p-merchant-muse/SKILL.md",
+      "category": "web-data",
+      "name": "bitget-p2p-merchant-muse",
+      "url": "https://github.com/technicalboy2023/bitget-p2p-merchant-muse-skill/blob/d0da44502586a0d0e88d6c38766d2d7672309e62/bitget-p2p-merchant-muse/SKILL.md",
+      "license": "MIT",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
+    },
+    {
+      "id": "codevcn/kannimy-translator:.agents/skills/kannimy-upload-flow/SKILL.md",
+      "repo": "codevcn/kannimy-translator",
+      "path": ".agents/skills/kannimy-upload-flow/SKILL.md",
+      "category": "document-processing",
+      "name": "kannimy-upload-flow",
+      "url": "https://github.com/codevcn/kannimy-translator/blob/58b5fbabb70cfcdef8c96a2254ce347c254f03c7/.agents/skills/kannimy-upload-flow/SKILL.md",
+      "license": "GPL-3.0",
+      "sources": [
+        "GitHub Search"
+      ],
+      "description": "",
+      "added": "2026-12-31T23:40:48Z"
     }
   ],
   "events": [
-    {
-      "seq": 1692,
-      "kind": "skill",
-      "date": "2026-12-28T20:58:55Z",
-      "name": "b2c-config",
-      "repo": "dlutsyk/b2c-cli-stack",
-      "category": "ai-research",
-      "url": "https://github.com/dlutsyk/b2c-cli-stack/blob/5e199b8b369fcf8587674d4a682b2586882d312b/skills/b2c-config/SKILL.md"
-    },
-    {
-      "seq": 1693,
-      "kind": "skill",
-      "date": "2026-12-28T20:58:55Z",
-      "name": "b2c-docs",
-      "repo": "dlutsyk/b2c-cli-stack",
-      "category": "ai-research",
-      "url": "https://github.com/dlutsyk/b2c-cli-stack/blob/5e199b8b369fcf8587674d4a682b2586882d312b/skills/b2c-docs/SKILL.md"
-    },
-    {
-      "seq": 1694,
-      "kind": "project",
-      "date": "2026-12-28T20:58:55Z",
-      "name": "problemsolver-web/devdeck",
-      "repo": "problemsolver-web/devdeck",
-      "category": "ai-research",
-      "url": "https://github.com/problemsolver-web/devdeck"
-    },
-    {
-      "seq": 1695,
-      "kind": "skill",
-      "date": "2026-12-28T20:58:55Z",
-      "name": "okf",
-      "repo": "george4data/okf",
-      "category": "enterprise-communication",
-      "url": "https://github.com/george4data/okf/blob/2d3c88e6af729c17e1ea8a608b32e12efbc5a9f0/skills/okf/SKILL.md"
-    },
-    {
-      "seq": 1696,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "arch-map",
-      "repo": "rockpunkgod/coevon",
-      "category": "web-data",
-      "url": "https://github.com/rockpunkgod/coevon/blob/b2ea375d76226f23983a6d8b961fa91252c1b830/SKILL.md"
-    },
-    {
-      "seq": 1697,
-      "kind": "project",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "snowbow19/alignment-page",
-      "repo": "snowbow19/alignment-page",
-      "category": "ai-research",
-      "url": "https://github.com/snowbow19/alignment-page"
-    },
-    {
-      "seq": 1698,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "alignment-page",
-      "repo": "snowbow19/alignment-page",
-      "category": "web-development",
-      "url": "https://github.com/snowbow19/alignment-page/blob/6d9b6b161fbc3eb7ad121d8aaf3a0521d5853df0/alignment-page/SKILL.md"
-    },
-    {
-      "seq": 1699,
-      "kind": "project",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "xujx1/agentpier",
-      "repo": "xujx1/agentpier",
-      "category": "ai-research",
-      "url": "https://github.com/xujx1/agentpier"
-    },
-    {
-      "seq": 1700,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "supercov-security",
-      "repo": "supercorp-ai/supercov",
-      "category": "security",
-      "url": "https://github.com/supercorp-ai/supercov/blob/10fdd26ff7847f51f885b807eb5e8ebf6aa7237f/plugins/supercov/skills/supercov-security/SKILL.md"
-    },
-    {
-      "seq": 1701,
-      "kind": "project",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "jcguu95/py4cl3",
-      "repo": "jcguu95/py4cl3",
-      "category": "development",
-      "url": "https://github.com/jcguu95/py4cl3"
-    },
-    {
-      "seq": 1702,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "easyeda-schematic-orchestrator",
-      "repo": "hxhakf/hardware-design-workflow",
-      "category": "creative-design",
-      "url": "https://github.com/hxhakf/hardware-design-workflow/blob/670901e6dd24e17b30241954abaa483d30f9ee58/03-schematic/easyeda-schematic-orchestrator/SKILL.md"
-    },
-    {
-      "seq": 1703,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "schematic-verified-layout",
-      "repo": "hxhakf/hardware-design-workflow",
-      "category": "creative-design",
-      "url": "https://github.com/hxhakf/hardware-design-workflow/blob/670901e6dd24e17b30241954abaa483d30f9ee58/03-schematic/easyeda-schematic-orchestrator/extras/schematic-verified-layout/SKILL.md"
-    },
-    {
-      "seq": 1704,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "easyeda-pcb-layout",
-      "repo": "hxhakf/hardware-design-workflow",
-      "category": "creative-design",
-      "url": "https://github.com/hxhakf/hardware-design-workflow/blob/670901e6dd24e17b30241954abaa483d30f9ee58/05-pcb-layout/easyeda-pcb-layout/SKILL.md"
-    },
-    {
-      "seq": 1705,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "mechrunbook",
-      "repo": "81ovo/mechrunbook",
-      "category": "creative-design",
-      "url": "https://github.com/81ovo/mechrunbook/blob/170ffb1421f41d7ddca103beea38a01069f08beb/.agents/skills/mechrunbook/SKILL.md"
-    },
-    {
-      "seq": 1706,
-      "kind": "project",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "bhanupsc-thakur/ai-film-director",
-      "repo": "bhanupsc-thakur/ai-film-director",
-      "category": "ai-research",
-      "url": "https://github.com/bhanupsc-thakur/ai-film-director"
-    },
-    {
-      "seq": 1707,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "ai-film-director",
-      "repo": "bhanupsc-thakur/ai-film-director",
-      "category": "workflow-automation",
-      "url": "https://github.com/bhanupsc-thakur/ai-film-director/blob/4c5ee1ab64c7712809982de44ee9484f7a4e92b3/.agents/skills/ai-film-director/SKILL.md"
-    },
-    {
-      "seq": 1708,
-      "kind": "skill",
-      "date": "2026-12-28T22:35:13Z",
-      "name": "film-art-assets",
-      "repo": "bhanupsc-thakur/ai-film-director",
-      "category": "media",
-      "url": "https://github.com/bhanupsc-thakur/ai-film-director/blob/4c5ee1ab64c7712809982de44ee9484f7a4e92b3/.agents/skills/film-art-assets/SKILL.md"
-    },
     {
       "seq": 1709,
       "kind": "skill",
@@ -39173,7 +39274,160 @@
       "repo": "matinsenpai/senpai-academy",
       "category": "productivity",
       "url": "https://github.com/matinsenpai/senpai-academy/blob/a2d4b946615afd6548d1e5d972a372df8933934f/skills/teach/SKILL.md"
+    },
+    {
+      "seq": 2292,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "tow-dictionary",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "category": "productivity",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-dictionary/SKILL.md"
+    },
+    {
+      "seq": 2293,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "tow-frontmatter",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "category": "productivity",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-frontmatter/SKILL.md"
+    },
+    {
+      "seq": 2294,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "tow-query",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "category": "security",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-query/SKILL.md"
+    },
+    {
+      "seq": 2295,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "tow-send-vault",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "category": "productivity",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-send-vault/SKILL.md"
+    },
+    {
+      "seq": 2296,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "tow-setup",
+      "repo": "tag-ontology/tag-ontology-wiki",
+      "category": "productivity",
+      "url": "https://github.com/tag-ontology/tag-ontology-wiki/blob/12aa678b76e2bcc63854833ca3cf8eb1c2091ab6/skills/tow-setup/SKILL.md"
+    },
+    {
+      "seq": 2297,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "locin-clipping",
+      "repo": "locin-ai/locin-cli",
+      "category": "web-development",
+      "url": "https://github.com/locin-ai/locin-cli/blob/f17e4d326e7cc05515a10465fefef8ef4576d626/skills/locin-clipping/SKILL.md"
+    },
+    {
+      "seq": 2298,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "locin-localization-audit",
+      "repo": "locin-ai/locin-cli",
+      "category": "development",
+      "url": "https://github.com/locin-ai/locin-cli/blob/f17e4d326e7cc05515a10465fefef8ef4576d626/skills/locin-localization-audit/SKILL.md"
+    },
+    {
+      "seq": 2299,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "locin-playwright-i18n",
+      "repo": "locin-ai/locin-cli",
+      "category": "web-data",
+      "url": "https://github.com/locin-ai/locin-cli/blob/f17e4d326e7cc05515a10465fefef8ef4576d626/skills/locin-playwright-i18n/SKILL.md"
+    },
+    {
+      "seq": 2300,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "locin-translation-qa",
+      "repo": "locin-ai/locin-cli",
+      "category": "document-processing",
+      "url": "https://github.com/locin-ai/locin-cli/blob/f17e4d326e7cc05515a10465fefef8ef4576d626/skills/locin-translation-qa/SKILL.md"
+    },
+    {
+      "seq": 2301,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "pli-volta-builder",
+      "repo": "proprietarylegal/pli-volta-builder",
+      "category": "ai-research",
+      "url": "https://github.com/proprietarylegal/pli-volta-builder/blob/5dd0cd9ac9535928714004cd413cc104c3da4db2/skills/pli-volta-builder/SKILL.md"
+    },
+    {
+      "seq": 2302,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "career-coach",
+      "repo": "oussamahaddouche/skills",
+      "category": "career",
+      "url": "https://github.com/oussamahaddouche/skills/blob/2b6efac16d2d94390d07944cdfe76fd85a5578a9/career-coach/SKILL.md"
+    },
+    {
+      "seq": 2303,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "fireblood-mcp",
+      "repo": "cinderflaer/octopus",
+      "category": "ai-research",
+      "url": "https://github.com/cinderflaer/octopus/blob/a2e35f4ecaaa5b56524822eb3ef4ae114e861fa4/skills/fireblood-mcp/SKILL.md"
+    },
+    {
+      "seq": 2304,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "install-on-synology",
+      "repo": "eboudrant/wax-player",
+      "category": "web-data",
+      "url": "https://github.com/eboudrant/wax-player/blob/6b8f954164545c8aadea56553d4e45842886618d/skills/install-on-synology/SKILL.md"
+    },
+    {
+      "seq": 2305,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "jellivo-voice-control",
+      "repo": "sureshmathav2004/jellivo-the-personal-ai",
+      "category": "media",
+      "url": "https://github.com/sureshmathav2004/jellivo-the-personal-ai/blob/c17d09ed8ba56f47ad7f8683816eed8d50ce6d96/.agents/skills/jellivo-voice-control/SKILL.md"
+    },
+    {
+      "seq": 2306,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "logo-design-studio",
+      "repo": "idaljot/logo-design-studio",
+      "category": "creative-design",
+      "url": "https://github.com/idaljot/logo-design-studio/blob/fd2945a0b438fc5b6b1f5801ec880e661c7330ed/skills/logo-design-studio/SKILL.md"
+    },
+    {
+      "seq": 2307,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "bitget-p2p-merchant-muse",
+      "repo": "technicalboy2023/bitget-p2p-merchant-muse-skill",
+      "category": "web-data",
+      "url": "https://github.com/technicalboy2023/bitget-p2p-merchant-muse-skill/blob/d0da44502586a0d0e88d6c38766d2d7672309e62/bitget-p2p-merchant-muse/SKILL.md"
+    },
+    {
+      "seq": 2308,
+      "kind": "skill",
+      "date": "2026-12-31T23:40:48Z",
+      "name": "kannimy-upload-flow",
+      "repo": "codevcn/kannimy-translator",
+      "category": "document-processing",
+      "url": "https://github.com/codevcn/kannimy-translator/blob/58b5fbabb70cfcdef8c96a2254ce347c254f03c7/.agents/skills/kannimy-upload-flow/SKILL.md"
     }
   ],
-  "cursor": 2291
+  "cursor": 2308
 }
