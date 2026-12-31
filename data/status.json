@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30T23:42:23Z",
+  "checked": "2026-12-31T02:54:56Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,12 +10,12 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 79,
+      "repos": 78,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 67,
+      "items": 64,
       "repos": 27,
       "partial": 0
     },
@@ -39,14 +39,13 @@
   },
   "examined": 64,
   "errors": {
-    "alex0com/agentish": "HTTP 301",
-    "adamveld12/broland": "ValueError",
-    "khanaffanahmed/helper2": "HTTP 404",
-    "enclave402/get-what-you-want": "HTTP 301",
-    "dicekakumei/inochigoi-film": "HTTP 404"
+    "apute098/muse-multi": "HTTP 301",
+    "leoparddetonate/lgshiw": "HTTP 404",
+    "henry-comnexgroup/support-creatives": "HTTP 404",
+    "paten-muse/paten-muse": "HTTP 301"
   },
-  "skipped": 25,
-  "filtered": 17,
-  "pending": 1121,
-  "new": 39
+  "skipped": 18,
+  "filtered": 20,
+  "pending": 1145,
+  "new": 16
 }

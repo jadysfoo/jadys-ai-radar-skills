@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 2159,
-  "first_seq": 1560,
-  "checked": "2026-12-30T23:42:23Z",
+  "cursor": 2175,
+  "first_seq": 1576,
+  "checked": "2026-12-31T02:54:56Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,150 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 1560,
-      "kind": "skill",
-      "date": "2026-12-27T19:50:55Z",
-      "name": "rtl",
-      "repo": "ayhambasheer-rgb/contrast",
-      "category": "creative-design",
-      "url": "https://github.com/ayhambasheer-rgb/contrast/blob/3ee687b4a5903ed81c3a2951878d3f89185c344c/plugin/skills/rtl/SKILL.md"
-    },
-    {
-      "seq": 1561,
-      "kind": "skill",
-      "date": "2026-12-27T19:50:55Z",
-      "name": "setup",
-      "repo": "ayhambasheer-rgb/contrast",
-      "category": "creative-design",
-      "url": "https://github.com/ayhambasheer-rgb/contrast/blob/3ee687b4a5903ed81c3a2951878d3f89185c344c/plugin/skills/setup/SKILL.md"
-    },
-    {
-      "seq": 1562,
-      "kind": "skill",
-      "date": "2026-12-27T19:50:55Z",
-      "name": "safe-refactor",
-      "repo": "gnesh97/quiver",
-      "category": "development",
-      "url": "https://github.com/gnesh97/quiver/blob/b0b58d5e949a47a3824d77f42d1c6c235be89a96/config/skills/safe-refactor/SKILL.md"
-    },
-    {
-      "seq": 1563,
-      "kind": "skill",
-      "date": "2026-12-27T19:50:55Z",
-      "name": "security-pass",
-      "repo": "gnesh97/quiver",
-      "category": "security",
-      "url": "https://github.com/gnesh97/quiver/blob/b0b58d5e949a47a3824d77f42d1c6c235be89a96/config/skills/security-pass/SKILL.md"
-    },
-    {
-      "seq": 1564,
-      "kind": "skill",
-      "date": "2026-12-27T19:50:55Z",
-      "name": "test-first",
-      "repo": "gnesh97/quiver",
-      "category": "workflow-automation",
-      "url": "https://github.com/gnesh97/quiver/blob/b0b58d5e949a47a3824d77f42d1c6c235be89a96/config/skills/test-first/SKILL.md"
-    },
-    {
-      "seq": 1565,
-      "kind": "skill",
-      "date": "2026-12-27T19:50:55Z",
-      "name": "git-workflow",
-      "repo": "shiv-source/golang-skills",
-      "category": "workflow-automation",
-      "url": "https://github.com/shiv-source/golang-skills/blob/de3e02f10d17135e42b6859670a0123046c674ba/.agents/skills/git-workflow/SKILL.md"
-    },
-    {
-      "seq": 1566,
-      "kind": "skill",
-      "date": "2026-12-27T19:50:55Z",
-      "name": "receiving-code-review",
-      "repo": "shiv-source/golang-skills",
-      "category": "development",
-      "url": "https://github.com/shiv-source/golang-skills/blob/de3e02f10d17135e42b6859670a0123046c674ba/.agents/skills/receiving-code-review/SKILL.md"
-    },
-    {
-      "seq": 1567,
-      "kind": "skill",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "motion-studio",
-      "repo": "willksoft/motion-studio",
-      "category": "creative-design",
-      "url": "https://github.com/willksoft/motion-studio/blob/f019697fa64fd7d781ee0717c0c38ad986c42d64/skills/motion-studio/SKILL.md"
-    },
-    {
-      "seq": 1568,
-      "kind": "skill",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "correction",
-      "repo": "matinsenpai/senpai-academy",
-      "category": "productivity",
-      "url": "https://github.com/matinsenpai/senpai-academy/blob/a2d4b946615afd6548d1e5d972a372df8933934f/skills/correction/SKILL.md"
-    },
-    {
-      "seq": 1569,
-      "kind": "skill",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "course-transfer",
-      "repo": "matinsenpai/senpai-academy",
-      "category": "career",
-      "url": "https://github.com/matinsenpai/senpai-academy/blob/a2d4b946615afd6548d1e5d972a372df8933934f/skills/course-transfer/SKILL.md"
-    },
-    {
-      "seq": 1570,
-      "kind": "skill",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "finish",
-      "repo": "matinsenpai/senpai-academy",
-      "category": "creative-design",
-      "url": "https://github.com/matinsenpai/senpai-academy/blob/a2d4b946615afd6548d1e5d972a372df8933934f/skills/finish/SKILL.md"
-    },
-    {
-      "seq": 1571,
-      "kind": "project",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "codevcn/kannimy-translator",
-      "repo": "codevcn/kannimy-translator",
-      "category": "ai-research",
-      "url": "https://github.com/codevcn/kannimy-translator"
-    },
-    {
-      "seq": 1572,
-      "kind": "skill",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "kannimy-crawl-flow",
-      "repo": "codevcn/kannimy-translator",
-      "category": "web-data",
-      "url": "https://github.com/codevcn/kannimy-translator/blob/f0b86bb2c7964100e646c88f18752c0a56ffc053/.agents/skills/kannimy-crawl-flow/SKILL.md"
-    },
-    {
-      "seq": 1573,
-      "kind": "skill",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "kannimy-series-check",
-      "repo": "codevcn/kannimy-translator",
-      "category": "document-processing",
-      "url": "https://github.com/codevcn/kannimy-translator/blob/f0b86bb2c7964100e646c88f18752c0a56ffc053/.agents/skills/kannimy-series-check/SKILL.md"
-    },
-    {
-      "seq": 1574,
-      "kind": "skill",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "kannimy-translate-flow",
-      "repo": "codevcn/kannimy-translator",
-      "category": "document-processing",
-      "url": "https://github.com/codevcn/kannimy-translator/blob/f0b86bb2c7964100e646c88f18752c0a56ffc053/.agents/skills/kannimy-translate-flow/SKILL.md"
-    },
-    {
-      "seq": 1575,
-      "kind": "skill",
-      "date": "2026-12-27T23:07:27Z",
-      "name": "kannimy-use",
-      "repo": "codevcn/kannimy-translator",
-      "category": "workflow-automation",
-      "url": "https://github.com/codevcn/kannimy-translator/blob/f0b86bb2c7964100e646c88f18752c0a56ffc053/.agents/skills/kannimy-use/SKILL.md"
-    },
     {
       "seq": 1576,
       "kind": "skill",
@@ -5422,10 +5278,154 @@
       "repo": "noahdgrant/nightshift",
       "category": "development",
       "url": "https://github.com/noahdgrant/nightshift/blob/eb70b2e78a31bf85bef8385b4a7bb9b504c9ef5d/skills/ns-sdlc-review/SKILL.md"
+    },
+    {
+      "seq": 2160,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "thermocontrol-setup",
+      "repo": "huasiyue/thermocontrol",
+      "category": "development",
+      "url": "https://github.com/huasiyue/thermocontrol/blob/4fe8e540473bda900f6db23182e0fbfc86c9a03e/skills/thermocontrol-setup/SKILL.md"
+    },
+    {
+      "seq": 2161,
+      "kind": "project",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "kostop/muse2api-coopanion",
+      "repo": "kostop/muse2api-coopanion",
+      "category": "everyday-assistant",
+      "url": "https://github.com/kostop/muse2api-coopanion"
+    },
+    {
+      "seq": 2162,
+      "kind": "project",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "alkhasyyatulloh/muse-skill-paywall-experiment-decision-log",
+      "repo": "alkhasyyatulloh/muse-skill-paywall-experiment-decision-log",
+      "category": "ai-research",
+      "url": "https://github.com/alkhasyyatulloh/muse-skill-paywall-experiment-decision-log"
+    },
+    {
+      "seq": 2163,
+      "kind": "project",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "alkhasyyatulloh/muse-skill-taste-driven-ui-design-brief",
+      "repo": "alkhasyyatulloh/muse-skill-taste-driven-ui-design-brief",
+      "category": "creative-design",
+      "url": "https://github.com/alkhasyyatulloh/muse-skill-taste-driven-ui-design-brief"
+    },
+    {
+      "seq": 2164,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "muse-skill-taste-driven-ui-design-brief",
+      "repo": "alkhasyyatulloh/muse-skill-taste-driven-ui-design-brief",
+      "category": "creative-design",
+      "url": "https://github.com/alkhasyyatulloh/muse-skill-taste-driven-ui-design-brief/blob/32d3adedd6ab478fae2f241607e4543ddba3b5f2/SKILL.md"
+    },
+    {
+      "seq": 2165,
+      "kind": "project",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "alkhasyyatulloh/muse-skill-stickman-video-director-brief",
+      "repo": "alkhasyyatulloh/muse-skill-stickman-video-director-brief",
+      "category": "video",
+      "url": "https://github.com/alkhasyyatulloh/muse-skill-stickman-video-director-brief"
+    },
+    {
+      "seq": 2166,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "muse-skill-stickman-video-director-brief",
+      "repo": "alkhasyyatulloh/muse-skill-stickman-video-director-brief",
+      "category": "video",
+      "url": "https://github.com/alkhasyyatulloh/muse-skill-stickman-video-director-brief/blob/86a37665f5b4b3aa5dfa67f4b00f43eca724f129/SKILL.md"
+    },
+    {
+      "seq": 2167,
+      "kind": "project",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "alkhasyyatulloh/muse-skill-scientific-figure-style-guide",
+      "repo": "alkhasyyatulloh/muse-skill-scientific-figure-style-guide",
+      "category": "scientific",
+      "url": "https://github.com/alkhasyyatulloh/muse-skill-scientific-figure-style-guide"
+    },
+    {
+      "seq": 2168,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "muse-skill-scientific-figure-style-guide",
+      "repo": "alkhasyyatulloh/muse-skill-scientific-figure-style-guide",
+      "category": "scientific",
+      "url": "https://github.com/alkhasyyatulloh/muse-skill-scientific-figure-style-guide/blob/a18e575ba9f0953538338f932c79c568630d64bf/SKILL.md"
+    },
+    {
+      "seq": 2169,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "davinci-resolve",
+      "repo": "levybytes/ai-skill-davinci-resolve",
+      "category": "media",
+      "url": "https://github.com/levybytes/ai-skill-davinci-resolve/blob/2c1ce015d97b2d811e781dc0286ce3c9ea2be58d/SKILL.md"
+    },
+    {
+      "seq": 2170,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "critical-chain-security",
+      "repo": "levybytes/ai-skill-critical-chain-security",
+      "category": "security",
+      "url": "https://github.com/levybytes/ai-skill-critical-chain-security/blob/47933962c8c2f7f669b2b16d397b60116cb8bf1f/SKILL.md"
+    },
+    {
+      "seq": 2171,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "context-management-with-markdown",
+      "repo": "levybytes/ai-skill-context-management-with-markdown",
+      "category": "document-processing",
+      "url": "https://github.com/levybytes/ai-skill-context-management-with-markdown/blob/cb95769f2a9be565b93f82d8a33bcf539109551e/SKILL.md"
+    },
+    {
+      "seq": 2172,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "cli-design",
+      "repo": "levybytes/ai-skill-cli-design",
+      "category": "creative-design",
+      "url": "https://github.com/levybytes/ai-skill-cli-design/blob/3add1183c775f8e27a461b43bcf5f5944333ff66/SKILL.md"
+    },
+    {
+      "seq": 2173,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "test-db",
+      "repo": "devgyurak/asyncopation",
+      "category": "development",
+      "url": "https://github.com/devgyurak/asyncopation/blob/390bc982e618963492c07f3111f596ce5de2fcd6/.agents/skills/test-db/SKILL.md"
+    },
+    {
+      "seq": 2174,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "translate-docs",
+      "repo": "devgyurak/asyncopation",
+      "category": "workflow-automation",
+      "url": "https://github.com/devgyurak/asyncopation/blob/390bc982e618963492c07f3111f596ce5de2fcd6/.agents/skills/translate-docs/SKILL.md"
+    },
+    {
+      "seq": 2175,
+      "kind": "skill",
+      "date": "2026-12-31T02:54:56Z",
+      "name": "write-adr",
+      "repo": "devgyurak/asyncopation",
+      "category": "development",
+      "url": "https://github.com/devgyurak/asyncopation/blob/390bc982e618963492c07f3111f596ce5de2fcd6/.agents/skills/write-adr/SKILL.md"
     }
   ],
   "status": {
-    "checked": "2026-12-30T23:42:23Z",
+    "checked": "2026-12-31T02:54:56Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
@@ -5436,12 +5436,12 @@
       "GitHub Search": {
         "state": "ok",
         "items": 80,
-        "repos": 79,
+        "repos": 78,
         "partial": 0
       },
       "Hacker News": {
         "state": "ok",
-        "items": 67,
+        "items": 64,
         "repos": 27,
         "partial": 0
       },
@@ -5465,17 +5465,16 @@
     },
     "examined": 64,
     "errors": {
-      "alex0com/agentish": "HTTP 301",
-      "adamveld12/broland": "ValueError",
-      "khanaffanahmed/helper2": "HTTP 404",
-      "enclave402/get-what-you-want": "HTTP 301",
-      "dicekakumei/inochigoi-film": "HTTP 404"
+      "apute098/muse-multi": "HTTP 301",
+      "leoparddetonate/lgshiw": "HTTP 404",
+      "henry-comnexgroup/support-creatives": "HTTP 404",
+      "paten-muse/paten-muse": "HTTP 301"
     },
-    "skipped": 25,
-    "filtered": 17,
-    "pending": 1121,
-    "new": 39
+    "skipped": 18,
+    "filtered": 20,
+    "pending": 1145,
+    "new": 16
   },
-  "total_projects": 238,
-  "total_skills": 2680
+  "total_projects": 243,
+  "total_skills": 2691
 }
