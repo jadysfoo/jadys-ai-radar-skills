@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T17:17:21Z",
+  "checked": "2026-12-31T20:39:05Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -15,8 +15,8 @@
     },
     "Hacker News": {
       "state": "ok",
-      "items": 65,
-      "repos": 30,
+      "items": 66,
+      "repos": 28,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,12 +39,17 @@
   },
   "examined": 64,
   "errors": {
-    "emoubarak/browsie": "HTTP 301",
-    "redcode9/forkwing": "ValueError",
-    "bharath7427/career-ops-agent": "HTTP 404"
+    "tsdevfrostyts/dot-buddy": "HTTP 301",
+    "zieerahman74-lang/musehub": "HTTP 404",
+    "lwolf4713/lunatrack": "HTTP 404",
+    "outuoni/loon-rule": "HTTP 404",
+    "ai4icer/analog-agent-skills": "HTTP 301",
+    "iteratornothuman/iteratornothuman": "HTTP 404",
+    "zhou19830318/muse_esp32_s3_audio_board_1.85": "HTTP 404",
+    "369isme/multi-muse": "HTTP 404"
   },
-  "skipped": 16,
-  "filtered": 19,
-  "pending": 1255,
-  "new": 32
+  "skipped": 12,
+  "filtered": 23,
+  "pending": 1281,
+  "new": 29
 }
