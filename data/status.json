@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T02:54:56Z",
+  "checked": "2026-12-31T06:37:17Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,7 +10,7 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 78,
+      "repos": 77,
       "partial": 0
     },
     "Hacker News": {
@@ -39,13 +39,12 @@
   },
   "examined": 64,
   "errors": {
-    "apute098/muse-multi": "HTTP 301",
-    "leoparddetonate/lgshiw": "HTTP 404",
-    "henry-comnexgroup/support-creatives": "HTTP 404",
-    "paten-muse/paten-muse": "HTTP 301"
+    "levybytes/ai-skill-adobe-products": "tree truncated",
+    "spoonsk/promptreceipts": "HTTP 301",
+    "parvez/macwho": "ValueError"
   },
-  "skipped": 18,
-  "filtered": 20,
-  "pending": 1145,
-  "new": 16
+  "skipped": 28,
+  "filtered": 13,
+  "pending": 1173,
+  "new": 38
 }
