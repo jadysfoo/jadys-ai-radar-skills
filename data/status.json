@@ -1,22 +1,22 @@
 {
-  "checked": "2026-12-31T06:37:17Z",
+  "checked": "2026-12-31T12:37:34Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 16,
-      "repos": 16,
+      "items": 11,
+      "repos": 11,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 77,
+      "repos": 74,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
       "items": 64,
-      "repos": 27,
+      "repos": 28,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,12 +39,14 @@
   },
   "examined": 64,
   "errors": {
-    "levybytes/ai-skill-adobe-products": "tree truncated",
-    "spoonsk/promptreceipts": "HTTP 301",
-    "parvez/macwho": "ValueError"
+    "sosusesa-bri/task-tracker---muse-ai---ai-agent": "HTTP 404",
+    "heka-vault/skills": "HTTP 404",
+    "orgs/henlang": "HTTP 404",
+    "hackoilll000/kineta-deterministic-ai-native-motion-engine-": "HTTP 301",
+    "dimslaev/skill-index": "HTTP 301"
   },
-  "skipped": 28,
-  "filtered": 13,
-  "pending": 1173,
-  "new": 38
+  "skipped": 23,
+  "filtered": 15,
+  "pending": 1215,
+  "new": 17
 }

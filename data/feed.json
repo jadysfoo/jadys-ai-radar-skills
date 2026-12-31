@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 2213,
-  "first_seq": 1614,
-  "checked": "2026-12-31T06:37:17Z",
+  "cursor": 2230,
+  "first_seq": 1631,
+  "checked": "2026-12-31T12:37:34Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,159 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 1614,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "gh-env-hygiene",
-      "repo": "alesima/skills",
-      "category": "workflow-automation",
-      "url": "https://github.com/alesima/skills/blob/07f4cc1d59219d4182c3b957c385b91cc173ccff/skills/engineering/gh-env-hygiene/SKILL.md"
-    },
-    {
-      "seq": 1615,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "nextjs-static-site",
-      "repo": "alesima/skills",
-      "category": "web-development",
-      "url": "https://github.com/alesima/skills/blob/07f4cc1d59219d4182c3b957c385b91cc173ccff/skills/engineering/nextjs-static-site/SKILL.md"
-    },
-    {
-      "seq": 1616,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "performance-basics",
-      "repo": "alesima/skills",
-      "category": "web-development",
-      "url": "https://github.com/alesima/skills/blob/07f4cc1d59219d4182c3b957c385b91cc173ccff/skills/engineering/performance-basics/SKILL.md"
-    },
-    {
-      "seq": 1617,
-      "kind": "project",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "jasoncoool-g/antigravity-workflow-dock",
-      "repo": "jasoncoool-g/antigravity-workflow-dock",
-      "category": "workflow-automation",
-      "url": "https://github.com/jasoncoool-g/antigravity-workflow-dock"
-    },
-    {
-      "seq": 1618,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "quick-btw",
-      "repo": "jasoncoool-g/antigravity-workflow-dock",
-      "category": "workflow-automation",
-      "url": "https://github.com/jasoncoool-g/antigravity-workflow-dock/blob/9e7bf44fdcd2b3e437f5d6b82502e369d52afc51/skills/quick-btw/SKILL.md"
-    },
-    {
-      "seq": 1619,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "workflow-dock",
-      "repo": "jasoncoool-g/antigravity-workflow-dock",
-      "category": "workflow-automation",
-      "url": "https://github.com/jasoncoool-g/antigravity-workflow-dock/blob/9e7bf44fdcd2b3e437f5d6b82502e369d52afc51/skills/workflow-dock/SKILL.md"
-    },
-    {
-      "seq": 1620,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "ssrs-estate",
-      "repo": "amarmanthena/ssrs-rdl-mapper",
-      "category": "database",
-      "url": "https://github.com/amarmanthena/ssrs-rdl-mapper/blob/aadc5e0ff4cbf532ade06320a62a24e158508e47/skills/ssrs-estate/SKILL.md"
-    },
-    {
-      "seq": 1621,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "ssrs-mcp",
-      "repo": "amarmanthena/ssrs-rdl-mapper",
-      "category": "ai-research",
-      "url": "https://github.com/amarmanthena/ssrs-rdl-mapper/blob/aadc5e0ff4cbf532ade06320a62a24e158508e47/skills/ssrs-mcp/SKILL.md"
-    },
-    {
-      "seq": 1622,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "ssrs-perf-trace",
-      "repo": "amarmanthena/ssrs-rdl-mapper",
-      "category": "document-processing",
-      "url": "https://github.com/amarmanthena/ssrs-rdl-mapper/blob/aadc5e0ff4cbf532ade06320a62a24e158508e47/skills/ssrs-perf-trace/SKILL.md"
-    },
-    {
-      "seq": 1623,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "ssrs-pr-review",
-      "repo": "amarmanthena/ssrs-rdl-mapper",
-      "category": "security",
-      "url": "https://github.com/amarmanthena/ssrs-rdl-mapper/blob/aadc5e0ff4cbf532ade06320a62a24e158508e47/skills/ssrs-pr-review/SKILL.md"
-    },
-    {
-      "seq": 1624,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "ssrs-report-mapper",
-      "repo": "amarmanthena/ssrs-rdl-mapper",
-      "category": "database",
-      "url": "https://github.com/amarmanthena/ssrs-rdl-mapper/blob/aadc5e0ff4cbf532ade06320a62a24e158508e47/skills/ssrs-report-mapper/SKILL.md"
-    },
-    {
-      "seq": 1625,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "ssrs-security",
-      "repo": "amarmanthena/ssrs-rdl-mapper",
-      "category": "security",
-      "url": "https://github.com/amarmanthena/ssrs-rdl-mapper/blob/aadc5e0ff4cbf532ade06320a62a24e158508e47/skills/ssrs-security/SKILL.md"
-    },
-    {
-      "seq": 1626,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "ssrs-synthetic-estate",
-      "repo": "amarmanthena/ssrs-rdl-mapper",
-      "category": "business-marketing",
-      "url": "https://github.com/amarmanthena/ssrs-rdl-mapper/blob/aadc5e0ff4cbf532ade06320a62a24e158508e47/skills/ssrs-synthetic-estate/SKILL.md"
-    },
-    {
-      "seq": 1627,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "ssrs-to-bi",
-      "repo": "amarmanthena/ssrs-rdl-mapper",
-      "category": "database",
-      "url": "https://github.com/amarmanthena/ssrs-rdl-mapper/blob/aadc5e0ff4cbf532ade06320a62a24e158508e47/skills/ssrs-to-bi/SKILL.md"
-    },
-    {
-      "seq": 1628,
-      "kind": "skill",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "codeshield",
-      "repo": "ikramarshad/codeshield",
-      "category": "workflow-automation",
-      "url": "https://github.com/ikramarshad/codeshield/blob/f9d1da1e7943465722f5531c32997a072573de43/SKILL.md"
-    },
-    {
-      "seq": 1629,
-      "kind": "project",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "kylix31/ps5kit",
-      "repo": "kylix31/ps5kit",
-      "category": "workflow-automation",
-      "url": "https://github.com/kylix31/ps5kit"
-    },
-    {
-      "seq": 1630,
-      "kind": "project",
-      "date": "2026-12-28T08:36:32Z",
-      "name": "bikinmotion/bloodmotion",
-      "repo": "bikinmotion/bloodmotion",
-      "category": "web-development",
-      "url": "https://github.com/bikinmotion/bloodmotion"
-    },
     {
       "seq": 1631,
       "kind": "skill",
@@ -5422,27 +5269,180 @@
       "repo": "shiv-source/golang-skills",
       "category": "development",
       "url": "https://github.com/shiv-source/golang-skills/blob/de3e02f10d17135e42b6859670a0123046c674ba/skills/golang-pgx/SKILL.md"
+    },
+    {
+      "seq": 2214,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "image-video-inference-optimisation",
+      "repo": "latentwill/image-video-optimisation-skills",
+      "category": "video",
+      "url": "https://github.com/latentwill/image-video-optimisation-skills/blob/1b889fd5d7a7198f8342a188f36d90deae2d8e5a/image-video-inference-optimisation/SKILL.md"
+    },
+    {
+      "seq": 2215,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "image-video-training-optimisation",
+      "repo": "latentwill/image-video-optimisation-skills",
+      "category": "video",
+      "url": "https://github.com/latentwill/image-video-optimisation-skills/blob/1b889fd5d7a7198f8342a188f36d90deae2d8e5a/image-video-training-optimisation/SKILL.md"
+    },
+    {
+      "seq": 2216,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "mtx-2-0-updated",
+      "repo": "motixora/master-motion-graphics-video-skill",
+      "category": "creative-design",
+      "url": "https://github.com/motixora/master-motion-graphics-video-skill/blob/f96318bdfd7dcd75cdea69fc0b046a7afab25a50/SKILL.md"
+    },
+    {
+      "seq": 2217,
+      "kind": "project",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "hypelust/boostyourmac",
+      "repo": "hypelust/boostyourmac",
+      "category": "ai-research",
+      "url": "https://github.com/hypelust/boostyourmac"
+    },
+    {
+      "seq": 2218,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "boostyourmac",
+      "repo": "hypelust/boostyourmac",
+      "category": "web-data",
+      "url": "https://github.com/hypelust/boostyourmac/blob/90bb929c483edb08dacdc5250825aa4194cf4c34/boostyourmac/SKILL.md"
+    },
+    {
+      "seq": 2219,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "parallel-mobile-testing",
+      "repo": "taejunoh/parallel-mobile-testing",
+      "category": "workflow-automation",
+      "url": "https://github.com/taejunoh/parallel-mobile-testing/blob/a30cebc49de2d8ab607b68c664402a90273160c3/skills/parallel-mobile-testing/SKILL.md"
+    },
+    {
+      "seq": 2220,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "arak-instagram-curate",
+      "repo": "knhash/arak",
+      "category": "web-data",
+      "url": "https://github.com/knhash/arak/blob/fea50a9381b9d8d503899b23521489c2e937311c/SKILL.md"
+    },
+    {
+      "seq": 2221,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "animated-icons",
+      "repo": "lukedj78/dev-flow",
+      "category": "web-development",
+      "url": "https://github.com/lukedj78/dev-flow/blob/18e65f6e45939e0d88b3fb49e47e31d18cd5d8d8/animated-icons/SKILL.md"
+    },
+    {
+      "seq": 2222,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "app-security",
+      "repo": "lukedj78/dev-flow",
+      "category": "security",
+      "url": "https://github.com/lukedj78/dev-flow/blob/18e65f6e45939e0d88b3fb49e47e31d18cd5d8d8/app-security/SKILL.md"
+    },
+    {
+      "seq": 2223,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "babylon-3d",
+      "repo": "lukedj78/dev-flow",
+      "category": "web-development",
+      "url": "https://github.com/lukedj78/dev-flow/blob/18e65f6e45939e0d88b3fb49e47e31d18cd5d8d8/babylon-3d/SKILL.md"
+    },
+    {
+      "seq": 2224,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "ci-speed",
+      "repo": "lukedj78/dev-flow",
+      "category": "workflow-automation",
+      "url": "https://github.com/lukedj78/dev-flow/blob/18e65f6e45939e0d88b3fb49e47e31d18cd5d8d8/ci-speed/SKILL.md"
+    },
+    {
+      "seq": 2225,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "compliance-audit",
+      "repo": "lukedj78/dev-flow",
+      "category": "security",
+      "url": "https://github.com/lukedj78/dev-flow/blob/18e65f6e45939e0d88b3fb49e47e31d18cd5d8d8/compliance-audit/SKILL.md"
+    },
+    {
+      "seq": 2226,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "setup-brighttimer",
+      "repo": "not-cr4ck3d/bright-timer",
+      "category": "workflow-automation",
+      "url": "https://github.com/not-cr4ck3d/bright-timer/blob/1c6d2ae09c72ed1638453cc6c4d9bc8a438bbbc4/skills/setup-brighttimer/SKILL.md"
+    },
+    {
+      "seq": 2227,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "explainer-video",
+      "repo": "benjylimmy/onword",
+      "category": "video",
+      "url": "https://github.com/benjylimmy/onword/blob/67569ca57d0b162faaf8777adc52281ce200d7d4/skills/explainer-video/SKILL.md"
+    },
+    {
+      "seq": 2228,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "onword",
+      "repo": "benjylimmy/onword",
+      "category": "video",
+      "url": "https://github.com/benjylimmy/onword/blob/67569ca57d0b162faaf8777adc52281ce200d7d4/skills/onword/SKILL.md"
+    },
+    {
+      "seq": 2229,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "teach",
+      "repo": "benjylimmy/onword",
+      "category": "creative-design",
+      "url": "https://github.com/benjylimmy/onword/blob/67569ca57d0b162faaf8777adc52281ce200d7d4/skills/teach/SKILL.md"
+    },
+    {
+      "seq": 2230,
+      "kind": "skill",
+      "date": "2026-12-31T12:37:34Z",
+      "name": "enterprise-review",
+      "repo": "svarness/svarness",
+      "category": "security",
+      "url": "https://github.com/svarness/svarness/blob/2e399d7668a9ed374a70e6814c324a5f16e3b532/.agents/skills/enterprise-review/SKILL.md"
     }
   ],
   "status": {
-    "checked": "2026-12-31T06:37:17Z",
+    "checked": "2026-12-31T12:37:34Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
-        "items": 16,
-        "repos": 16,
+        "items": 11,
+        "repos": 11,
         "partial": 0
       },
       "GitHub Search": {
         "state": "ok",
         "items": 80,
-        "repos": 77,
+        "repos": 74,
         "partial": 0
       },
       "Hacker News": {
         "state": "ok",
         "items": 64,
-        "repos": 27,
+        "repos": 28,
         "partial": 0
       },
       "Product Hunt": {
@@ -5465,15 +5465,17 @@
     },
     "examined": 64,
     "errors": {
-      "levybytes/ai-skill-adobe-products": "tree truncated",
-      "spoonsk/promptreceipts": "HTTP 301",
-      "parvez/macwho": "ValueError"
+      "sosusesa-bri/task-tracker---muse-ai---ai-agent": "HTTP 404",
+      "heka-vault/skills": "HTTP 404",
+      "orgs/henlang": "HTTP 404",
+      "hackoilll000/kineta-deterministic-ai-native-motion-engine-": "HTTP 301",
+      "dimslaev/skill-index": "HTTP 301"
     },
-    "skipped": 28,
-    "filtered": 13,
-    "pending": 1173,
-    "new": 38
+    "skipped": 23,
+    "filtered": 15,
+    "pending": 1215,
+    "new": 17
   },
-  "total_projects": 246,
-  "total_skills": 2726
+  "total_projects": 247,
+  "total_skills": 2742
 }
