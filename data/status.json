@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-31T23:40:48Z",
+  "checked": "2027-01-01T03:00:22Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 78,
+      "repos": 80,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
       "items": 66,
-      "repos": 26,
+      "repos": 24,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,13 +39,10 @@
   },
   "examined": 64,
   "errors": {
-    "thraetaona/rudolph-1976-lean": "ValueError",
-    "luanalouisesebastiana-cpu/pense-antes-de-agir": "HTTP 404",
-    "orlyprofili/openbuild-ontario": "HTTP 301",
-    "just1diaxx/music-lyrics-videos-skill": "ValueError"
+    "15249287611/seedance-video-skill": "HTTP 301"
   },
   "skipped": 32,
-  "filtered": 19,
-  "pending": 1300,
-  "new": 17
+  "filtered": 15,
+  "pending": 1327,
+  "new": 43
 }
