@@ -1,22 +1,22 @@
 {
-  "checked": "2027-01-01T07:05:04Z",
+  "checked": "2027-01-01T13:03:50Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
-      "items": 11,
-      "repos": 11,
+      "items": 15,
+      "repos": 15,
       "partial": 0
     },
     "GitHub Search": {
       "state": "ok",
-      "items": 80,
-      "repos": 77,
+      "items": 79,
+      "repos": 76,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 65,
-      "repos": 24,
+      "items": 63,
+      "repos": 28,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,11 +39,18 @@
   },
   "examined": 64,
   "errors": {
-    "motixora/mtx-studio-2.0": "HTTP 301",
-    "1-dcjiang/reuse-before-build": "HTTP 404"
+    "apute098/muse-control": "HTTP 301",
+    "dioksidde/wb-ozon-seller-analyst": "HTTP 404",
+    "dioksidde/ozon-wildberries-skills": "HTTP 404",
+    "proladon/formdock": "HTTP 404",
+    "nhavantuonglai/marketing-skill": "HTTP 301",
+    "andreadesossi/claude-skills": "HTTP 301",
+    "mavec-ai/dinoe": "HTTP 404",
+    "shuting52/wangye": "HTTP 404",
+    "tjcfyf/tmp-muse-native-05975": "HTTP 404"
   },
-  "skipped": 27,
-  "filtered": 15,
-  "pending": 1353,
-  "new": 14
+  "skipped": 11,
+  "filtered": 23,
+  "pending": 1380,
+  "new": 29
 }
