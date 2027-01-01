@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T20:58:15Z",
+  "checked": "2027-01-01T23:48:03Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 76,
+      "repos": 78,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
       "items": 65,
-      "repos": 25,
+      "repos": 28,
       "partial": 0
     },
     "Product Hunt": {
@@ -38,9 +38,18 @@
     }
   },
   "examined": 64,
-  "errors": {},
+  "errors": {
+    "adamchraniuk/parcel-analysis": "HTTP 404",
+    "cynkai/dachshot": "HTTP 404",
+    "shiroqwq/shiroqwq": "HTTP 301",
+    "sh1vvy/companion": "HTTP 301",
+    "shadcn/ui": "HTTP 301",
+    "sentry/dev": "HTTP 404",
+    "jaiminbrahmbhatt/muse-custom-connectors": "ValueError",
+    "sickn33/agentic-awesome-skills": "tree truncated"
+  },
   "skipped": 40,
-  "filtered": 12,
-  "pending": 1414,
-  "new": 33
+  "filtered": 30,
+  "pending": 1434,
+  "new": 44
 }
