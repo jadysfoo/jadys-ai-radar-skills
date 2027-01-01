@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T03:00:22Z",
+  "checked": "2027-01-01T07:05:04Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,12 +10,12 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 80,
+      "repos": 77,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 66,
+      "items": 65,
       "repos": 24,
       "partial": 0
     },
@@ -39,10 +39,11 @@
   },
   "examined": 64,
   "errors": {
-    "15249287611/seedance-video-skill": "HTTP 301"
+    "motixora/mtx-studio-2.0": "HTTP 301",
+    "1-dcjiang/reuse-before-build": "HTTP 404"
   },
-  "skipped": 32,
+  "skipped": 27,
   "filtered": 15,
-  "pending": 1327,
-  "new": 43
+  "pending": 1353,
+  "new": 14
 }

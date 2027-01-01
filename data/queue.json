@@ -4,7 +4,7 @@
       "GitHub Trending",
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T17:21:19Z",
     "rev": "6ee57c6a2942d0ab868b022229f5a20c306e9f9a",
     "offset": 0,
@@ -30,7 +30,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T07:17:20Z",
     "rev": "f58cf8a2efce7e17020659d6d2b876f7eafcb878",
     "offset": 0,
@@ -82,7 +82,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T17:21:19Z",
     "rev": "e461e8e92fc8b90d1952259f52b0351045ee6594",
     "offset": 0,
@@ -122,7 +122,7 @@
       "Skills.sh",
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-30T06:41:01Z",
     "rev": "59a5df5968d3c7e91f8a7df9f14c2500d0c26501",
     "offset": 16,
@@ -162,7 +162,7 @@
       "Skills.sh",
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-30T23:42:23Z",
     "rev": "c00d7366b32ef2322bdf338c32962d7599c189d9",
     "offset": 16,
@@ -202,7 +202,7 @@
       "Skills.sh",
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T07:17:20Z",
     "rev": null,
     "offset": 0,
@@ -216,7 +216,7 @@
       "GitHub Trending",
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T17:21:19Z",
     "rev": "a085bd51cbeffbe3ec7130cc1163249daaa2c184",
     "offset": 0,
@@ -242,7 +242,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T07:17:20Z",
     "rev": null,
     "offset": 0,
@@ -281,7 +281,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T12:56:02Z",
     "rev": null,
     "offset": 0,
@@ -320,7 +320,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-28T22:35:13Z",
     "rev": "0d4ddd407ee765b60b432b58b725ee0a7094e19e",
     "offset": 0,
@@ -373,7 +373,7 @@
       "Skills.sh",
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T23:44:17Z",
     "rev": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
     "offset": 16,
@@ -396,24 +396,11 @@
     "had_error": false,
     "error": false
   },
-  "robmusial/mkfreebase": {
-    "sources": [
-      "Hacker News"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-29T12:56:02Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-24T17:31:54Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
   "juliusbrussee/caveman": {
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-30T06:41:01Z",
     "rev": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
     "offset": 8,
@@ -439,7 +426,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T17:21:19Z",
     "rev": null,
     "offset": 0,
@@ -478,7 +465,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T23:44:17Z",
     "rev": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
     "offset": 16,
@@ -504,7 +491,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T12:56:02Z",
     "rev": null,
     "offset": 0,
@@ -530,7 +517,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-30T06:41:01Z",
     "rev": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
     "offset": 16,
@@ -570,7 +557,7 @@
       "Skills.sh",
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T23:44:17Z",
     "rev": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a",
     "offset": 16,
@@ -609,7 +596,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T17:21:19Z",
     "rev": "2e495ae6e31ccd7cbca4433ef0a15b823653ca9a",
     "offset": 0,
@@ -636,7 +623,7 @@
       "Skills.sh",
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T17:21:19Z",
     "rev": "522986dabe61efd8bee711a6ffe30df679cf6195",
     "offset": 0,
@@ -662,7 +649,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-30T23:42:23Z",
     "rev": "5f2ade383126f871c904c69c166b07026709302a",
     "offset": 16,
@@ -675,7 +662,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T23:44:17Z",
     "rev": null,
     "offset": 0,
@@ -689,10 +676,10 @@
       "Skills.sh",
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": "52e78c716af775e50b80f72025413872aa0b09b5",
-    "offset": 8,
+    "offset": 16,
     "pushed": "2026-12-25T20:59:32Z",
     "done": false,
     "had_error": false,
@@ -715,7 +702,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T20:54:47Z",
     "rev": null,
     "offset": 0,
@@ -728,7 +715,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-28T22:35:13Z",
     "rev": null,
     "offset": 0,
@@ -741,7 +728,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T20:54:47Z",
     "rev": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
     "offset": 0,
@@ -754,7 +741,7 @@
     "sources": [
       "Skills.sh"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-28T22:35:13Z",
     "rev": null,
     "offset": 0,
@@ -997,50 +984,11 @@
     "had_error": false,
     "error": false
   },
-  "robzilla1738/blood-computer-use": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T02:53:38Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-23T05:43:25Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "pixilui/pixilui-icons": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T02:53:38Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T08:41:31Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
   "yup808080/makcha": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-25T15:04:25Z",
-    "checked": "2026-12-30T02:53:38Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "zi-exa/wa-muse-bridge": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
     "checked": "2026-12-30T02:53:38Z",
     "rev": null,
     "offset": 0,
@@ -1062,19 +1010,6 @@
     "had_error": false,
     "error": true
   },
-  "pinheirolabs/tappix-ai": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-28T22:35:13Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": true
-  },
   "kingaamir022-sketch/pc-agent": {
     "sources": [
       "GitHub Search"
@@ -1085,58 +1020,6 @@
     "offset": 0,
     "pushed": "",
     "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "metalsite/cupom-valido": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T02:53:38Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": true
-  },
-  "ez110kimo/muse-gadget-waveshare-lcd154": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T02:53:38Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "loriaaaaa/unihiker-m10-muse": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T06:41:01Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "lin-jyun/musecord": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T06:41:01Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T02:47:38Z",
-    "done": true,
     "had_error": null,
     "error": false
   },
@@ -1151,32 +1034,6 @@
     "pushed": "2026-12-30T06:36:11Z",
     "done": true,
     "had_error": false,
-    "error": false
-  },
-  "rainmeox/jessica-pet-muse": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T06:41:01Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "kirkendor43/orbit-ai-browser": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T06:41:01Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
     "error": false
   },
   "andibird/job-search-relay": {
@@ -1218,32 +1075,6 @@
     "had_error": false,
     "error": false
   },
-  "hack-ray/agent_wiki": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T16:43:11Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "alejandropd05/animation-master": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:03:02Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
   "leongaooo/intent-memory": {
     "sources": [
       "GitHub Search"
@@ -1255,32 +1086,6 @@
     "pushed": "2026-12-30T10:33:19Z",
     "done": true,
     "had_error": false,
-    "error": false
-  },
-  "dylanzhangzx/dknowc-legal-assistant": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "pardeeppatel/human-seo-publisher": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
     "error": false
   },
   "polystartup/dispand": {
@@ -1309,32 +1114,6 @@
     "had_error": false,
     "error": false
   },
-  "leo-good-staff/mac-ai-quota-widget": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": "f052c9cc43f70e8479f5d2aed3a8a99487ef1c15",
-    "offset": 0,
-    "pushed": "2026-12-27T04:25:13Z",
-    "done": null,
-    "had_error": false,
-    "error": true
-  },
-  "zephyrdeng/resume": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
   "goodstar-app/chinese-astrology-mcp": {
     "sources": [
       "GitHub Search"
@@ -1346,19 +1125,6 @@
     "pushed": "2026-12-30T03:03:55Z",
     "done": true,
     "had_error": false,
-    "error": false
-  },
-  "vibbit-ai/skills": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
     "error": false
   },
   "noahdgrant/nightshift": {
@@ -1374,285 +1140,12 @@
     "had_error": false,
     "error": false
   },
-  "bitq-m/awesome-antigravity-plugins": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "chandan-14r/antigravity-video-studio": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T12:07:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T14:17:44Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "vandrak/bayt-kanitli-re-reverse-engineering": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:00:22Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "vandrak/turkcelint": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:00:20Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "vandrak/turkce-tetik": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:00:18Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
   "xiangwujx/cangjie-index": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-26T10:11:35Z",
     "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "xiang9916/opencode-router": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "berkayceylan/ai-project-setup": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "fayehardin74-beep/creator-breakdown": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "klajnor/ares": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "weichenhao-huuc/wwtp-equipment-fault-skill": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "zehuiliangp-maker/dtc-calendar-excavator": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "bi2305200/phoi-do-nam": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "vinculums/vincs-app": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "adamsundana/geminify-skill": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-26T04:31:15Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "csd12380/ai-keyan-image-prompt-gen": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "antu58/engineering-test": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": "de8d6efb702d6191a4fe0cf81d62d814080a904f",
-    "offset": 0,
-    "pushed": "2026-12-28T05:20:51Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "dow4-mod-commons/mod-commons": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T17:05:09Z",
-    "rev": "690f9db635e09ed59908ae48000cfa8e9a59b58a",
-    "offset": 0,
-    "pushed": "2026-12-30T01:29:37Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "taffy-king/ai-motion-ppt-director": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": "40eebb580aa421721d4766ed1e1a9deb9c791799",
-    "offset": 0,
-    "pushed": "2026-12-29T08:31:35Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "yeochul-jeon/skill-lab": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "waaaaaaaowww/macro-brief-agent": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:07:12Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "mattbutlerengineering/herdr-config": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:03:56Z",
-    "checked": "2026-12-30T20:22:35Z",
     "rev": null,
     "offset": 0,
     "pushed": "",
@@ -1673,32 +1166,6 @@
     "had_error": false,
     "error": false
   },
-  "jiabirc6/gz": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "liudunyu666/muse-video-mcp": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
   "shane7538-boop/pdf-editor-tw": {
     "sources": [
       "GitHub Search"
@@ -1712,32 +1179,6 @@
     "had_error": false,
     "error": true
   },
-  "xuanxuan-muse/ai-tongchou-modified": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-26T18:39:18Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "xuanxuan-muse/ai-tongchou-original": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T02:45:19Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
   "hoangquan/house_studio": {
     "sources": [
       "GitHub Search"
@@ -1748,19 +1189,6 @@
     "offset": 0,
     "pushed": "",
     "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "kinghalo-dl/wake-muse": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T01:50:23Z",
-    "done": true,
     "had_error": null,
     "error": false
   },
@@ -1777,105 +1205,14 @@
     "had_error": null,
     "error": true
   },
-  "chen20004/agent-skills-cn": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-28T22:35:13Z",
-    "rev": "2d318e414195a380c64dc35b3717baf3c0511613",
-    "offset": 0,
-    "pushed": "2026-12-25T03:11:54Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "alanzee/bilingual-paper-diff": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": "48a01870de0e63d7683e020edb2ede5af8a5e640",
-    "offset": 0,
-    "pushed": "2026-12-27T14:24:22Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "counterfactual5/crypto-research": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T08:50:50Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "beehexacorp/wp2cf": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": "e36a61b57ca7b04e873b1db5eee3c6a7acafbe6d",
-    "offset": 0,
-    "pushed": "2026-12-30T14:52:48Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "vandrak/oturum-devir-agent-handoff": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:11:37Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "pingfbianpao-cyber/yun-agent-skill": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T20:22:35Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-26T00:34:38Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "yang-baibai/ask-gemini-skill": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-27T15:46:19Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
   "knifelfstudio/knifelfskill": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": "7201a4b9279e8fcc5d9869306091c045465ab5a9",
-    "offset": 8,
+    "offset": 16,
     "pushed": "2026-12-26T03:28:45Z",
     "done": false,
     "had_error": false,
@@ -1892,71 +1229,6 @@
     "pushed": "2026-12-26T19:33:02Z",
     "done": false,
     "had_error": false,
-    "error": false
-  },
-  "nageshnaik92/exhibit": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T07:01:22Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "zenstory-ai/drama-skills": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": "590755059d9d0d32c05a06effdabe6a25adc5869",
-    "offset": 0,
-    "pushed": "2026-12-27T04:06:26Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "ambujone/promptjit": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": "acbd8bf163b1b061a62761d153b4f6ab416c7d05",
-    "offset": 0,
-    "pushed": "2026-12-28T05:13:33Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "antelopejs/dms-assistant": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": "dc9bdb8f780b4d64532539799796994fcab97bfe",
-    "offset": 0,
-    "pushed": "2026-12-27T17:03:12Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "wizstar-ai/d2c": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:58:17Z",
-    "done": true,
-    "had_error": null,
     "error": false
   },
   "nexu-io/open-design": {
@@ -1985,19 +1257,6 @@
     "had_error": false,
     "error": false
   },
-  "guaikei/douyin-agriculture": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
   "mechubsec/fwskillsshare": {
     "sources": [
       "GitHub Search"
@@ -2009,188 +1268,6 @@
     "pushed": "2026-12-27T23:15:40Z",
     "done": false,
     "had_error": false,
-    "error": false
-  },
-  "nhtanvir/awesome-claude-skills": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": "f1fafea49c68929827c54c324c7bec5edee95dca",
-    "offset": 0,
-    "pushed": "2026-12-28T15:26:18Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "changhe577-svg/paper-os": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-27T14:56:05Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "qhdhao13/fengniao-photography": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": "a3143d39d3b27b524caea26952eb8fddfc85cf00",
-    "offset": 0,
-    "pushed": "2026-12-30T08:53:22Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "zhangleo-1983/annual-review-coach": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-30T23:42:23Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "26500-r/logo-studio": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "matt-1021/workbuddy-skills": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:11:40Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "leoparddetonate/lgshiw": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": true
-  },
-  "0xnicholasy/agentize-people-skills": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "d333ko23/hoproyale": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:11:22Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "jameswhomer/videospec": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": "e0d75620701c08760c9015b4e7cd1e2002d43d6e",
-    "offset": 0,
-    "pushed": "2026-12-28T07:44:34Z",
-    "done": true,
-    "had_error": false,
-    "error": false
-  },
-  "anhhoangdeptrai/intern-vam-t5": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "daguilarc/traceable-work": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "2026-12-25T03:47:27Z",
-    "done": true,
-    "had_error": null,
-    "error": false
-  },
-  "lukmanaviccena/skills-threejs-story-short": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
-    "error": false
-  },
-  "joaosantoz/herdr-bots": {
-    "sources": [
-      "GitHub Search"
-    ],
-    "seen": "2026-12-25T03:11:57Z",
-    "checked": "2026-12-31T02:54:56Z",
-    "rev": null,
-    "offset": 0,
-    "pushed": "",
-    "done": null,
-    "had_error": null,
     "error": false
   },
   "robosled/robosled": {
@@ -3603,12 +2680,12 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:32:09Z",
-    "checked": "2026-12-28T08:36:32Z",
-    "rev": null,
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "874845e45b2994633aa32a4c98d75884513a826d",
     "offset": 0,
-    "pushed": "2026-12-25T07:29:40Z",
+    "pushed": "2026-12-28T15:40:58Z",
     "done": true,
-    "had_error": null,
+    "had_error": false,
     "error": false
   },
   "yuphyy/yuphy-ide": {
@@ -3616,10 +2693,10 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:33:52Z",
-    "checked": "2026-12-28T08:36:32Z",
-    "rev": "534cbad405702b87bccdb7f40a4b491c133cb57e",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "ba4006cf393486df8ac036063bda2ce41307abd2",
     "offset": 0,
-    "pushed": "2026-12-28T08:32:25Z",
+    "pushed": "2027-01-01T07:01:08Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -3629,7 +2706,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:33:52Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "",
@@ -3642,7 +2719,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:33:52Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "",
@@ -3655,7 +2732,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:33:52Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "",
@@ -3668,7 +2745,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:33:52Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "2026-12-25T08:07:03Z",
@@ -3681,10 +2758,10 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:33:52Z",
-    "checked": "2026-12-28T08:36:32Z",
-    "rev": "f64a66324b1f2e973e4d9208271380281bde23ac",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "74a800e35636d9850bd80842a3259d123721eb14",
     "offset": 0,
-    "pushed": "2026-12-27T17:56:09Z",
+    "pushed": "2026-12-30T18:38:43Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -3707,12 +2784,12 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:32:09Z",
-    "checked": "2026-12-28T08:36:32Z",
-    "rev": "3efb8dc21fad75c5b3916a404a7664bbbbdd6f17",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
     "offset": 0,
     "pushed": "2026-12-26T09:45:31Z",
     "done": true,
-    "had_error": false,
+    "had_error": null,
     "error": false
   },
   "olsondy/tech-article-writing": {
@@ -3720,7 +2797,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:32:09Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "2026-12-25T09:59:59Z",
@@ -3733,7 +2810,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:32:09Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "",
@@ -3746,12 +2823,12 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:32:09Z",
-    "checked": "2026-12-28T08:36:32Z",
-    "rev": null,
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "08d2c63126f3d3ecbb4f94a48a3c3f7e9481dc40",
     "offset": 0,
-    "pushed": "2026-12-25T07:58:54Z",
+    "pushed": "2026-12-31T10:14:56Z",
     "done": true,
-    "had_error": null,
+    "had_error": false,
     "error": false
   },
   "renorenoworks-stack/pak-kerjono": {
@@ -3759,7 +2836,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:32:09Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "",
@@ -3772,12 +2849,12 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:32:09Z",
-    "checked": "2026-12-28T08:36:32Z",
-    "rev": "e08924095f1cf6cfc8d4a43b7868eff0ec94dcbb",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
     "offset": 0,
     "pushed": "2026-12-26T07:33:31Z",
     "done": true,
-    "had_error": false,
+    "had_error": null,
     "error": false
   },
   "chae888/xiaoxiao-replica": {
@@ -3785,7 +2862,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-25T07:32:09Z",
-    "checked": "2026-12-28T08:36:32Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "",
@@ -4252,7 +3329,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-28T11:42:55Z",
     "rev": "6b4e565a14712af701d94acd13cdbbeb1633d14a",
     "offset": 0,
@@ -9101,7 +8178,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2027-01-01T03:00:22Z",
     "rev": null,
     "offset": 0,
@@ -9115,10 +8192,10 @@
       "GitHub Search"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "fd4259aee2115d72769809af06dd5909b139ddca",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "e151186c4e87e8cf657ff66e1e83bc44921d92ea",
     "offset": 0,
-    "pushed": "2026-12-26T17:40:50Z",
+    "pushed": "2026-12-31T10:30:11Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9128,12 +8205,12 @@
       "Hacker News"
     ],
     "seen": "2026-12-26T21:57:19Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "8b286dbea1eafb038fe3383094172d146a92fba0",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
     "offset": 0,
     "pushed": "2026-12-26T00:00:41Z",
     "done": true,
-    "had_error": false,
+    "had_error": null,
     "error": false
   },
   "agegr/pi-web": {
@@ -9141,10 +8218,10 @@
       "GitHub Trending"
     ],
     "seen": "2026-12-28T08:36:32Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "5e5d582f24409adcbe4f81cdb22e485f3bc66696",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "59d9222bb6ead39118644c7526db19e7ddfe527b",
     "offset": 0,
-    "pushed": "2026-12-27T15:44:28Z",
+    "pushed": "2027-01-01T06:00:48Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9154,12 +8231,12 @@
       "GitHub Search"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "ea48275176f56c127527bb24c74e7a872bff167c",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
     "offset": 0,
     "pushed": "2026-12-26T17:42:56Z",
     "done": true,
-    "had_error": false,
+    "had_error": null,
     "error": false
   },
   "kanutocd/pipelane-tools": {
@@ -9167,10 +8244,10 @@
       "Hacker News"
     ],
     "seen": "2026-12-26T21:57:19Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "3b08c3c60ffff82220e267ba89072b75baaa656d",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "2b8474ac659d171f2d809a87a8be026d20632a48",
     "offset": 0,
-    "pushed": "2026-12-28T01:14:19Z",
+    "pushed": "2026-12-29T14:11:34Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9180,10 +8257,10 @@
       "Hacker News"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "098b63439f09c3a459ddc38ff2d1d63f276051f3",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "cf656ca7a8fdfee23a0bd7016d7977588ca31a71",
     "offset": 0,
-    "pushed": "2026-12-25T23:51:48Z",
+    "pushed": "2026-12-28T17:34:17Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9193,10 +8270,10 @@
       "GitHub Search"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": "253888da9f393c2a3fd46a4784c0f22332d4e7fc",
     "offset": 0,
-    "pushed": "2026-12-26T17:39:59Z",
+    "pushed": "2026-12-29T10:12:11Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9206,10 +8283,10 @@
       "Hacker News"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "723e76996ce8862948b33f9c70c031c024a44de1",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "d65315df7190bbc5e5e70a39f1e2c4cd263ae884",
     "offset": 0,
-    "pushed": "2026-12-27T01:39:37Z",
+    "pushed": "2026-12-31T16:50:09Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9219,23 +8296,23 @@
       "GitHub Search"
     ],
     "seen": "2026-12-29T12:56:02Z",
-    "checked": "2026-12-28T01:16:15Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": "aaa4d4f051cce71b0a94f4e42088a1a616494c37",
     "offset": 0,
     "pushed": "2026-12-27T06:11:00Z",
-    "done": true,
+    "done": null,
     "had_error": false,
-    "error": false
+    "error": true
   },
   "sharabash/varvite": {
     "sources": [
       "Hacker News"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "fc8b1e9204511310ed610be179bee4f6de1fa8d2",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "60c2e7b5172f624eb1abc2230e9a412194e3a9d2",
     "offset": 0,
-    "pushed": "2026-12-27T15:55:35Z",
+    "pushed": "2026-12-30T09:52:54Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9245,9 +8322,9 @@
       "GitHub Search"
     ],
     "seen": "2026-12-27T05:54:11Z",
-    "checked": "2026-12-28T01:16:15Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": "22c1b77f66609ef53afe02acf5b0fd12ebfcc7fe",
-    "offset": 8,
+    "offset": 16,
     "pushed": "2026-12-28T01:15:47Z",
     "done": false,
     "had_error": false,
@@ -9258,10 +8335,10 @@
       "Hacker News"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "c6ae0ca11d1675353d9399352a19f9d4f7433f6f",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "8a2222bd8f52c3b423ecce415f7bf4ad7679ffac",
     "offset": 0,
-    "pushed": "2026-12-27T20:15:19Z",
+    "pushed": "2026-12-28T10:46:52Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9271,10 +8348,10 @@
       "Hacker News"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "2472d5601d793b690bd1175bce2e34ebded70893",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "2408744171451e6cf2cbe0fdc2e9538f4c84bfba",
     "offset": 0,
-    "pushed": "2026-12-27T19:26:11Z",
+    "pushed": "2026-12-31T14:40:54Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9284,10 +8361,10 @@
       "GitHub Search"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "4a76d5f7807084ec0cedab492a3543ee4b2c974f",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "f35fd9f9ba108b08f6bab684318b6d1b24b3436a",
     "offset": 0,
-    "pushed": "2026-12-27T06:32:15Z",
+    "pushed": "2026-12-30T21:04:47Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9297,10 +8374,10 @@
       "Hacker News"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
-    "rev": "d75f09787db0bb483056cd8b722705eabfc31574",
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "542a28bc49f919c3e62c7c5114f743921ddc6ab4",
     "offset": 0,
-    "pushed": "2026-12-27T18:25:00Z",
+    "pushed": "2026-12-28T17:58:27Z",
     "done": true,
     "had_error": false,
     "error": false
@@ -9310,7 +8387,7 @@
       "GitHub Search"
     ],
     "seen": "2026-12-26T17:42:52Z",
-    "checked": "2026-12-28T01:16:15Z",
+    "checked": "2027-01-01T07:05:04Z",
     "rev": null,
     "offset": 0,
     "pushed": "",
@@ -12729,7 +11806,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2026-12-31T20:39:05Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": "2026-12-29T20:54:47Z",
     "rev": "fff96e84fb35e1317ff4c79f71dbde3bff0af534",
     "offset": 0,
@@ -18893,224 +17970,416 @@
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "3784c51df73585151bedcbd311a96d957b8cf7da",
+    "offset": 0,
+    "pushed": "2026-12-31T04:49:04Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "withrahulraj/product-seo-optimise-": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": false
   },
   "fentonmartin/open-accounting-block": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "cd353b1a421b19eeab1ab7933ad4912da9945cfb",
+    "offset": 0,
+    "pushed": "2026-12-30T05:25:21Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "phucnt-bazone-vietnam/bpmn-process-modeler": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": false
   },
   "arunay800-boop/check-my-code": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "68604230c7357724c5588cb33b56ddefa557a2c9",
+    "offset": 0,
+    "pushed": "2027-01-01T05:31:18Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "thecalebthornton/software-factory": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": false
   },
   "armanahmed3/skill-package-scanner": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "24d8792d1cdd024dac52084bb351c6df08059a68",
+    "offset": 0,
+    "pushed": "2026-12-29T04:18:11Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "jiangzeshuo/ai-memory-sync-skill": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "6a6f783a4f180b9250c40d1b54d5c6c6e84a6f6f",
+    "offset": 0,
+    "pushed": "2026-12-29T04:33:54Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "hilbras/omnicode": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "4e1a422933d3365d36c86275c72289511e4bce04",
+    "offset": 0,
+    "pushed": "2027-01-01T03:52:26Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "skyness0208/layered-simworld": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "f2a947f02ae9bb8794cc47be97559f75435ef8a2",
+    "offset": 0,
+    "pushed": "2026-12-30T07:35:08Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "starl3xx/ethical-genealogy-agent-kit": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-31T23:40:48Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "150541db2f98b2d1da88a26af43664c13c1370d1",
+    "offset": 0,
+    "pushed": "2026-12-31T22:31:57Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "alanwpy/obsidian-agent-mesh": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T23:44:17Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "86125be88b8d490e48cff7adbc90a4323b9c7c83",
+    "offset": 0,
+    "pushed": "2026-12-30T03:18:10Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "samuelebassoli/hermes-blood-plugins": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-30T23:42:23Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "cde5e194607e2ceff2cf40eb393f4bd3904a43fc",
+    "offset": 0,
+    "pushed": "2026-12-28T20:16:50Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "itiscuthnotcup/bloodbag": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-31T06:37:17Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "a94b6073842d018708a1effd43782897b71ea953",
+    "offset": 0,
+    "pushed": "2026-12-29T01:02:36Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "taichiia/ffr-mcp": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T12:56:02Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "7ebaa59fd6727d9c670a4db47af346ae11e1b8ef",
+    "offset": 0,
+    "pushed": "2026-12-31T15:47:47Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "rl-mind/librsi": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-31T23:40:48Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "ff41cb1d9ea8f85831fbeebcd6a3214163f976e3",
+    "offset": 0,
+    "pushed": "2026-12-29T05:05:55Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "yanstd888/awesome-blood-agents": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T07:17:20Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "60d8292daa11b32060f3530f8df888780bb2949c",
+    "offset": 0,
+    "pushed": "2026-12-29T10:09:10Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "theorcdev/orc-blood": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T07:17:20Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "2d86ae292deafc0991ae6732c1bdc34f3b495525",
+    "offset": 0,
+    "pushed": "2027-01-01T06:52:22Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "jacksonjp0311-gif/photonic-apex": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T12:56:02Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "84938a001a5c517fd6adcc78c0ed96cbd70e9917",
+    "offset": 0,
+    "pushed": "2026-12-29T09:06:29Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "eraybasar/makeathing": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "5f6c882fc3ea22acd9ada9be7ddce86ba077642f",
+    "offset": 0,
+    "pushed": "2026-12-31T15:59:31Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "kane318/museknock": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": false
   },
   "hetun925/muse2api": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T07:17:20Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "f98ce9f3211573e64b01a4bea774d79e58224d3b",
+    "offset": 0,
+    "pushed": "2027-01-01T00:28:50Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "night-k/agent-manager": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T07:17:20Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": false
   },
   "aswwabop/magpie-muse-video-pool": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": false
   },
   "f1dg3txd/snowball-street": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-31T02:54:56Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "923a660459b4db0070145ea915426f87b0304c19",
+    "offset": 0,
+    "pushed": "2027-01-01T06:38:14Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "motixora/mtx-studio-2.0": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": true
   },
   "mohamed207m/lofy-ai-server": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": false
   },
   "sparkainlp-x/holographic-data-bubbles-gates": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "9e8b49f9f200300155821471927812fc4b0e8953",
+    "offset": 0,
+    "pushed": "2026-12-29T04:39:11Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "aiconvg/muse-invite-code": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-30T02:53:38Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": null,
+    "offset": 0,
+    "pushed": "",
+    "done": null,
+    "had_error": null,
+    "error": false
   },
   "paipiange2/musecode": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T23:44:17Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "5a50da1e16171b0b5024299e412a57c756f07573",
+    "offset": 0,
+    "pushed": "2027-01-01T06:26:16Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "angelamuy/akun-muse": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T07:17:20Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "026297aaf1ed3ae528d5dc6a2e82841951048136",
+    "offset": 0,
+    "pushed": "2026-12-29T11:18:50Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "randizoler/poruch": {
     "sources": [
       "GitHub Search"
     ],
     "seen": "2026-12-29T04:19:44Z",
-    "checked": ""
+    "checked": "2027-01-01T07:05:04Z",
+    "rev": "1d0adf5a6c67d38b1eddae494b0b9e544595c0a2",
+    "offset": 0,
+    "pushed": "2026-12-29T03:19:04Z",
+    "done": true,
+    "had_error": false,
+    "error": false
   },
   "apute098/muse-control": {
     "sources": [
@@ -19537,7 +18806,7 @@
       "GitHub Trending",
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "jbp201/lingyuan": {
@@ -19895,7 +19164,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "zamarrowski/botijo": {
@@ -20413,21 +19682,21 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "frankchu91/elemental-agent-skills": {
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "elsyegvirre/claw-shield": {
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "ohernandezdev/pdfblood": {
@@ -20861,7 +20130,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "0xspotonchain/deco-bnb-privacy-starter": {
@@ -21995,7 +21264,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2026-12-31T23:40:48Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "mrjeffagency/muse-ai-acode": {
@@ -22121,7 +21390,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "streaik/streaik-tools": {
@@ -22156,7 +21425,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "signal-vector/formblatt": {
@@ -22485,14 +21754,14 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "vibheksoni/skydive-sdk": {
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "hossein-bozorg-zadeh/telegram-muse-bridge": {
@@ -22583,7 +21852,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2026-12-30T17:05:09Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "arsh-infinity/pythagorean-circle": {
@@ -23332,14 +22601,14 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "xraymemory/shrooms.md": {
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "gyjaifr/common_tools_social_network": {
@@ -23696,7 +22965,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "wcy20260018-collab/muse-invite": {
@@ -24025,7 +23294,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "roadgnar/openstreet3d": {
@@ -24445,7 +23714,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "maixuandan/muse-for-fedora-kde-44": {
@@ -24550,7 +23819,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "lilmgenius/show-me-the-env": {
@@ -24578,7 +23847,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "forrestsweet/shipskeptic": {
@@ -24620,7 +23889,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "kushwahavars01-a11y/master-animation-studio": {
@@ -24641,7 +23910,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "leoandjellyfish/agent-skills": {
@@ -24676,7 +23945,7 @@
     "sources": [
       "GitHub Trending"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "dipanshu18/task-loop": {
@@ -24768,7 +24037,7 @@
       "Hacker News",
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "mihailomilenkovic/communication-skills": {
@@ -24901,7 +24170,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "emonkhanjisan6-web/jisan-prime-hub": {
@@ -24943,7 +24212,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2026-12-31T12:37:34Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "xykadicloud/gadget-verify": {
@@ -25034,7 +24303,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "annorisfdez/axiom": {
@@ -25377,7 +24646,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "munhrar/orion-navegador": {
@@ -25426,7 +24695,7 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2026-12-31T20:39:05Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "pvwvuow/muse-bridge": {
@@ -25510,7 +24779,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "danhee1012/open-loops": {
@@ -25545,14 +24814,14 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "davidmanzi-093/gnirehtet": {
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "relnx/agent-kit": {
@@ -25566,7 +24835,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "leostera/spock": {
@@ -25580,7 +24849,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "williamslml/agentic-project-standard": {
@@ -25874,7 +25143,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "davila7/claude-code-templates": {
@@ -25916,7 +25185,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "hermes-labs-ai/supersearch": {
@@ -25930,7 +25199,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "kazkozdev/coding-agent-skills": {
@@ -26224,7 +25493,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "sahinraj/ios-agent-playbook": {
@@ -26238,7 +25507,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "qpg93/analog-sanitize": {
@@ -26252,7 +25521,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "uze-sh/uze": {
@@ -26266,7 +25535,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "pateljackie316/agent-skills": {
@@ -26280,7 +25549,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "aikdna/kdna-work": {
@@ -26294,7 +25563,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "1837620622/vensim-system-dynamics-skill": {
@@ -26308,7 +25577,7 @@
     "sources": [
       "Hacker News"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "zukunftsholz/vintelligence": {
@@ -26483,21 +25752,21 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "paulo-amaral/t3-teamkit": {
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "heska99999-ai/liquidnotch": {
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "shobhit99/scmd": {
@@ -26546,14 +25815,14 @@
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "misteradotz/muse-multi-akun-linux": {
     "sources": [
       "GitHub Search"
     ],
-    "seen": "2027-01-01T03:00:22Z",
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   },
   "jiangwei130215/hello-merlin": {
@@ -26603,6 +25872,426 @@
       "GitHub Search"
     ],
     "seen": "2027-01-01T03:00:22Z",
+    "checked": ""
+  },
+  "dongjinnam/dev-team-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "asimcreative/business-plan-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "xer0bit/200-iq": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "ducthinh2014123/apt-everywhere": {
+    "sources": [
+      "Hacker News"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "bladeacer/jh": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "cognocient-ai/ai-bill-to-focus": {
+    "sources": [
+      "Hacker News"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "qiuzhi27/ai-short-drama-studio": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "anshghone44-dotcom/delvy-demo": {
+    "sources": [
+      "Hacker News"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "zhouxing-ai/zhouxing-ppt-skill": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "wireos-dev/wireos": {
+    "sources": [
+      "Hacker News"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "asimcreative/small-business-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "adriantips/thunderos": {
+    "sources": [
+      "Hacker News"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "mitchazj/pure-css-chess": {
+    "sources": [
+      "Hacker News"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "xochrisco/protos-skill": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "erebusid/erebusid": {
+    "sources": [
+      "Hacker News"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "kajisho5/ffmpeg-skill": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "nk412/burn": {
+    "sources": [
+      "Hacker News"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "asimcreative/customer-support-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "asimcreative/customer-success-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "mrmarshalrf/doc_inject_detection": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "mthdos/sweep": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "daniel-shan-hello/score-to-stand": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "asimcreative/crm-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "nigelng/nng-kit": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "ottr-ai/alate": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "asimcreative/cold-outreach-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "klaflash/cabana": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "automationsquados/ai-lessons-and-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "tonihdjn/boring-documentation-skills": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "mh0pe/vesuvius-hunt-skill": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "malikgilang00-jpg/-jisoo-exe-render": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "ririnto/agentdesk": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "sandeshyaar/marketing-skills-antigravity": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "sandeshyaar/ai-job-search-antigravity": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "sandeshyaar/career-ops-antigravity": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "sandeshyaar/last30days-antigravity": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "sandeshyaar/i-have-adhd-antigravity": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "dreamthe2nd/antigravity-setup": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "sandeshyaar/taste-skill-antigravity": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "13278760361/demand-radar": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "huaisu17/baodating": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "sandeshyaar/craft-anything-antigravity": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "sandeshyaar/superpowers-antigravity": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "melonlee/neohub": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "project820/anthill": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "zwj4031/grubfm-original": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "zwj4031/grubfm-plus": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "whdgus1031-lgtm/museknock": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "carlos-lugo/muse-mascot": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "tripratama/muse-anime-production-skill": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "mdomarmakki/makkidesk-ai": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "operations-t/ai-coordinator": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "8382-jerry/ai-office-assets": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "ghingiskhan/agentlink": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "shehabzal/ai-chat-archiver": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "minishibakobo/picoruby-homekit-muse-example": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "arupkumarbanik/muse-ai-video-production": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "hato0714-coder/museknock": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "withrahulraj/gmc-misrepresentation-audit": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
+    "checked": ""
+  },
+  "nguyenhuuchanh/muse-cloud-theme": {
+    "sources": [
+      "GitHub Search"
+    ],
+    "seen": "2027-01-01T07:05:04Z",
     "checked": ""
   }
 }
