@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T11:41:27Z",
+  "checked": "2027-01-02T16:21:45Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -15,8 +15,8 @@
     },
     "Hacker News": {
       "state": "ok",
-      "items": 63,
-      "repos": 29,
+      "items": 64,
+      "repos": 25,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,10 +39,12 @@
   },
   "examined": 64,
   "errors": {
-    "umayl/isn": "HTTP 301"
+    "djrxserver-byte/ai-windows-desktop-pet": "HTTP 404",
+    "mfickry12/-muse-ai-multi-account": "HTTP 404",
+    "clickhouse/clickhouse": "tree truncated"
   },
-  "skipped": 33,
-  "filtered": 28,
-  "pending": 1518,
-  "new": 15
+  "skipped": 65,
+  "filtered": 19,
+  "pending": 1553,
+  "new": 49
 }
