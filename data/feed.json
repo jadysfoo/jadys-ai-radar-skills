@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "cursor": 2597,
-  "first_seq": 1998,
-  "checked": "2027-01-02T06:35:49Z",
+  "cursor": 2612,
+  "first_seq": 2013,
+  "checked": "2027-01-02T11:41:27Z",
   "labels": {
     "development": "软件开发",
     "ai-research": "AI 研究",
@@ -23,141 +23,6 @@
     "video": "视频制作"
   },
   "events": [
-    {
-      "seq": 1998,
-      "kind": "project",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "costacx/art-nouveau",
-      "repo": "costacx/art-nouveau",
-      "category": "creative-design",
-      "url": "https://github.com/costacx/art-nouveau"
-    },
-    {
-      "seq": 1999,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "art-nouveau",
-      "repo": "costacx/art-nouveau",
-      "category": "video",
-      "url": "https://github.com/costacx/art-nouveau/blob/27afc20e6b1dc08dc5bffa073d22c11f5d867bbf/skills/art-nouveau/SKILL.md"
-    },
-    {
-      "seq": 2000,
-      "kind": "project",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "yannabadie/agentrules-mcp-guard",
-      "repo": "yannabadie/agentrules-mcp-guard",
-      "category": "ai-research",
-      "url": "https://github.com/yannabadie/agentrules-mcp-guard"
-    },
-    {
-      "seq": 2001,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "account-research-brief",
-      "repo": "noahatcheckpoint/gtm-skills",
-      "category": "enterprise-communication",
-      "url": "https://github.com/noahatcheckpoint/gtm-skills/blob/423aeee4f69b5c4a1eaa97f2ac87113af1ca269d/skills/account-research-brief/SKILL.md"
-    },
-    {
-      "seq": 2002,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "agent-task-handoff-and-review-checklist",
-      "repo": "noahatcheckpoint/gtm-skills",
-      "category": "ai-research",
-      "url": "https://github.com/noahatcheckpoint/gtm-skills/blob/423aeee4f69b5c4a1eaa97f2ac87113af1ca269d/skills/agent-task-handoff-and-review-checklist/SKILL.md"
-    },
-    {
-      "seq": 2003,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "attribution-model-design",
-      "repo": "noahatcheckpoint/gtm-skills",
-      "category": "creative-design",
-      "url": "https://github.com/noahatcheckpoint/gtm-skills/blob/423aeee4f69b5c4a1eaa97f2ac87113af1ca269d/skills/attribution-model-design/SKILL.md"
-    },
-    {
-      "seq": 2004,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "buying-committee-map",
-      "repo": "noahatcheckpoint/gtm-skills",
-      "category": "enterprise-communication",
-      "url": "https://github.com/noahatcheckpoint/gtm-skills/blob/423aeee4f69b5c4a1eaa97f2ac87113af1ca269d/skills/buying-committee-map/SKILL.md"
-    },
-    {
-      "seq": 2005,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "case-study-writer",
-      "repo": "noahatcheckpoint/gtm-skills",
-      "category": "career",
-      "url": "https://github.com/noahatcheckpoint/gtm-skills/blob/423aeee4f69b5c4a1eaa97f2ac87113af1ca269d/skills/case-study-writer/SKILL.md"
-    },
-    {
-      "seq": 2006,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "google-ads-ad-copy",
-      "repo": "pipeyield/pipeyield-review",
-      "category": "web-development",
-      "url": "https://github.com/pipeyield/pipeyield-review/blob/3a9677994f682c7099a963841081864da7c09ee3/free-ppc-skills/skills/google-ads-ad-copy/SKILL.md"
-    },
-    {
-      "seq": 2007,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "google-ads-budget-calculator",
-      "repo": "pipeyield/pipeyield-review",
-      "category": "business-marketing",
-      "url": "https://github.com/pipeyield/pipeyield-review/blob/3a9677994f682c7099a963841081864da7c09ee3/free-ppc-skills/skills/google-ads-budget-calculator/SKILL.md"
-    },
-    {
-      "seq": 2008,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "google-ads-campaign-plan",
-      "repo": "pipeyield/pipeyield-review",
-      "category": "web-development",
-      "url": "https://github.com/pipeyield/pipeyield-review/blob/3a9677994f682c7099a963841081864da7c09ee3/free-ppc-skills/skills/google-ads-campaign-plan/SKILL.md"
-    },
-    {
-      "seq": 2009,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "google-ads-landing-page",
-      "repo": "pipeyield/pipeyield-review",
-      "category": "web-development",
-      "url": "https://github.com/pipeyield/pipeyield-review/blob/3a9677994f682c7099a963841081864da7c09ee3/free-ppc-skills/skills/google-ads-landing-page/SKILL.md"
-    },
-    {
-      "seq": 2010,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "google-ads-negatives",
-      "repo": "pipeyield/pipeyield-review",
-      "category": "business-marketing",
-      "url": "https://github.com/pipeyield/pipeyield-review/blob/3a9677994f682c7099a963841081864da7c09ee3/free-ppc-skills/skills/google-ads-negatives/SKILL.md"
-    },
-    {
-      "seq": 2011,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "google-ads-policy-check",
-      "repo": "pipeyield/pipeyield-review",
-      "category": "web-development",
-      "url": "https://github.com/pipeyield/pipeyield-review/blob/3a9677994f682c7099a963841081864da7c09ee3/free-ppc-skills/skills/google-ads-policy-check/SKILL.md"
-    },
-    {
-      "seq": 2012,
-      "kind": "skill",
-      "date": "2026-12-30T06:41:01Z",
-      "name": "keyword-research",
-      "repo": "pipeyield/pipeyield-review",
-      "category": "business-marketing",
-      "url": "https://github.com/pipeyield/pipeyield-review/blob/3a9677994f682c7099a963841081864da7c09ee3/free-ppc-skills/skills/keyword-research/SKILL.md"
-    },
     {
       "seq": 2013,
       "kind": "skill",
@@ -5422,10 +5287,145 @@
       "repo": "neeeophytee/last-1-year",
       "category": "everyday-assistant",
       "url": "https://github.com/neeeophytee/last-1-year/blob/d18181779845d6f0b6374174c7292b6cd9db7b33/skills/time-audit/SKILL.md"
+    },
+    {
+      "seq": 2598,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "audio-podcast",
+      "repo": "jani-shiv/awesome-muse-skills",
+      "category": "media",
+      "url": "https://github.com/jani-shiv/awesome-muse-skills/blob/4380f57ac2cc5b1d118e4bdbe7c5994b504b2d4c/skills/audio-podcast/SKILL.md"
+    },
+    {
+      "seq": 2599,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "browser-connectors",
+      "repo": "jani-shiv/awesome-muse-skills",
+      "category": "web-data",
+      "url": "https://github.com/jani-shiv/awesome-muse-skills/blob/4380f57ac2cc5b1d118e4bdbe7c5994b504b2d4c/skills/browser-connectors/SKILL.md"
+    },
+    {
+      "seq": 2600,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "business-marketing",
+      "repo": "jani-shiv/awesome-muse-skills",
+      "category": "business-marketing",
+      "url": "https://github.com/jani-shiv/awesome-muse-skills/blob/4380f57ac2cc5b1d118e4bdbe7c5994b504b2d4c/skills/business-marketing/SKILL.md"
+    },
+    {
+      "seq": 2601,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "calendar-meetings",
+      "repo": "jani-shiv/awesome-muse-skills",
+      "category": "everyday-assistant",
+      "url": "https://github.com/jani-shiv/awesome-muse-skills/blob/4380f57ac2cc5b1d118e4bdbe7c5994b504b2d4c/skills/calendar-meetings/SKILL.md"
+    },
+    {
+      "seq": 2602,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "coding",
+      "repo": "jani-shiv/awesome-muse-skills",
+      "category": "development",
+      "url": "https://github.com/jani-shiv/awesome-muse-skills/blob/4380f57ac2cc5b1d118e4bdbe7c5994b504b2d4c/skills/coding/SKILL.md"
+    },
+    {
+      "seq": 2603,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "prototype",
+      "repo": "ikarita-dev/ikarita",
+      "category": "creative-design",
+      "url": "https://github.com/ikarita-dev/ikarita/blob/81c891b59533f8dac62ad67b4751a47dc3cb03ca/.agents/skills/prototype/SKILL.md"
+    },
+    {
+      "seq": 2604,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "a2abbs",
+      "repo": "colevr1/a2abbs",
+      "category": "ai-research",
+      "url": "https://github.com/colevr1/a2abbs/blob/eee10a5bddaa511c7c90e7d0085041d6cc9711e0/skills/a2abbs/SKILL.md"
+    },
+    {
+      "seq": 2605,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "harvest-reviews",
+      "repo": "bcmyguest/oncebitten",
+      "category": "workflow-automation",
+      "url": "https://github.com/bcmyguest/oncebitten/blob/0c9279d55336440b2affcb6782d08c5073849b73/packaging/claude/skills/harvest-reviews/SKILL.md"
+    },
+    {
+      "seq": 2606,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "design-principles",
+      "repo": "drewjs/skills",
+      "category": "creative-design",
+      "url": "https://github.com/drewjs/skills/blob/4e3b3437a82d93edb37924fddd05def56b8ba0de/skills/engineering/design-principles/SKILL.md"
+    },
+    {
+      "seq": 2607,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "ixway",
+      "repo": "ixway-labs/ixway",
+      "category": "development",
+      "url": "https://github.com/ixway-labs/ixway/blob/d1e103778011d5fca5618100839b656086cc5a2c/sdk/connect/plugins/ixway/skills/ixway/SKILL.md"
+    },
+    {
+      "seq": 2608,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "cemetery-headstone-and-burial-forensics",
+      "repo": "itiscuthnotcup/genealogy-agent-skills",
+      "category": "workflow-automation",
+      "url": "https://github.com/itiscuthnotcup/genealogy-agent-skills/blob/b63893f2de804c2aa6ebcd5fca4be8196b685dc2/cemetery-headstone-and-burial-forensics/SKILL.md"
+    },
+    {
+      "seq": 2609,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "colonial-american-and-us-state-records",
+      "repo": "itiscuthnotcup/genealogy-agent-skills",
+      "category": "workflow-automation",
+      "url": "https://github.com/itiscuthnotcup/genealogy-agent-skills/blob/b63893f2de804c2aa6ebcd5fca4be8196b685dc2/colonial-american-and-us-state-records/SKILL.md"
+    },
+    {
+      "seq": 2610,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "dna-genetic-genealogy-methodology",
+      "repo": "itiscuthnotcup/genealogy-agent-skills",
+      "category": "development",
+      "url": "https://github.com/itiscuthnotcup/genealogy-agent-skills/blob/b63893f2de804c2aa6ebcd5fca4be8196b685dc2/dna-genetic-genealogy-methodology/SKILL.md"
+    },
+    {
+      "seq": 2611,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "dutch-flemish-benelux-genealogy",
+      "repo": "itiscuthnotcup/genealogy-agent-skills",
+      "category": "workflow-automation",
+      "url": "https://github.com/itiscuthnotcup/genealogy-agent-skills/blob/b63893f2de804c2aa6ebcd5fca4be8196b685dc2/dutch-flemish-benelux-genealogy/SKILL.md"
+    },
+    {
+      "seq": 2612,
+      "kind": "skill",
+      "date": "2027-01-02T11:41:27Z",
+      "name": "east-and-southeast-asian-genealogy",
+      "repo": "itiscuthnotcup/genealogy-agent-skills",
+      "category": "workflow-automation",
+      "url": "https://github.com/itiscuthnotcup/genealogy-agent-skills/blob/b63893f2de804c2aa6ebcd5fca4be8196b685dc2/east-and-southeast-asian-genealogy/SKILL.md"
     }
   ],
   "status": {
-    "checked": "2027-01-02T06:35:49Z",
+    "checked": "2027-01-02T11:41:27Z",
     "sources": {
       "GitHub Trending": {
         "state": "ok",
@@ -5442,7 +5442,7 @@
       "Hacker News": {
         "state": "ok",
         "items": 63,
-        "repos": 31,
+        "repos": 29,
         "partial": 0
       },
       "Product Hunt": {
@@ -5465,17 +5465,13 @@
     },
     "examined": 64,
     "errors": {
-      "sam9682/agentic-ai-society": "HTTP 301",
-      "fenceteproceed/blender-premium-crack": "HTTP 404",
-      "namhv521/muse": "HTTP 404",
-      "mantakamahir/gotiq-harness": "HTTP 301",
-      "chakri52/rebill-graph": "HTTP 301"
+      "umayl/isn": "HTTP 301"
     },
-    "skipped": 51,
-    "filtered": 20,
-    "pending": 1486,
-    "new": 34
+    "skipped": 33,
+    "filtered": 28,
+    "pending": 1518,
+    "new": 15
   },
   "total_projects": 253,
-  "total_skills": 3103
+  "total_skills": 3118
 }

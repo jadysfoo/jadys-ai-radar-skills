@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T06:35:49Z",
+  "checked": "2027-01-02T11:41:27Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -16,7 +16,7 @@
     "Hacker News": {
       "state": "ok",
       "items": 63,
-      "repos": 31,
+      "repos": 29,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,14 +39,10 @@
   },
   "examined": 64,
   "errors": {
-    "sam9682/agentic-ai-society": "HTTP 301",
-    "fenceteproceed/blender-premium-crack": "HTTP 404",
-    "namhv521/muse": "HTTP 404",
-    "mantakamahir/gotiq-harness": "HTTP 301",
-    "chakri52/rebill-graph": "HTTP 301"
+    "umayl/isn": "HTTP 301"
   },
-  "skipped": 51,
-  "filtered": 20,
-  "pending": 1486,
-  "new": 34
+  "skipped": 33,
+  "filtered": 28,
+  "pending": 1518,
+  "new": 15
 }
