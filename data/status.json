@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01T23:48:03Z",
+  "checked": "2027-01-02T02:49:40Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 78,
+      "repos": 79,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
       "items": 65,
-      "repos": 28,
+      "repos": 29,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,17 +39,13 @@
   },
   "examined": 64,
   "errors": {
-    "adamchraniuk/parcel-analysis": "HTTP 404",
-    "cynkai/dachshot": "HTTP 404",
-    "shiroqwq/shiroqwq": "HTTP 301",
-    "sh1vvy/companion": "HTTP 301",
-    "shadcn/ui": "HTTP 301",
-    "sentry/dev": "HTTP 404",
-    "jaiminbrahmbhatt/muse-custom-connectors": "ValueError",
-    "sickn33/agentic-awesome-skills": "tree truncated"
+    "harshmakwana17/agent-skills": "HTTP 301",
+    "yulu6669-web/ai-cartoon-skill-": "HTTP 301",
+    "bartergoru-boop/trendsee-skills": "HTTP 301",
+    "sdf65779879/my_skills": "HTTP 404"
   },
-  "skipped": 40,
-  "filtered": 30,
-  "pending": 1434,
-  "new": 44
+  "skipped": 48,
+  "filtered": 9,
+  "pending": 1459,
+  "new": 64
 }
