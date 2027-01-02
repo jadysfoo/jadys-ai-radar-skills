@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-02T02:49:40Z",
+  "checked": "2027-01-02T06:35:49Z",
   "sources": {
     "GitHub Trending": {
       "state": "ok",
@@ -10,13 +10,13 @@
     "GitHub Search": {
       "state": "ok",
       "items": 80,
-      "repos": 79,
+      "repos": 77,
       "partial": 0
     },
     "Hacker News": {
       "state": "ok",
-      "items": 65,
-      "repos": 29,
+      "items": 63,
+      "repos": 31,
       "partial": 0
     },
     "Product Hunt": {
@@ -39,13 +39,14 @@
   },
   "examined": 64,
   "errors": {
-    "harshmakwana17/agent-skills": "HTTP 301",
-    "yulu6669-web/ai-cartoon-skill-": "HTTP 301",
-    "bartergoru-boop/trendsee-skills": "HTTP 301",
-    "sdf65779879/my_skills": "HTTP 404"
+    "sam9682/agentic-ai-society": "HTTP 301",
+    "fenceteproceed/blender-premium-crack": "HTTP 404",
+    "namhv521/muse": "HTTP 404",
+    "mantakamahir/gotiq-harness": "HTTP 301",
+    "chakri52/rebill-graph": "HTTP 301"
   },
-  "skipped": 48,
-  "filtered": 9,
-  "pending": 1459,
-  "new": 64
+  "skipped": 51,
+  "filtered": 20,
+  "pending": 1486,
+  "new": 34
 }
